@@ -115,7 +115,7 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 | DEBATE | ✅ | 2 ⚠️样本不足 | 532 | ×14.36 | 0.38% | 0 | 0 |
 | CHOICE | ✅ | 16 | 283 | ×7.64 | 0.6% | 0 | 0 |
 | MISCONCEPTION | ✅ | 7 | 218 | ×5.88 | 0.13% | 0 | 0 |
-| PLAIN-FACT | ❌ 数字锚而已 | 32 | 169 | ×4.55 | 0.3% | 0 | 0 |
+| PLAIN-FACT | ❌ 数字锚而已 | 32 | 169 | ×4.57 | 0.3% | 0 | 0 |
 | PRICE-SHOCK | ✅ | 11 | 117 | ×3.16 | 0.54% | 0 | 0 |
 | SPECTACLE-FACT | ❌ 数字锚而已 | 37 | 56 | ×1.51 | 0.58% | 0 | 0 |
 | INSIDER | ✅ | 1 ⚠️样本不足 | 29 | ×0.78 | 3.45% | 0 | 0 |
@@ -130,15 +130,15 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 
 | 日期 | 播放 | ×基准 | 赞 | 评 | 类型 | 钩子原文 |
 |---|---|---|---|---|---|---|
-| 2026-11-28d | 62 | ×1.68 | 3 | 0 | PLAIN-FACT | A quiet shift you won't see on a postcard. |
-| 2026-11-28c | 79 | ×2.14 | 0 | 0 | MISCONCEPTION | Americans are "Chinamaxxing" — copying Chinese habits off TikTok |
+| 2026-11-28d | 64 | ×1.73 | 3 | 0 | PLAIN-FACT | A quiet shift you won't see on a postcard. |
+| 2026-11-28c | 82 | ×2.22 | 0 | 0 | MISCONCEPTION | Americans are "Chinamaxxing" — copying Chinese habits off TikTok |
 | 2026-11-28b | 66 | ×1.78 | 0 | 0 | PLAIN-FACT | In China, red isn't just a colour — it's luck you hang on your d |
 | 2026-11-28a | 20 | ×0.54 | 0 | 0 | SPECTACLE-FACT | The Forbidden City hides about 13 km of drains underground. {\fs |
 | 2026-11-27d | 2 | ×0.05 | 0 | 0 | PLAIN-FACT | He'd already made a fortune in phones. |
 | 2026-11-27c | 22 | ×0.59 | 0 | 0 | CHOICE | See 10 sights in a day like China's "special-forces" tourists —  |
-| 2026-11-27b | 39 | ×1.05 | 0 | 0 | CHOICE | In China, everyone eats off the same shared plates. Warm traditi |
+| 2026-11-27b | 40 | ×1.08 | 0 | 0 | CHOICE | In China, everyone eats off the same shared plates. Warm traditi |
 | 2026-11-27a | 3 | ×0.08 | 0 | 0 | INSIDER | Everyone photographs the Terracotta Army — almost no one sees wh |
-| 2026-11-26d | 234 | ×6.32 | 1 | 0 | PLAIN-FACT | At her peak — she just stopped. |
+| 2026-11-26d | 249 | ×6.73 | 1 | 0 | PLAIN-FACT | At her peak — she just stopped. |
 | 2026-11-26c | 37 | ×1.00 | 0 | 0 | MISCONCEPTION | Cash or your phone — which one actually gets you through a week  |
 | 2026-11-26b | 89 | ×2.41 | 0 | 0 | CHOICE | A whole country that naps after lunch — smart habit, or just sla |
 | 2026-11-26a | 29 | ×0.78 | 1 | 0 | INSIDER | This hall in Beijing hides a secret clock inside its pillars. {\ |
