@@ -1027,7 +1027,7 @@ For each slot, work in `automation/youtube/runs/<YYYY-MM-DD>-<slot>/`:
    enters git (runs/.gitignore).
 
 ## 4L. LONGFORM DAY — EVERY Friday from 2026-11-06: search guide (G) and mechanism explainer (M-Long) ALTERNATE (ROAD-TO-1M 2026-10-23)
-**M-Long Fridays: 11-13, 11-27, 12-11, 12-25, 01-08 …** — a 10-14 min narrated
+**M-Long Fridays: 11-13, 12-11, 12-25, 01-08, 01-22, 02-05 …** (weekly review 2026-11-29: #2 slipped 11-27 → 12-11; config `longform.mLongFridays` is authoritative) — a 10-14 min narrated
 "How Ancient China Built It" explainer built from the text assets the Sunday manager
 session committed to `plans/mechanism/<topic>/` (script with ≥20-claim fact ledger,
 scene JSONs / renderer, thumbnail spec, 3 child-Short briefs). The Friday run renders

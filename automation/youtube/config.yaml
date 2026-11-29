@@ -210,7 +210,7 @@ longform:
   durationMin: [6, 9]       # one 6-9 min search guide; the answer comes in the first 30 s
   language: english-only    # NO Chinese anywhere: title/description/narration/captions
   lanes: [search-guide, mechanism-explainer]   # G: title = exact search query · M-Long: 10-14 min narrated "How Ancient China Built It" from plans/mechanism/<topic>/ text assets (playbook §4L)
-  mLongFridays: ["2026-11-13", "2026-11-27", "2026-12-11", "2026-12-25", "2027-01-08"]
+  mLongFridays: ["2026-11-13", "2026-12-11", "2026-12-25", "2027-01-08", "2027-01-22", "2027-02-05"]   # weekly review 2026-11-29: #2 FC drainage slipped 11-27 -> 12-11 (renderer render_diagrams_fcdrain.py now pre-built); #3 Great Wall 12-25, #4 Dujiangyan 01-08, #5 Zhaozhou 01-22, #6 Tulou 02-05 (subjectOrder index unchanged)
   mLongFirst: plans/mechanism/yingxian
   childShorts: 3            # same-place Shorts in the next 7 days, 2-s CTA "Full route: tap the related video above"
   footageAudit: ">=3 min slug-named non-aerial footage passing a 3-frame check, audited 2 days before (Wednesday)"
@@ -258,6 +258,10 @@ roadTo1m:
     evidence: "n=12 clean same-day M/F4 pairs 10-24..11-17 (11-15/16 LOW-REACH by the control-cohort rule -> excluded): pooled M 72h median 6 vs F4 13; median paired ratio 0.87 (<1.0). Incl. 11-16: n=13, ratio 0.62. 11-20 M 56 @48h vs F4 204 -> same direction."
     rule: "M-Short 1/week (Saturday slot a) = the next arch-M-* seed whose hold date has passed (11-28 arch-M-10); no eligible seed -> F4, log 'M: none eligible'. The other X slots that were M (Mon/Tue/Fri) run F4. M-Long Fridays unchanged. 4 Shorts/day unchanged."
     rollback: "if the all-format 72h median falls >=30% two weeks running after this change (from 11-17..19 baseline ~116), restore mShortDays [Mon, Tue, Fri, Sat]"
+  mLaneShift20261129:             # weekly review 2026-11-29 = THE one change this week (M-lane schedule only; format mix untouched, see playbook 0i / owner-decisions)
+    reason: "M-Long #2 slipped 11-27 (no 16:9 renderer). Renderer now committed; every later episode and its child seeds move +2 weeks. arch-M-11 (Great Wall length bars, renderer render_gw_length.py) released for the Sat 12-05 M slot so the weekly M does not fall back to F4."
+    rule: "Friday routine: an M-Long whose scripts/mechanism/render_diagrams_<topic>.py is missing must be flagged in RUNLOG by the preceding Sunday manager review; the manager pre-builds the renderer at least 12 days ahead."
+    rollback: "n/a (schedule correction); judge 12-13: did M-Long #2 publish on 12-11?"
   explore:                        # owner 2026-11-05; playbook section 0f
     enabled: true
     slot: b

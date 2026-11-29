@@ -4816,7 +4816,7 @@
    "hook": "The Great Wall isn't all brick — the Ming wall is ~8,850 of 21,196 km.",
    "angle": "Child of M-Long #3 (publish 2026-12-11 + 7 days). Brief #1 in plans/mechanism/great-wall-rammed-earth-jiumenkou/child-shorts.md; ledger G1,G4. Renderer: copy render_rammed_earth.py length read-out. Note: arch-M-03 (published 11-03) already covered 'mostly rammed earth' - this one is the bar-diagram angle; skip if M-03 numbers are repeated verbatim.",
    "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 3 s slug-named real photo/clip at the end; no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
-   "renderer": "TODO (see angle)",
+   "renderer": "DONE 2026-11-29: python3 -I scripts/mechanism/render_gw_length.py <outdir> -> gw_length_1080x1920.mp4 (see weekly-review 2026-11-29)",
    "series": "How Ancient China Built It",
    "priority": 5,
    "sources": [],
@@ -4827,7 +4827,8 @@
    "whyNow": "child Short of M-Long #3 (Fri 2026-12-11)",
    "addedAt": "2026-11-08",
    "addedBy": "weekly manager 2026-11-08",
-   "status": "hold-until-2026-12-11"
+   "status": "hold-until-2026-12-05",
+   "note": "weekly review 2026-11-29: released early for the Sat 12-05 weekly M slot (parent M-Long #3 moved to 12-25); standalone, no related-video CTA"
   },
   {
    "id": "arch-M-12",
@@ -4852,7 +4853,8 @@
    "whyNow": "child Short of M-Long #3 (Fri 2026-12-11)",
    "addedAt": "2026-11-08",
    "addedBy": "weekly manager 2026-11-08",
-   "status": "hold-until-2026-12-11"
+   "status": "hold-until-2026-12-25",
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2026-12-25)"
   },
   {
    "id": "arch-M-13",
@@ -4877,7 +4879,8 @@
    "whyNow": "child Short of M-Long #3 (Fri 2026-12-11)",
    "addedAt": "2026-11-08",
    "addedBy": "weekly manager 2026-11-08",
-   "status": "hold-until-2026-12-11"
+   "status": "hold-until-2026-12-25",
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2026-12-25)"
   },
   {
    "pillar": "china-architecture",
@@ -4895,14 +4898,15 @@
    "whyNow": "child Short of M-Long #4",
    "addedAt": "2026-11-15",
    "addedBy": "weekly manager 2026-11-15",
-   "status": "hold-until-2026-12-25",
+   "status": "hold-until-2027-01-08",
    "id": "arch-M-14",
    "title": "No Dam Across This River — for 2,000 Years",
    "hookType": "MISCONCEPTION",
    "hook": "No dam across this river — for 2,000 years.",
    "angle": "Child #1 of M-Long #4 (Dujiangyan, 2026-12-25 + 7 days). Brief #1 in plans/mechanism/dujiangyan/child-shorts.md; ledger D1,D2,D6-D8 ('roughly 60/40').",
    "renderer": "TODO (scene parts of plans/mechanism/dujiangyan/scenes.json; copy render_fc_slope.py water helpers)",
-   "sources": []
+   "sources": [],
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08)"
   },
   {
    "pillar": "china-architecture",
@@ -4920,14 +4924,15 @@
    "whyNow": "child Short of M-Long #4",
    "addedAt": "2026-11-15",
    "addedBy": "weekly manager 2026-11-15",
-   "status": "hold-until-2026-12-25",
+   "status": "hold-until-2027-01-08",
    "id": "arch-M-15",
    "title": "This Low Wall Is a 2,000-Year-Old Flood Valve",
    "hookType": "INSIDER",
    "hook": "This low wall is a 2,000-year-old flood valve.",
    "angle": "Child #2 of M-Long #4. Brief #2 in child-shorts.md; ledger D10,D17,D18,D24 (say 'now concrete').",
    "renderer": "TODO (scene parts of plans/mechanism/dujiangyan/scenes.json; copy render_fc_slope.py water helpers)",
-   "sources": []
+   "sources": [],
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08)"
   },
   {
    "pillar": "china-architecture",
@@ -4945,14 +4950,15 @@
    "whyNow": "child Short of M-Long #4",
    "addedAt": "2026-11-15",
    "addedBy": "weekly manager 2026-11-15",
-   "status": "hold-until-2026-12-25",
+   "status": "hold-until-2027-01-08",
    "id": "arch-M-16",
    "title": "A 20 m Gap Cut Through a Mountain — With Fire and Water?",
    "hookType": "STAKES",
    "hook": "They cut a 20 m gap through a mountain — by fire and water, says tradition.",
    "angle": "Child #3 of M-Long #4. Brief #3 in child-shorts.md; ledger D12-D14 ('according to tradition', 'reportedly about eight years').",
    "renderer": "TODO (scene parts of plans/mechanism/dujiangyan/scenes.json; copy render_fc_slope.py water helpers)",
-   "sources": []
+   "sources": [],
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08)"
   },
   {
    "pillar": "china-architecture",
@@ -4970,14 +4976,15 @@
    "whyNow": "child Short of M-Long #5",
    "addedAt": "2026-11-22",
    "addedBy": "weekly manager 2026-11-22",
-   "status": "hold-until-2027-01-08",
+   "status": "hold-until-2027-01-22",
    "id": "arch-M-17",
    "title": "Those Holes Aren't Damage — They Saved This Bridge",
    "hookType": "MISCONCEPTION",
    "hook": "Those holes aren't damage — they saved this bridge for 1,400 years.",
    "angle": "Child #1 of M-Long #5 (Zhaozhou Bridge, 2027-01-08); weekly M slot Sat 2027-01-09. Brief #1 in plans/mechanism/zhaozhou-bridge/child-shorts.md; ledger Z1,Z9-Z12 (never a tonnage or %).",
    "renderer": "TODO (scene parts S2/S3/S4 of plans/mechanism/zhaozhou-bridge/scenes.json; copy render_fc_slope.py layout)",
-   "sources": []
+   "sources": [],
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-22)"
   },
   {
    "pillar": "china-architecture",
@@ -4995,14 +5002,15 @@
    "whyNow": "child Short of M-Long #5",
    "addedAt": "2026-11-22",
    "addedBy": "weekly manager 2026-11-22",
-   "status": "hold-until-2027-01-08",
+   "status": "hold-until-2027-01-22",
    "id": "arch-M-18",
    "title": "Half Circle or a Slice? One Makes a Hill",
    "hookType": "CHOICE",
    "hook": "Half circle or a slice? One makes a hill, one makes a road.",
    "angle": "Child #2 of M-Long #5; weekly M slot Sat 2027-01-16. Brief #2; ledger Z3,Z6-Z8 (½ × 37 m is arithmetic, shown as such).",
    "renderer": "TODO (scene parts S2/S3/S4 of plans/mechanism/zhaozhou-bridge/scenes.json; copy render_fc_slope.py layout)",
-   "sources": []
+   "sources": [],
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-22)"
   },
   {
    "pillar": "china-architecture",
@@ -5020,14 +5028,15 @@
    "whyNow": "child Short of M-Long #5",
    "addedAt": "2026-11-22",
    "addedBy": "weekly manager 2026-11-22",
-   "status": "hold-until-2027-01-08",
+   "status": "hold-until-2027-01-22",
    "id": "arch-M-19",
    "title": "This Looks Like One Arch. It's 28.",
    "hookType": "INSIDER",
    "hook": "This looks like one arch. It's 28.",
    "angle": "Child #3 of M-Long #5; weekly M slot Sat 2027-01-23. Brief #3; ledger Z13-Z15 + Z18 caveat card (surface largely replaced in the 1950s).",
    "renderer": "TODO (scene parts S2/S3/S4 of plans/mechanism/zhaozhou-bridge/scenes.json; copy render_fc_slope.py layout)",
-   "sources": []
+   "sources": [],
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-22)"
   }
  ]
 }
