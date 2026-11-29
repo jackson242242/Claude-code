@@ -5038,6 +5038,90 @@
    "renderer": "TODO (scene parts S2/S3/S4 of plans/mechanism/zhaozhou-bridge/scenes.json; copy render_fc_slope.py layout)",
    "sources": [],
    "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-22)"
+  },
+  {
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Fujian Tulou (Yongding · Nanjing · Hua'an), Fujian",
+   "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 2.5 s slug-named real tulou open + 3-4 s close (a specific tulou named only if the slug/Commons title names it; generic 'tulou' slug -> 'Fujian tulou'; else map card); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "series": "How Ancient China Built It",
+   "priority": 3,
+   "verify": {
+    "verdict": "ledger in plans/mechanism/tulou-rammed-earth/longform-script.md",
+    "at": "2026-11-29"
+   },
+   "whyNow": "child Short of M-Long #6",
+   "addedAt": "2026-11-29",
+   "addedBy": "weekly manager 2026-11-29",
+   "status": "hold-until-2027-02-05",
+   "id": "arch-M-20",
+   "title": "Up to 800 People, One Door: How Tulou Kept Fire Out",
+   "hookType": "STAKES",
+   "hook": "Up to 800 people, one door. Here's how they kept fire out.",
+   "angle": "Child #1 of M-Long #6 (Fujian tulou, 2027-02-05); weekly M slot Sat 2027-02-13. Brief #1 in plans/mechanism/tulou-rammed-earth/child-shorts.md; ledger T16-T18 (+T21 'up to 800'). No door thickness number; not arch-M-06's wall-thickness angle.",
+   "renderer": "TODO (scene parts S2/S4/S5 of plans/mechanism/tulou-rammed-earth/scenes.json; copy render_fc_slope.py layout + render_rammed_earth.py helpers)",
+   "sources": [
+    "https://whc.unesco.org/archive/advisory_body_evaluation/1113.pdf",
+    "https://en.wikipedia.org/wiki/Fujian_tulou"
+   ]
+  },
+  {
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Fujian Tulou (Yongding · Nanjing · Hua'an), Fujian",
+   "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 2.5 s slug-named real tulou open + 3-4 s close (a specific tulou named only if the slug/Commons title names it; generic 'tulou' slug -> 'Fujian tulou'; else map card); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "series": "How Ancient China Built It",
+   "priority": 3,
+   "verify": {
+    "verdict": "ledger in plans/mechanism/tulou-rammed-earth/longform-script.md",
+    "at": "2026-11-29"
+   },
+   "whyNow": "child Short of M-Long #6",
+   "addedAt": "2026-11-29",
+   "addedBy": "weekly manager 2026-11-29",
+   "status": "hold-until-2027-02-05",
+   "id": "arch-M-21",
+   "title": "No Penthouse for the Boss: Inside a Tulou",
+   "hookType": "INSIDER",
+   "hook": "In this building, the clan leader got the same room as the pig farmer.",
+   "angle": "Child #2 of M-Long #6; weekly M slot Sat 2027-02-20. Brief #2; ledger T20, T23-T25 (vertical family slices, same-size rooms, Hakka vs Minnan, ancestral hall).",
+   "renderer": "TODO (scene parts S2/S4/S5 of plans/mechanism/tulou-rammed-earth/scenes.json; copy render_fc_slope.py layout + render_rammed_earth.py helpers)",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/150102-hakka-china-tulou-fujian-world-heritage-culture-housing",
+    "https://whc.unesco.org/archive/advisory_body_evaluation/1113.pdf"
+   ]
+  },
+  {
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Fujian Tulou (Yongding · Nanjing · Hua'an), Fujian",
+   "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 2.5 s slug-named real tulou open + 3-4 s close (a specific tulou named only if the slug/Commons title names it; generic 'tulou' slug -> 'Fujian tulou'; else map card); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "series": "How Ancient China Built It",
+   "priority": 3,
+   "verify": {
+    "verdict": "ledger in plans/mechanism/tulou-rammed-earth/longform-script.md",
+    "at": "2026-11-29"
+   },
+   "whyNow": "child Short of M-Long #6",
+   "addedAt": "2026-11-29",
+   "addedBy": "weekly manager 2026-11-29",
+   "status": "hold-until-2027-02-05",
+   "id": "arch-M-22",
+   "title": "A Mud Wall in a Monsoon: Stone Shoes and a Hat",
+   "hookType": "MISCONCEPTION",
+   "hook": "A mud wall in a monsoon should melt. This one didn't — because of its shoes and its hat.",
+   "angle": "Child #3 of M-Long #6; weekly M slot Sat 2027-02-27. Brief #3; ledger T8, T14, T30 (stone foundation ~1-2 m, wide eaves, abandonment = main threat). No thickness, no age, no earthquake line.",
+   "renderer": "TODO (scene parts S2/S4/S5 of plans/mechanism/tulou-rammed-earth/scenes.json; copy render_fc_slope.py layout + render_rammed_earth.py helpers)",
+   "sources": [
+    "https://www.fujian.gov.cn/english/cultureandtravel/cultureandarts/202508/t20250805_6988152.htm",
+    "https://whc.unesco.org/archive/advisory_body_evaluation/1113.pdf"
+   ]
   }
  ]
 }
