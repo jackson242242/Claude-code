@@ -1,0 +1,35 @@
+{
+ "note": "One row per day: channel totals from channels.list (Data API). Written by scripts/yt-dashboard.mjs. Rows marked source=weekly-review were backfilled from state/weekly-review.md.",
+ "days": [
+  {
+   "date": "2026-11-05",
+   "subs": 73,
+   "source": "weekly-review"
+  },
+  {
+   "date": "2026-11-08",
+   "subs": 73,
+   "source": "weekly-review"
+  },
+  {
+   "date": "2026-11-15",
+   "subs": 73,
+   "views": 117884,
+   "source": "weekly-review"
+  },
+  {
+   "date": "2026-11-22",
+   "subs": 76,
+   "views": 123613,
+   "source": "weekly-review"
+  },
+  {
+   "date": "2026-11-29",
+   "subs": 78,
+   "views": 130778,
+   "videos": 517,
+   "at": "2026-11-29T05:03:19.460Z",
+   "source": "data-api"
+  }
+ ]
+}

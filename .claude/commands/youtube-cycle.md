@@ -74,6 +74,14 @@ run; put the source links in the video description.
    legacy beds are always there) — never stop the day for it. Vault workflow and new
    tracks: MUSIC.md §4.
 
+## 0i. SCOPE = "CHINA" + "TRAVEL", NARRATED, DECIDED WITH THE OWNER (owner 2026-11-29 — read FIRST, overrides narrower scope rules above)
+- **Goal is SUBSCRIBERS** (long-term: brand deals). Views that do not turn into subscribers are not the target. On 11-29: 78 subs, +2 in 7 days, 0.28 subs per 1,000 views, 0 comments in 21 days.
+- **Scope**: anything about China (daily life, money, tech, food, cities, history, how things work) OR about travel (practical, comparisons, "what nobody tells you", travel seen from a China angle). Ancient architecture is one topic among many, no longer the default.
+- **Voice**: every Short that is not pure first-person POV carries narration (`scripts/tts-openai.mjs`, AI narration disclosed as before). Narration must give an insight (a reason, a number, a consequence), not read the on-screen text. Style follows `automation/youtube/plans/audience-insight.md` (who watches Shorts, hook and ending rules, the recurring series). If that file is missing, use §0h's worldwide-easy and humour rules.
+- **Owner decisions**: before picking topics read `automation/youtube/state/owner-decisions.md` (written by the daily manager session from the owner's choices on the dashboard). A decision recorded there overrides the format rotation in §0c/§0d. Do not change the format mix on your own beyond what that file says.
+- **Leave the reasoning**: for every upload write `logic` (why this topic and format today, in Traditional Chinese, 1-2 sentences) and `expectation` (your pre-publish estimate of 48 h views with the basis) into its `published.json` entry. The manager session shows them to the owner.
+- All red lines stay: no reposted or clipped third-party video, no real people's faces/voices via AI, no fabricated interviews/quotes/prices, no politics, two sources per number.
+
 ## 0b. DAILY SELF-CORRECTION LOOP (owner 2026-09-02 — execute, don't report)
 0. **HOOK LEARNING LOOP (owner 2026-09-20, HARD):** BEFORE writing any cue 1,
    read `automation/youtube/HOOKS.md` — its 铁律 1-7, template bank A-G, and the
