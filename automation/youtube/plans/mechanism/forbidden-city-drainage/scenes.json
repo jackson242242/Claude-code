@@ -1,5 +1,5 @@
 {
-  "_note": "Four 16:9 (1920x1080, 30 fps) diagram scenes for the M-Long. Renderer: write scripts/mechanism/render_diagrams_fcdrain.py by copying render_diagrams_yingxian.py primitives (SVG -> cairosvg -> ffmpeg); palette = render_fc_drain.py C{} dict. All numbers on screen must match longform-script.md section 2. No AI imagery.",
+  "_note": "Four 16:9 (1920x1080, 30 fps) diagram scenes for the M-Long. Renderer DONE (2026-11-29): python3 -I scripts/mechanism/render_diagrams_fcdrain.py <out_dir> all  (or one scene id; --preview t1,t2 for stills) -> <out_dir>/<scene>.mp4 (H.264 yuv420p, no audio) + <scene>_still.png; all 4 scenes render in ~50 s. Palette/helpers = render_fc_drain.py. All numbers on screen match longform-script.md section 2. S1 draws the slope at vertical x80 (not x40: x40 is only ~110 px of fall, too subtle at 16:9); tag on screen. No AI imagery.",
   "canvas": {"w": 1920, "h": 1080, "fps": 30},
   "scenes": [
     {"id": "S1-slope", "duration_s": 12, "view": "side elevation, south left / north right", "steps": ["ground line tilts: north 46.05 m, south 44.28 m (labels, not to scale, slope exaggerated x40 with a 'exaggerated' tag)", "raindrops fall across 960 m", "droplets roll south", "text '< 2 m over ~960 m'"]},
