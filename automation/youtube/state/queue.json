@@ -4816,7 +4816,7 @@
    "hook": "The Great Wall isn't all brick — the Ming wall is ~8,850 of 21,196 km.",
    "angle": "Child of M-Long #3 (publish 2026-12-11 + 7 days). Brief #1 in plans/mechanism/great-wall-rammed-earth-jiumenkou/child-shorts.md; ledger G1,G4. Renderer: copy render_rammed_earth.py length read-out. Note: arch-M-03 (published 11-03) already covered 'mostly rammed earth' - this one is the bar-diagram angle; skip if M-03 numbers are repeated verbatim.",
    "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 3 s slug-named real photo/clip at the end; no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
-   "renderer": "DONE 2026-11-29: python3 -I scripts/mechanism/render_gw_length.py <outdir> -> gw_length_1080x1920.mp4 (see weekly-review 2026-11-29)",
+   "renderer": "DONE 2026-11-29: python3 -I scripts/mechanism/render_gw_length.py <outdir> -> gw_length_1080x1920.mp4 (28 s, ~20 s render; hook card -> 21,196 km bar (G1) -> Ming ~8,850 km \"about 42%\" (G4) -> remainder \"earlier walls, trenches, natural barriers\" (no sub-numbers) -> Ming brick shell vs rammed earth icon (G5/G16) -> end card 15 provinces/regions · 43,721 sites (G2/G3), source 2012 national survey; last 3 s plain for the real slug-named photo close; nothing below y=1260 (numpy-checked 168 frames))",
    "series": "How Ancient China Built It",
    "priority": 5,
    "sources": [],
@@ -4828,7 +4828,8 @@
    "addedAt": "2026-11-08",
    "addedBy": "weekly manager 2026-11-08",
    "status": "hold-until-2026-12-05",
-   "note": "weekly review 2026-11-29: released early for the Sat 12-05 weekly M slot (parent M-Long #3 moved to 12-25); standalone, no related-video CTA"
+   "note": "weekly review 2026-11-29: released early for the Sat 12-05 weekly M slot (parent M-Long #3 moved to 12-25); standalone, no related-video CTA",
+   "narration": "The famous brick wall is only the Ming chapter — most of what China surveyed is older earth, ditches and mountain ridges that did the same job without a single brick."
   },
   {
    "id": "arch-M-12",
