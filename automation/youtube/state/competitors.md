@@ -1,3 +1,32 @@
+## 2026-11-30 competitor scan (top 25 China-travel Shorts published in the last 7 days, by views)
+hook-shape tally: {"other":17,"number-claim":4,"paradox-claim":1,"question":3} · nature/small-town titles in top 25: 10
+- 5453935v 248769L (4.6%) PT2M42S | Sourav Das | How many people can destroy this Chinese Thali | https://youtube.com/shorts/-ZV-EeqFX2s
+- 2003556v 57405L (2.9%) PT2M37S | China Oculta | ¡Las montañas más peligrosas de China! ⛰️🇨🇳😱⚠️#shorts #Montañas #China #Extre | https://youtube.com/shorts/xD-RRSC3Y6c
+- 1904827v 63958L (3.4%) PT1M3S | Megs & Alex | We went to natural disaster simulator in China.. 🤯🌊 | https://youtube.com/shorts/FxCScR8_im8
+- 1880361v 40464L (2.2%) PT1M48S | Ekta@thisside🌼 | *China ka Wonton ❌Indian momo✅*#shorts #viral #trending #food #ytshorts #cooking | https://youtube.com/shorts/GhggSeJ681M
+- 1786500v 23113L (1.3%) PT1M15S | Xfacto | 🏔 😱One Mistake Could Cost Your Life | Dragon Ridge #shorts #shortsfeed #news #fac | https://youtube.com/shorts/FKc6vBhrn6g
+- 1137018v 25549L (2.2%) PT2M36S | Ghibli Reverie World  | 🏔 Beachside Chinese Food Stall 🌊🍜 | Village Life, Street Food &amp; Night Views  | https://youtube.com/shorts/Zbv_SLmSZ0w
+- 665527v 14891L (2.2%) PT1M1S | 이슈냥 | 140만 원짜리 효도 관광 갔다가 중국에서 감금당한 충격 근황 | https://youtube.com/shorts/ogJPp1tYfo4
+- 662455v 6627L (1.0%) PT23S | Lisa Li | 🏔 Rural Village Foreign Wife Banquet Funny Couple | https://youtube.com/shorts/EP3Ko3bQjcs
+- 658101v 19650L (3.0%) PT3M1S | Nomadic Abhi | Riding China&#39;s 300 km/h Floating Maglev Train! 🚄🇨🇳 #maglevtrain | https://youtube.com/shorts/sMq6ybb7uyg
+- 622843v 5783L (0.9%) PT57S | Food n Flavors by Gauri | Viral Momo Recipe😍| Viral Veg Momo Roll | Easy &amp; Delicious Momo Recipe | Ch | https://youtube.com/shorts/p6MN6FhRCJE
+- 583980v 37296L (6.4%) PT1M1S | biteswithlily | Halal Street Food at the Muslim Quarter in Xi’an 🍢🇨🇳 | https://youtube.com/shorts/DMOPZC9-MBs
+- 571948v 8828L (1.5%) PT1M22S | 걷다가 | 중국 택시 아저씨를 따라갔더니 생긴 일 | https://youtube.com/shorts/hyoiXapc2Ro
+- 547502v 13756L (2.5%) PT3M1S | Nomadic Abhi | 🏔 Helping Local Farmers in a Peaceful Chinese Village! 🌾🇨🇳 #chinavillage | https://youtube.com/shorts/Nkmq0edvEQE
+- 525363v 5818L (1.1%) PT32S | IMRAN FACTS ZONE | 🏔 A Village Where Long Hair Is More Than Just a Beauty Secret!#facts #trending #sh | https://youtube.com/shorts/UZTECfT70LY
+- 507190v 1865L (0.4%) PT16S | Discover World | 🏔 Places on Earth that don’t feel real?  #explore  #nature  #travel  #china | https://youtube.com/shorts/yIzKbpqWr3E
+- 444059v 6481L (1.5%) PT24S | stories explode  | 🏔 Invisible Waterfall in China! 😱 | Telugu Facts #shorts #core #bts | https://youtube.com/shorts/MkUfK8JuX5A
+- 440782v 5159L (1.2%) PT1M4S | Wait, What?! | No es arena en sus manos: Son 100.000 pequeños cangrejos vivos 🦀🌾 #Shorts | https://youtube.com/shorts/ZcUyZZu-hCk
+- 430433v 14938L (3.5%) PT2M44S | Chinakkaran | ചിന്നുവിൻ്റെ നാട്ടിലെ കാഴ്ചകൾ #minivlog #travel #china | https://youtube.com/shorts/SmoNy5VpNPw
+- 424894v 30669L (7.2%) PT1M13S | biteswithlily | Everything I ate in Xi’an, China! 🥟🍜 | https://youtube.com/shorts/tdi0EVDVekI
+- 416662v 11007L (2.6%) PT2M54S | Candid Talk | China&#39;s spicy king challenges the hottest pepper in the world #hiddengems #j | https://youtube.com/shorts/d5X3y-2a1yI
+- 415796v 1368L (0.3%) PT16S | Discover World | 🏔 Places on Earth that seem unreal?  #explore  #travel  #nature #china #croatia #i | https://youtube.com/shorts/O50Anvbatpg
+- 367570v 0L (0.0%) PT39S | UPAJ PULSE | 🏔 China’s Amazing Mountain Wood Transport Technique! 🪵 | #bts | https://youtube.com/shorts/hmaaJcbGncw
+- 359908v 11790L (3.3%) PT1M1S | Ankit Inspires India | न्योता चीन का, लेकिन यात्रा दिल्ली की ! #shorts #nepal #balenshah #india #pmmodi | https://youtube.com/shorts/NQXqVu6RYLk
+- 353173v 3527L (1.0%) PT16S | Discover World | 🏔 Places on Earth that don’t feel real?  #explore  #travel  #nature #china | https://youtube.com/shorts/ZVL_nze0Niw
+- 345941v 8324L (2.4%) PT2M6S | 老牛不吃路边摊 | 街头豪华牛肉炒饭，贵是贵点，但好吃~#中国美食 #特色小吃 #烤冷面  #chinesefood #chinesestreetfood #streetfood  | https://youtube.com/shorts/ey4_6i8usHs
+ACTION for this week's runs: copy the top 3 SHAPES (title grammar, length, spectacle-first) into our Shorts; never copy content.
+
 ## 2026-11-16 competitor scan (top 25 China-travel Shorts published in the last 7 days, by views)
 hook-shape tally: {"number-claim":7,"other":15,"question":3} · nature/small-town titles in top 25: 7
 - 6235343v 143278L (2.3%) PT1M8S | Unique Fact Official | 5 Most China’s Weirdest Farms Will Leave You Speechless!🙄#shorts #facts #farmin | https://youtube.com/shorts/toBtC1Cllwk
