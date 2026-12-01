@@ -1,3 +1,33 @@
+## 2026-12-01 post-mortem (baseline = 14d median views of Shorts ≥3d old: 90)
+- 2026-11-29 c PnhWEx2jzbU | 224v 9L 0C @2d | ×2.49 | WINNER — replicate this hook shape today | Every Panda on Earth Is on Loan From China — Even the Babies | China T
+- 2026-11-29 a Y7iBtGXJo3o | 121v 1L 0C @2d | ×1.34 | baseline | The Great Wall Everyone Climbs — or the Third That's Vanishing? | Chin
+- 2026-11-30 b PO-kTLyECbM | 40v 0L 0C @1d | ×0.44 | LOSER — avoid this shape today | This Chinese Village Was Built as a Giant Ox — Genius, or a Myth? | Ch
+- 2026-11-30 c kMz0QSemtfQ | 19v 0L 0C @1d | ×0.21 | LOSER — avoid this shape today | People Think This City Is CGI — Then a Train Goes Through a Building |
+- 2026-11-29 b 2fAprf9j85Q | 15v 0L 0C @2d | ×0.17 | LOSER — avoid this shape today | 25,000 People Still Live Here — Is Lijiang a Living Town or a Tourist 
+- 2026-11-30 a e89wxT3kqEw | 13v 0L 0C @1d | ×0.14 | LOSER — avoid this shape today | A Clan Under One Roof: Oldest Apartment Block — or a Fortress? | China
+- 2026-11-30 d PKl9mKuueXg | 4v 0L 0C @1d | ×0.04 | LOSER — avoid this shape today | The $46 City That Melts Away Every Spring | China Travel Expert
+- 2026-11-29 d WmsR49N5Mc0 | 2v 0L 0C @2d | ×0.02 | LOSER — avoid this shape today | The Night 400 Million Chinese Voted — by Text Message | China Travel E
+- like-rate (fresh Shorts): 2.28% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 53v (n=104) · 72h 55v (n=100)
+- 2026-11-29 b fmt:F4 2fAprf9j85Q | 48h 15v 0L 0C | 72h — | 25,000 People Still Live Here — Is Lijiang a Living Town or 
+- 2026-11-29 a fmt:F4 Y7iBtGXJo3o | 48h 121v 1L 0C | 72h — | The Great Wall Everyone Climbs — or the Third That's Vanishi
+- 2026-11-28 d fmt:- RgMLe_-N9Vk | 48h ~144v 3L 0C | 72h — | China's Cities Became Cat Cities — Pets Now Outnumber Little
+- 2026-11-28 c fmt:F4 8QCuVCEVkuM | 48h ~118v 0L 0C | 72h — | Chinamaxxing: Which 'Become Chinese' Habits Are Actually Rea
+- 2026-11-28 b fmt:F4 GzwLip6ZXvc | 48h 64v 0L 0C | 72h 64v 0L 0C | Why China Hangs Red Everywhere — and White Is for Funerals |
+- 2026-11-28 a fmt:- gLTdPBPlP0o | 48h 20v 0L 0C | 72h 20v 0L 0C | 13 km of Forbidden City Drains You Never See | China Travel 
+- 2026-11-27 d fmt:- nHwQCfe3Om0 | 48h ~2v 0L 0C | 72h ~2v 0L 0C | He Already Won in Phones. Then He Bet It All on a Car. | Chi
+- 2026-11-27 c fmt:F4 0LUfx7e9WBM | 48h ~23v 0L 0C | 72h ~25v 0L 0C | China's 'Special-Forces' Tourists: 10 Sights a Day, Sleep on
+- 2026-11-27 b fmt:F4 u6DPsco5I_c | 48h 41v 0L 0C | 72h 42v 0L 0C | In China Everyone Eats Off One Plate — Genius, or a Germ Nig
+- 2026-11-27 a fmt:F4 ZMgXGKHrWS8 | 48h 3v 0L 0C | 72h 3v 0L 0C | The Terracotta Army's Hidden Colours — and the Tomb No One D
+- 2026-11-26 d fmt:- lVNBgQLZj9Q | 48h ~194v 1L 0C | 72h ~261v 1L 0C | She Quit at Her Peak — 14 Million Fans, Then Years of Silenc
+- 2026-11-26 c fmt:F4 uuayDcBkbok | 48h ~36v 0L 0C | 72h ~37v 0L 0C | Cash or Phone: Which One Survives a Week in China? | China T
+- 2026-11-26 b fmt:F4 uu9G1yE0e4U | 48h 88v 0L 0C | 72h 89v 0L 0C | China Naps After Lunch — Genius Habit, or Just Slacking? | C
+- 2026-11-26 a fmt:F4 KTlPyoS9Q1U | 48h 25v 1L 0C | 72h 29v 1L 0C | This Beijing Hall Hides a Whole Calendar in Its Pillars — No
+- 2026-11-25 d fmt:- NMuH7N8kqhA | 48h ~5v 0L 0C | 72h ~6v 0L 0C | He Owed Nearly $90 Million — So He Sold Things on a Livestre
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-11-30 post-mortem (baseline = 14d median views of Shorts ≥3d old: 90)
 - 2026-11-29 c PnhWEx2jzbU | 226v 9L 0C @1d | ×2.51 | WINNER — replicate this hook shape today | Every Panda on Earth Is on Loan From China — Even the Babies | China T
 - 2026-11-28 d RgMLe_-N9Vk | 133v 3L 0C @2d | ×1.48 | baseline | China's Cities Became Cat Cities — Pets Now Outnumber Little Kids | Ch

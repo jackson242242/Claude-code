@@ -108,66 +108,66 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 
 
 <!-- AUTO:BEGIN — rewritten by scripts/hook-ledger.mjs, do not hand-edit below -->
-## 📊 实测排行（2026-11-30，近 30 天、满 3 天的 107 条；baseline 中位数 37 播放）
+## 📊 实测排行（2026-12-01，近 30 天、满 3 天的 108 条；baseline 中位数 52 播放）
 
 | 钩子类型 | 讨论型? | 条数 | 均播放 | 相对基准 | 点赞率 | 评论 | 评/千播 |
 |---|---|---|---|---|---|---|---|
-| DEBATE | ✅ | 2 ⚠️样本不足 | 532 | ×14.36 | 0.38% | 0 | 0 |
-| CHOICE | ✅ | 18 | 255 | ×6.9 | 0.59% | 0 | 0 |
-| MISCONCEPTION | ✅ | 7 | 218 | ×5.89 | 0.13% | 0 | 0 |
-| PLAIN-FACT | ❌ 数字锚而已 | 30 | 181 | ×4.9 | 0.31% | 0 | 0 |
-| PRICE-SHOCK | ✅ | 11 | 117 | ×3.16 | 0.54% | 0 | 0 |
-| SPECTACLE-FACT | ❌ 数字锚而已 | 37 | 56 | ×1.51 | 0.58% | 0 | 0 |
-| INSIDER | ✅ | 2 ⚠️样本不足 | 19 | ×0.51 | 2.63% | 0 | 0 |
+| DEBATE | ✅ | 2 ⚠️样本不足 | 532 | ×10.22 | 0.38% | 0 | 0 |
+| CHOICE | ✅ | 18 | 255 | ×4.91 | 0.59% | 0 | 0 |
+| MISCONCEPTION | ✅ | 8 | 206 | ×3.97 | 0.18% | 0 | 0 |
+| PLAIN-FACT | ❌ 数字锚而已 | 31 | 183 | ×3.53 | 0.35% | 0 | 0 |
+| PRICE-SHOCK | ✅ | 11 | 117 | ×2.25 | 0.54% | 0 | 0 |
+| SPECTACLE-FACT | ❌ 数字锚而已 | 36 | 58 | ×1.11 | 0.58% | 0 | 0 |
+| INSIDER | ✅ | 2 ⚠️样本不足 | 21 | ×0.4 | 2.38% | 0 | 0 |
 
 **今日三槽依次用（a / c / d）**：CHOICE / MISCONCEPTION / PRICE-SHOCK
 **已验证（≥3 条且 ≥×1.0）**：CHOICE / MISCONCEPTION / PRICE-SHOCK
 **补样本（<3 条，必须排进去才学得到）**：STAKES(0) / DEBATE(2) / INSIDER(2)
 **避免**：SPECTACLE-FACT / PLAIN-FACT 永远不是钩子类型（数字只能放进讨论型钩子里）
-**非讨论型配额**：近 7 天已用 13/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 15/28 — **超额，本周剩余全部讨论型**
+**非讨论型配额**：近 7 天已用 11/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 17/28 — **超额，本周剩余全部讨论型**
 
 ## 📒 近期逐条账本（新→旧）
 
 | 日期 | 播放 | ×基准 | 赞 | 评 | 类型 | 钩子原文 |
 |---|---|---|---|---|---|---|
-| 2026-11-29d | 1 | ×0.03 | 0 | 0 | PLAIN-FACT | Here's the night China first voted — with its thumbs. |
-| 2026-11-29c | 226 | ×6.11 | 9 | 0 | INSIDER | That panda at your local zoo? It isn't your country's — it's on  |
-| 2026-11-29b | 14 | ×0.38 | 0 | 0 | CHOICE | An 800-year-old town where 25,000 people still live — or a touri |
-| 2026-11-29a | 112 | ×3.03 | 1 | 0 | CHOICE | The Great Wall you climb — or the third that's already vanished? |
-| 2026-11-28d | 133 | ×3.59 | 3 | 0 | PLAIN-FACT | A quiet shift you won't see on a postcard. |
-| 2026-11-28c | 116 | ×3.14 | 0 | 0 | MISCONCEPTION | Americans are "Chinamaxxing" — copying Chinese habits off TikTok |
-| 2026-11-28b | 64 | ×1.73 | 0 | 0 | PLAIN-FACT | In China, red isn't just a colour — it's luck you hang on your d |
-| 2026-11-28a | 20 | ×0.54 | 0 | 0 | SPECTACLE-FACT | The Forbidden City hides about 13 km of drains underground. {\fs |
-| 2026-11-27d | 2 | ×0.05 | 0 | 0 | PLAIN-FACT | He'd already made a fortune in phones. |
-| 2026-11-27c | 25 | ×0.68 | 0 | 0 | CHOICE | See 10 sights in a day like China's "special-forces" tourists —  |
-| 2026-11-27b | 42 | ×1.14 | 0 | 0 | CHOICE | In China, everyone eats off the same shared plates. Warm traditi |
-| 2026-11-27a | 3 | ×0.08 | 0 | 0 | INSIDER | Everyone photographs the Terracotta Army — almost no one sees wh |
-| 2026-11-26d | 296 | ×8.00 | 2 | 0 | PLAIN-FACT | At her peak — she just stopped. |
-| 2026-11-26c | 37 | ×1.00 | 0 | 0 | MISCONCEPTION | Cash or your phone — which one actually gets you through a week  |
-| 2026-11-26b | 88 | ×2.38 | 0 | 0 | CHOICE | A whole country that naps after lunch — smart habit, or just sla |
-| 2026-11-26a | 35 | ×0.95 | 1 | 0 | INSIDER | This hall in Beijing hides a secret clock inside its pillars. {\ |
-| 2026-11-25d | 9 | ×0.24 | 0 | 0 | PLAIN-FACT | Owe a fortune: disappear, or pay it back in public. |
-| 2026-11-25c | 86 | ×2.32 | 0 | 0 | PLAIN-FACT | Half of TikTok is sipping hot water to "become more Chinese." In |
-| 2026-11-25b | 110 | ×2.97 | 0 | 0 | CHOICE | A park full of dancing grandmas at full volume — public nuisance |
-| 2026-11-25a | 319 | ×8.62 | 4 | 0 | CHOICE | Yungang's giant Buddha, or the 51,000 carved around it — which d |
-| 2026-11-24d | 94 | ×2.54 | 0 | 0 | SPECTACLE-FACT | China has the world's biggest high-speed rail — 350 km/h trains. |
-| 2026-11-24c | 27 | ×0.73 | 0 | 0 | SPECTACLE-FACT | In one shopping festival, China spent about 264 billion US dolla |
-| 2026-11-24b | 25 | ×0.68 | 0 | 0 | PLAIN-FACT | In the West, mahjong is a phone game you play alone. {\fs13}I'm  |
-| 2026-11-24a | 90 | ×2.43 | 0 | 0 | MISCONCEPTION | China has two imperial palaces — and most people only ever see o |
-| 2026-11-23d | 533 | ×14.41 | 4 | 0 | PLAIN-FACT | In a village in Shandong, a farmer sells hand-pulled noodles. |
-| 2026-11-23c | 715 | ×19.32 | 1 | 0 | MISCONCEPTION | POV: you land in Shenzhen — most people just pass through. {\fs1 |
-| 2026-11-23b | 149 | ×4.03 | 2 | 0 | PLAIN-FACT | This looks like CGI — a forest made of stone. {\fs13}I'm your Ch |
-| 2026-11-23a | 106 | ×2.86 | 0 | 0 | CHOICE | Dali's Three Pagodas — the tall one, or the twins? {\fs13}I'm yo |
-| 2026-11-22d | 25 | ×0.68 | 0 | 0 | SPECTACLE-FACT | Nine to nine. Six days a week. In China, it has a name: 996. |
-| 2026-11-22c | 909 | ×24.57 | 1 | 0 | CHOICE | City… or not city? China builds a whole one out of ice. {\fs13}I |
-| 2026-11-22b | 139 | ×3.76 | 0 | 0 | MISCONCEPTION | You think this turquoise water is photoshopped. {\fs13}I'm your  |
-| 2026-11-22a | 176 | ×4.76 | 0 | 0 | CHOICE | Beijing's Summer Palace: the lake, or the hill? {\fs13}I'm your  |
-| 2026-11-21d | 1008 | ×27.24 | 4 | 0 | PLAIN-FACT | A table for one. In China, that's not sad anymore — it's just a  |
-| 2026-11-21c | 127 | ×3.43 | 0 | 0 | MISCONCEPTION | The monsters in Black Myth: Wukong are made up. {\fs13}I'm your  |
-| 2026-11-21b | 72 | ×1.95 | 0 | 0 | MISCONCEPTION | You think these floating mountains are CGI from Avatar. {\fs13}I |
-| 2026-11-21a | 86 | ×2.32 | 0 | 0 | PLAIN-FACT | A heritage corridor in Nanjing. {\fs13}I'm your China Travel Exp |
-| 2026-11-20b | 190 | ×5.14 | 1 | 0 | PLAIN-FACT | This mountain looks painted. Half the comments call it fake. {\f |
-| 2026-11-20c | 1028 | ×27.78 | 1 | 0 | PLAIN-FACT | POV: you skipped the skyline for this. {\fs13}I'm your China Tra |
-| 2026-11-20d | 230 | ×6.22 | 1 | 0 | CHOICE | A roof crammed with clay figures — or carved halls below? Which  |
-| 2026-11-20a | 63 | ×1.70 | 0 | 0 | CHOICE | Flat ground — or a hidden tilt? {\fs13}I'm your China Travel Exp |
+| 2026-11-30d | 4 | ×0.08 | 0 | 0 | PRICE-SHOCK | $46 gets you into the biggest ice city on Earth — and every spri |
+| 2026-11-30c | 19 | ×0.37 | 0 | 0 | MISCONCEPTION | You think this skyline is CGI from a video game. It's a real Chi |
+| 2026-11-30b | 40 | ×0.77 | 0 | 0 | CHOICE | This Anhui village was deliberately laid out as a giant ox. Feng |
+| 2026-11-30a | 13 | ×0.25 | 0 | 0 | CHOICE | This round giant in Fujian holds a whole Hakka clan. Oldest apar |
+| 2026-11-29d | 2 | ×0.04 | 0 | 0 | PLAIN-FACT | Here's the night China first voted — with its thumbs. |
+| 2026-11-29c | 224 | ×4.31 | 9 | 0 | INSIDER | That panda at your local zoo? It isn't your country's — it's on  |
+| 2026-11-29b | 15 | ×0.29 | 0 | 0 | CHOICE | An 800-year-old town where 25,000 people still live — or a touri |
+| 2026-11-29a | 121 | ×2.33 | 1 | 0 | CHOICE | The Great Wall you climb — or the third that's already vanished? |
+| 2026-11-28d | 159 | ×3.06 | 3 | 0 | PLAIN-FACT | A quiet shift you won't see on a postcard. |
+| 2026-11-28c | 124 | ×2.38 | 1 | 0 | MISCONCEPTION | Americans are "Chinamaxxing" — copying Chinese habits off TikTok |
+| 2026-11-28b | 64 | ×1.23 | 0 | 0 | PLAIN-FACT | In China, red isn't just a colour — it's luck you hang on your d |
+| 2026-11-28a | 20 | ×0.38 | 0 | 0 | SPECTACLE-FACT | The Forbidden City hides about 13 km of drains underground. {\fs |
+| 2026-11-27d | 2 | ×0.04 | 0 | 0 | PLAIN-FACT | He'd already made a fortune in phones. |
+| 2026-11-27c | 26 | ×0.50 | 0 | 0 | CHOICE | See 10 sights in a day like China's "special-forces" tourists —  |
+| 2026-11-27b | 39 | ×0.75 | 0 | 0 | CHOICE | In China, everyone eats off the same shared plates. Warm traditi |
+| 2026-11-27a | 3 | ×0.06 | 0 | 0 | INSIDER | Everyone photographs the Terracotta Army — almost no one sees wh |
+| 2026-11-26d | 315 | ×6.06 | 2 | 0 | PLAIN-FACT | At her peak — she just stopped. |
+| 2026-11-26c | 37 | ×0.71 | 0 | 0 | MISCONCEPTION | Cash or your phone — which one actually gets you through a week  |
+| 2026-11-26b | 88 | ×1.69 | 0 | 0 | CHOICE | A whole country that naps after lunch — smart habit, or just sla |
+| 2026-11-26a | 39 | ×0.75 | 1 | 0 | INSIDER | This hall in Beijing hides a secret clock inside its pillars. {\ |
+| 2026-11-25d | 7 | ×0.13 | 0 | 0 | PLAIN-FACT | Owe a fortune: disappear, or pay it back in public. |
+| 2026-11-25c | 86 | ×1.65 | 0 | 0 | PLAIN-FACT | Half of TikTok is sipping hot water to "become more Chinese." In |
+| 2026-11-25b | 110 | ×2.12 | 0 | 0 | CHOICE | A park full of dancing grandmas at full volume — public nuisance |
+| 2026-11-25a | 319 | ×6.13 | 4 | 0 | CHOICE | Yungang's giant Buddha, or the 51,000 carved around it — which d |
+| 2026-11-24d | 94 | ×1.81 | 0 | 0 | SPECTACLE-FACT | China has the world's biggest high-speed rail — 350 km/h trains. |
+| 2026-11-24c | 27 | ×0.52 | 0 | 0 | SPECTACLE-FACT | In one shopping festival, China spent about 264 billion US dolla |
+| 2026-11-24b | 25 | ×0.48 | 0 | 0 | PLAIN-FACT | In the West, mahjong is a phone game you play alone. {\fs13}I'm  |
+| 2026-11-24a | 90 | ×1.73 | 0 | 0 | MISCONCEPTION | China has two imperial palaces — and most people only ever see o |
+| 2026-11-23d | 538 | ×10.35 | 4 | 0 | PLAIN-FACT | In a village in Shandong, a farmer sells hand-pulled noodles. |
+| 2026-11-23c | 716 | ×13.77 | 1 | 0 | MISCONCEPTION | POV: you land in Shenzhen — most people just pass through. {\fs1 |
+| 2026-11-23b | 149 | ×2.87 | 2 | 0 | PLAIN-FACT | This looks like CGI — a forest made of stone. {\fs13}I'm your Ch |
+| 2026-11-23a | 106 | ×2.04 | 0 | 0 | CHOICE | Dali's Three Pagodas — the tall one, or the twins? {\fs13}I'm yo |
+| 2026-11-22d | 24 | ×0.46 | 0 | 0 | SPECTACLE-FACT | Nine to nine. Six days a week. In China, it has a name: 996. |
+| 2026-11-22c | 910 | ×17.50 | 1 | 0 | CHOICE | City… or not city? China builds a whole one out of ice. {\fs13}I |
+| 2026-11-22b | 139 | ×2.67 | 0 | 0 | MISCONCEPTION | You think this turquoise water is photoshopped. {\fs13}I'm your  |
+| 2026-11-22a | 176 | ×3.38 | 0 | 0 | CHOICE | Beijing's Summer Palace: the lake, or the hill? {\fs13}I'm your  |
+| 2026-11-21d | 1008 | ×19.38 | 4 | 0 | PLAIN-FACT | A table for one. In China, that's not sad anymore — it's just a  |
+| 2026-11-21c | 127 | ×2.44 | 0 | 0 | MISCONCEPTION | The monsters in Black Myth: Wukong are made up. {\fs13}I'm your  |
+| 2026-11-21b | 72 | ×1.38 | 0 | 0 | MISCONCEPTION | You think these floating mountains are CGI from Avatar. {\fs13}I |
+| 2026-11-21a | 86 | ×1.65 | 0 | 0 | PLAIN-FACT | A heritage corridor in Nanjing. {\fs13}I'm your China Travel Exp |
 <!-- AUTO:END -->
