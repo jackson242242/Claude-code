@@ -3,6 +3,8 @@
 **Purpose:** Survey-level dialect meme repository for YouTube content pipeline covering 11 major Chinese regions/dialects.  
 **Cycle:** Daily research cycle appends/deepens one region per day across all 11 regions.  
 
+**2026-12-02 (Wed):** region = 广西/桂柳话 Guangxi (least-recently-updated: last HIT 09-16 栓Q; Cantonese 09-26 / Northeast 09-28 were MISS, all 11-xx regions newer). **诚实降级: 未新增词条 (honest MISS)** — 定向搜索(广西/桂柳话 网络流行语 梗 2026 新词)只返回全国性年度热榜(野生狗奶/我的身材很曼妙/丝瓜汤，非广西专属)与 B站「广西小剧场」视频标题(「广西人讲乱装句」倒装语序梗——真实存在的桂普语序特色，但仅视频标题单源，无法二源核实为本周期新生网络梗)→ 不重复不伪造，记录 miss(precedent 11-30 北京 / 09-26 粤语)。机会note: 「广西乱装句/桂普语序」若日后二源可证可做；库内已有 栓Q/车大炮/漏嘢/灰机。今日 config-authoritative 4 Shorts a/b/c/d@13/17/20/23Z 全英 → 方言味归社媒 caption。详见 RUNLOG 2026-12-02。
+
 **2026-11-30 (Mon):** region = 北京/Beijing (least-recently-updated: last touched ~10-08; Hunan 11-18 / Sichuan-Chongqing 11-17 / Hakka 11-16 / Minnan 11-15 / Shanghai 11-12 all more recent). **诚实降级: 未新增词条 (honest MISS)** — 定向搜索(北京话/京片子 网络流行语 梗 2026)只返回全国性年度榜单(主理人/邪修/爱你老己/活人感 等，非北京专属)、经典方言词(倍儿棒 bèir-bàng、儿化)与“玩梗致词穷”讨论(中新网 2026-09-28);无北京专属且可二源核实的全新网络梗 → 不重复不伪造，记录 miss(precedent 11-17 川渝 / 11-18 湘)。今日 config-authoritative 4 Shorts a/b/c/d@13/17/20/23Z 全英 → 方言味归社媒 caption。
 
 **2026-11-18 (Wed):** region = 湖南/Hunan (least-recently-updated: last touched ~09-05; Sichuan-Chongqing 11-17 / Hakka 11-16 / Minnan 11-15 / Shanghai 11-12 all more recent). **诚实降级: 未新增词条 (honest MISS)** — 定向搜索(湖南话/长沙话 网络流行语 梗 2026 塑普/霸得蛮)只返回全国性"玩梗/词穷"讨论(中新网/新湖南/人民日报),无湖南专属且可二源核实的全新网络梗;候选 霸得蛮/塑普 均为长期方言常用语(单源、非新生网络梗)→不重复不伪造,记录 miss(precedent 11-17 川渝 / 11-16 Hakka / 11-15 Minnan)。今日 config-authoritative 4 Shorts a/b/c/d@13/17/20/23Z 全英(owner 08-30)→方言味归社媒 caption。详见 RUNLOG 2026-11-18。  
