@@ -1,3 +1,33 @@
+## 2026-12-03 post-mortem (baseline = 14d median views of Shorts ≥3d old: 90)
+- 2026-12-01 b 2fhwuWMC1p4 | 73v 0L 0C @2d | ×0.81 | baseline | A Town on Stilts Over a River: Real Heritage, or Rebuilt? Fenghuang | 
+- 2026-12-01 c KN36HpP7p-8 | 53v 1L 0C @2d | ×0.59 | baseline | Tourists Film China's Taxis Like Sci-Fi — Because No One's Driving | C
+- 2026-12-02 b e_5F13AxyI8 | 53v 0L 0C @1d | ×0.59 | baseline | Tom Cruise Filmed Here — Living Canal Town, or a Movie Set? Xitang | C
+- 2026-12-02 c q1kTI0x5lA8 | 47v 0L 0C @1d | ×0.52 | baseline | You Think This Is Japan. It's China. | China Travel Expert
+- 2026-12-02 a 7oaefUqQ5HI | 43v 0L 0C @1d | ×0.48 | LOSER — avoid this shape today | Climb It by Day, or Catch the Night Lights? Xi'an's Wild Goose Pagoda 
+- 2026-12-01 a XF9RUgMvIWc | 30v 0L 0C @2d | ×0.33 | LOSER — avoid this shape today | Climb the Tower, or Row the Lake? Beijing's Summer Palace | China Trav
+- 2026-12-02 d YyGADrL-_9g | 23v 0L 0C @1d | ×0.26 | LOSER — avoid this shape today | 9 Billion Trips — and It Costs the Same to Stand as to Sit | China Tra
+- 2026-12-01 d FcewlUdhqig | 2v 0L 0C @2d | ×0.02 | LOSER — avoid this shape today | The China Haul: Why Tourists Fly Home With Full Suitcases | China Trav
+- like-rate (fresh Shorts): 0.31% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 56v (n=106) · 72h 56v (n=102)
+- 2026-12-01 b fmt:F4 2fhwuWMC1p4 | 48h 73v 0L 0C | 72h — | A Town on Stilts Over a River: Real Heritage, or Rebuilt? Fe
+- 2026-12-01 a fmt:F4 XF9RUgMvIWc | 48h 30v 0L 0C | 72h — | Climb the Tower, or Row the Lake? Beijing's Summer Palace | 
+- 2026-11-30 d fmt:- PKl9mKuueXg | 48h ~4v 0L 0C | 72h — | The $46 City That Melts Away Every Spring | China Travel Exp
+- 2026-11-30 c fmt:F4 kMz0QSemtfQ | 48h ~199v 2L 0C | 72h — | People Think This City Is CGI — Then a Train Goes Through a 
+- 2026-11-30 b fmt:F4 PO-kTLyECbM | 48h 38v 0L 0C | 72h 40v 0L 0C | This Chinese Village Was Built as a Giant Ox — Genius, or a 
+- 2026-11-30 a fmt:F4 e89wxT3kqEw | 48h 14v 0L 0C | 72h 14v 0L 0C | A Clan Under One Roof: Oldest Apartment Block — or a Fortres
+- 2026-11-29 d fmt:- WmsR49N5Mc0 | 48h ~2v 0L 0C | 72h ~2v 0L 0C | The Night 400 Million Chinese Voted — by Text Message | Chin
+- 2026-11-29 c fmt:F4 PnhWEx2jzbU | 48h ~224v 9L 0C | 72h ~224v 9L 0C | Every Panda on Earth Is on Loan From China — Even the Babies
+- 2026-11-29 b fmt:F4 2fAprf9j85Q | 48h 15v 0L 0C | 72h 17v 0L 0C | 25,000 People Still Live Here — Is Lijiang a Living Town or 
+- 2026-11-29 a fmt:F4 Y7iBtGXJo3o | 48h 121v 1L 0C | 72h 121v 1L 0C | The Great Wall Everyone Climbs — or the Third That's Vanishi
+- 2026-11-28 d fmt:- RgMLe_-N9Vk | 48h ~144v 3L 0C | 72h ~159v 3L 0C | China's Cities Became Cat Cities — Pets Now Outnumber Little
+- 2026-11-28 c fmt:F4 8QCuVCEVkuM | 48h ~118v 0L 0C | 72h ~124v 1L 0C | Chinamaxxing: Which 'Become Chinese' Habits Are Actually Rea
+- 2026-11-28 b fmt:F4 GzwLip6ZXvc | 48h 64v 0L 0C | 72h 64v 0L 0C | Why China Hangs Red Everywhere — and White Is for Funerals |
+- 2026-11-28 a fmt:- gLTdPBPlP0o | 48h 20v 0L 0C | 72h 20v 0L 0C | 13 km of Forbidden City Drains You Never See | China Travel 
+- 2026-11-27 d fmt:- nHwQCfe3Om0 | 48h ~2v 0L 0C | 72h ~2v 0L 0C | He Already Won in Phones. Then He Bet It All on a Car. | Chi
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-02 post-mortem (baseline = 14d median views of Shorts ≥3d old: 90)
 - 2026-11-30 c kMz0QSemtfQ | 184v 2L 0C @2d | ×2.04 | WINNER — replicate this hook shape today | People Think This City Is CGI — Then a Train Goes Through a Building |
 - 2026-12-01 b 2fhwuWMC1p4 | 72v 0L 0C @1d | ×0.80 | baseline | A Town on Stilts Over a River: Real Heritage, or Rebuilt? Fenghuang | 

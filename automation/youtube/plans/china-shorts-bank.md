@@ -39,6 +39,7 @@
 - Double 11: how a singles' joke became the biggest shopping day
 
 ## 3. 社会背景
+- The line that decides who gets winter heat: Qinling–Huai River [used 2026-12-03 slot d — fmt:E PRICE-SHOCK; 1950s boundary ~33°N/0°C Jan isotherm, north central heating ~18°C Nov15–Mar15 vs south none, indoors can be <15°C; sources Wikipedia Qinling–Huaihe + Radii + China Daily 2023 + MDPI 2019 + Beijing gov + CGTN. Did NOT say "free".]
 - "996": what the numbers mean [used 2026-11-22 slot d — STAKES, 72h/wk + 2021 Supreme Court ruling]
 - "Involution" (neijuan): the word a generation uses for burnout
 - Why millions sit the civil-service exam

@@ -1,3 +1,7 @@
+## 2026-12-03 (Thu vidIQ pulse, 7d 11-26..12-03, 5 credits, bal 145; YouTube Analytics API still 403)
+- channel 7d: views 1610 · engagedViews 388 · watch 146 min · subs +3/-2 (net +1) · likes 18 · comments 0 · like-rate ~1.1% of engaged.
+- Read: reach ~1.6k/wk (slightly below 11-16's 1.8k); net +1 sub (subscribers are the goal — still the bottleneck); comments 0 (comment-seed BLOCKED, no force-ssl). No single pillar breakout at channel grain; per-video winners = trend/pop slot c + strong CHOICE slot a (postmortem). No queue reorder triggered.
+
 ## 2026-11-16 (Mon vidIQ pulse, 7d 11-09..11-16, 5 credits; YouTube Analytics API still 403)
 - channel 7d: views 1819 · watch 160 min · subs +1/-1 (net 0) · likes 12 · comments 0 · like-rate ~0.66%.
 - Read: views holding ~1.8k/wk (vs ~prior weeks); comments still 0 (comment-seed BLOCKED, no force-ssl); net subs flat. No single pillar/style breakout visible at channel grain — per-video breakout is the F4 heritage cohort (postmortem). No queue reorder triggered.
