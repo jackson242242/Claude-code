@@ -1,3 +1,33 @@
+## 2026-12-04 post-mortem (baseline = 14d median views of Shorts ≥3d old: 86)
+- 2026-12-02 b e_5F13AxyI8 | 56v 0L 0C @2d | ×0.65 | baseline | Tom Cruise Filmed Here — Living Canal Town, or a Movie Set? Xitang | C
+- 2026-12-02 c q1kTI0x5lA8 | 46v 0L 0C @2d | ×0.53 | baseline | You Think This Is Japan. It's China. | China Travel Expert
+- 2026-12-02 a 7oaefUqQ5HI | 42v 0L 0C @2d | ×0.49 | LOSER — avoid this shape today | Climb It by Day, or Catch the Night Lights? Xi'an's Wild Goose Pagoda 
+- 2026-12-03 b OIhrxIvEhqs | 32v 0L 0C @1d | ×0.37 | LOSER — avoid this shape today | Was China's Prettiest Water Town Rebuilt as a Stage? Wuzhen | China Tr
+- 2026-12-03 c 0rAcBoDrgKk | 30v 0L 0C @1d | ×0.35 | LOSER — avoid this shape today | Fortune Cookies Aren't Chinese — You Won't Find One in China | China T
+- 2026-12-02 d YyGADrL-_9g | 23v 0L 0C @2d | ×0.27 | LOSER — avoid this shape today | 9 Billion Trips — and It Costs the Same to Stand as to Sit | China Tra
+- 2026-12-03 a FtgngBQbgL4 | 17v 0L 0C @1d | ×0.20 | LOSER — avoid this shape today | Suzhou Has 9 UNESCO Gardens — Which One Gets Your Afternoon? | China T
+- 2026-12-03 d Ld37X5YQMmY | 7v 0L 0C @1d | ×0.08 | LOSER — avoid this shape today | A Single Line Decides Which Half of China Gets Winter Heat | China Tra
+- like-rate (fresh Shorts): 0.00% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 56v (n=106) · 72h 64v (n=102)
+- 2026-12-02 b fmt:F4 e_5F13AxyI8 | 48h 56v 0L 0C | 72h — | Tom Cruise Filmed Here — Living Canal Town, or a Movie Set? 
+- 2026-12-02 a fmt:F4 7oaefUqQ5HI | 48h 42v 0L 0C | 72h — | Climb It by Day, or Catch the Night Lights? Xi'an's Wild Goo
+- 2026-12-01 d fmt:- FcewlUdhqig | 48h ~2v 0L 0C | 72h — | The China Haul: Why Tourists Fly Home With Full Suitcases | 
+- 2026-12-01 c fmt:F4 KN36HpP7p-8 | 48h ~53v 1L 0C | 72h — | Tourists Film China's Taxis Like Sci-Fi — Because No One's D
+- 2026-12-01 b fmt:F4 2fhwuWMC1p4 | 48h 73v 0L 0C | 72h 74v 0L 0C | A Town on Stilts Over a River: Real Heritage, or Rebuilt? Fe
+- 2026-12-01 a fmt:F4 XF9RUgMvIWc | 48h 30v 0L 0C | 72h 31v 0L 0C | Climb the Tower, or Row the Lake? Beijing's Summer Palace | 
+- 2026-11-30 d fmt:- PKl9mKuueXg | 48h ~4v 0L 0C | 72h ~5v 0L 0C | The $46 City That Melts Away Every Spring | China Travel Exp
+- 2026-11-30 c fmt:F4 kMz0QSemtfQ | 48h ~199v 2L 0C | 72h ~232v 2L 0C | People Think This City Is CGI — Then a Train Goes Through a 
+- 2026-11-30 b fmt:F4 PO-kTLyECbM | 48h 38v 0L 0C | 72h 40v 0L 0C | This Chinese Village Was Built as a Giant Ox — Genius, or a 
+- 2026-11-30 a fmt:F4 e89wxT3kqEw | 48h 14v 0L 0C | 72h 14v 0L 0C | A Clan Under One Roof: Oldest Apartment Block — or a Fortres
+- 2026-11-29 d fmt:- WmsR49N5Mc0 | 48h ~2v 0L 0C | 72h ~2v 0L 0C | The Night 400 Million Chinese Voted — by Text Message | Chin
+- 2026-11-29 c fmt:F4 PnhWEx2jzbU | 48h ~224v 9L 0C | 72h ~224v 9L 0C | Every Panda on Earth Is on Loan From China — Even the Babies
+- 2026-11-29 b fmt:F4 2fAprf9j85Q | 48h 15v 0L 0C | 72h 17v 0L 0C | 25,000 People Still Live Here — Is Lijiang a Living Town or 
+- 2026-11-29 a fmt:F4 Y7iBtGXJo3o | 48h 121v 1L 0C | 72h 121v 1L 0C | The Great Wall Everyone Climbs — or the Third That's Vanishi
+- 2026-11-28 d fmt:- RgMLe_-N9Vk | 48h ~144v 3L 0C | 72h ~159v 3L 0C | China's Cities Became Cat Cities — Pets Now Outnumber Little
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-03 post-mortem (baseline = 14d median views of Shorts ≥3d old: 90)
 - 2026-12-01 b 2fhwuWMC1p4 | 73v 0L 0C @2d | ×0.81 | baseline | A Town on Stilts Over a River: Real Heritage, or Rebuilt? Fenghuang | 
 - 2026-12-01 c KN36HpP7p-8 | 53v 1L 0C @2d | ×0.59 | baseline | Tourists Film China's Taxis Like Sci-Fi — Because No One's Driving | C
