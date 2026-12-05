@@ -3,6 +3,8 @@
 **Purpose:** Survey-level dialect meme repository for YouTube content pipeline covering 11 major Chinese regions/dialects.  
 **Cycle:** Daily research cycle appends/deepens one region per day across all 11 regions.  
 
+**2026-12-05 (Sat):** region = 粤语/Cantonese (least-recently-updated: last 09-26 MISS; 广西 12-02 / 北京 11-30 / 湘 11-18 / 川渝 11-17 / 客家 11-16 / 闽南 11-15 / 沪 11-12 皆较新). **诚实降级: 未新增词条 (honest MISS)** — 定向搜索(Cantonese internet slang 2026 / 粤语网络新梗)只返回学习向综述(migaku / timeout / HKBU 学生刊物),候选 Siu4(笑4=笑死,笑到不行)、Kam(尷,尴尬)、firm(一切顺利) 均为香港网络长期用语且仅学习向单层来源,非本周期可二源核实的全新网络梗;粤语常见词库内已多 → 不重复不伪造,记录 miss(precedent 09-26 粤语)。机会note:「Siu4/笑4」清洁、旅游中性、释义清楚,若日后得到更硬的二源可收录。今日 config-authoritative 4 Shorts a/b/c/d@13/17/20/23Z 全英 → 方言味归社媒 caption。详见 RUNLOG 2026-12-05。
+
 **2026-12-02 (Wed):** region = 广西/桂柳话 Guangxi (least-recently-updated: last HIT 09-16 栓Q; Cantonese 09-26 / Northeast 09-28 were MISS, all 11-xx regions newer). **诚实降级: 未新增词条 (honest MISS)** — 定向搜索(广西/桂柳话 网络流行语 梗 2026 新词)只返回全国性年度热榜(野生狗奶/我的身材很曼妙/丝瓜汤，非广西专属)与 B站「广西小剧场」视频标题(「广西人讲乱装句」倒装语序梗——真实存在的桂普语序特色，但仅视频标题单源，无法二源核实为本周期新生网络梗)→ 不重复不伪造，记录 miss(precedent 11-30 北京 / 09-26 粤语)。机会note: 「广西乱装句/桂普语序」若日后二源可证可做；库内已有 栓Q/车大炮/漏嘢/灰机。今日 config-authoritative 4 Shorts a/b/c/d@13/17/20/23Z 全英 → 方言味归社媒 caption。详见 RUNLOG 2026-12-02。
 
 **2026-11-30 (Mon):** region = 北京/Beijing (least-recently-updated: last touched ~10-08; Hunan 11-18 / Sichuan-Chongqing 11-17 / Hakka 11-16 / Minnan 11-15 / Shanghai 11-12 all more recent). **诚实降级: 未新增词条 (honest MISS)** — 定向搜索(北京话/京片子 网络流行语 梗 2026)只返回全国性年度榜单(主理人/邪修/爱你老己/活人感 等，非北京专属)、经典方言词(倍儿棒 bèir-bàng、儿化)与“玩梗致词穷”讨论(中新网 2026-09-28);无北京专属且可二源核实的全新网络梗 → 不重复不伪造，记录 miss(precedent 11-17 川渝 / 11-18 湘)。今日 config-authoritative 4 Shorts a/b/c/d@13/17/20/23Z 全英 → 方言味归社媒 caption。

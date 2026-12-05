@@ -41,6 +41,7 @@
 ## 3. 社会背景
 - The line that decides who gets winter heat: Qinling–Huai River [used 2026-12-03 slot d — fmt:E PRICE-SHOCK; 1950s boundary ~33°N/0°C Jan isotherm, north central heating ~18°C Nov15–Mar15 vs south none, indoors can be <15°C; sources Wikipedia Qinling–Huaihe + Radii + China Daily 2023 + MDPI 2019 + Beijing gov + CGTN. Did NOT say "free".]
 - "996": what the numbers mean [used 2026-11-22 slot d — STAKES, 72h/wk + 2021 Supreme Court ruling]
+- Spring Festival fireworks: the ban, and why cities are easing it [new 2026-12-05] [used 2026-12-05 slot d — fmt:E STAKES; 2,000-yr firecracker tradition (scare off the monster Nian) vs air pollution + burn injuries; 2014 survey 80%+ say fireworks seriously hurt air quality; Beijing citywide ban since 2022; Guangdong 2024 + Shanxi 2025 eased to set times/marked zones after public pushback; sources Sixth Tone https://www.sixthtone.com/news/1012011 + Wikipedia "Fireworks bans in China" + China Daily 2024/2025 + RFA 2023. Neutral framing, no policy judgement, either-or close.]
 - "Involution" (neijuan): the word a generation uses for burnout
 - Why millions sit the civil-service exam
 - The only-child generation grows up

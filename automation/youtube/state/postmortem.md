@@ -1,3 +1,37 @@
+## 2026-12-05 post-mortem (baseline = 14d median views of Shorts ≥3d old: 82)
+- 2026-12-04 a 5-Rc33ytesc | 121v 0L 0C @1d | ×1.48 | baseline | Temple of Heaven: Nearly 4x the Forbidden City, and Tourists Skip It |
+- 2026-12-04 c JlHElp11imw | 66v 0L 0C @1d | ×0.80 | baseline | The Terracotta Army Was Never Grey — It Was Painted, and the Color Van
+- 2026-12-04 b 6oGFOeKj_Co | 39v 0L 0C @1d | ×0.48 | LOSER — avoid this shape today | The Soup Goes In Solid — Who Invented the Soup Dumpling? | China Trave
+- 2026-12-03 c 0rAcBoDrgKk | 29v 0L 0C @2d | ×0.35 | LOSER — avoid this shape today | Fortune Cookies Aren't Chinese — You Won't Find One in China | China T
+- 2026-12-03 b OIhrxIvEhqs | 28v 0L 0C @2d | ×0.34 | LOSER — avoid this shape today | Was China's Prettiest Water Town Rebuilt as a Stage? Wuzhen | China Tr
+- 2026-12-03 d Ld37X5YQMmY | 23v 0L 0C @2d | ×0.28 | LOSER — avoid this shape today | A Single Line Decides Which Half of China Gets Winter Heat | China Tra
+- 2026-12-04 d eqxaWRp2q7A | 23v 0L 0C @1d | ×0.28 | LOSER — avoid this shape today | China's Red Envelopes Went Digital — 46 Billion in 6 Days | China Trav
+- 2026-12-03 a FtgngBQbgL4 | 16v 0L 0C @2d | ×0.20 | LOSER — avoid this shape today | Suzhou Has 9 UNESCO Gardens — Which One Gets Your Afternoon? | China T
+- 2026-12-05 a oKGRdeqy5w0 | 0v 0L 0C @0d | ×0.00 | LOSER — avoid this shape today | The Great Wall Isn't All Brick — Only ~8,850 of 21,196 km | China Trav
+- 2026-12-05 b QoMEdlLJIW4 | 0v 0L 0C @0d | ×0.00 | LOSER — avoid this shape today | North Dumplings or South Rice Cake? The Chinese New Year Food Divide |
+- 2026-12-05 c WTvq6A1qrlU | 0v 0L 0C @0d | ×0.00 | LOSER — avoid this shape today | China's 打卡 (Daka) Tourism: Queue for the Photo, or Skip It for the Rea
+- 2026-12-05 d aV0cmgEYRlE | 0v 0L 0C @0d | ×0.00 | LOSER — avoid this shape today | China's New Year Went Quiet: Why Cities Banned Fireworks — and Started
+- like-rate (fresh Shorts): 0.00% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 56v (n=106) · 72h 57v (n=102)
+- 2026-12-03 b fmt:F4 OIhrxIvEhqs | 48h 28v 0L 0C | 72h — | Was China's Prettiest Water Town Rebuilt as a Stage? Wuzhen 
+- 2026-12-03 a fmt:F4 FtgngBQbgL4 | 48h 16v 0L 0C | 72h — | Suzhou Has 9 UNESCO Gardens — Which One Gets Your Afternoon?
+- 2026-12-02 d fmt:- YyGADrL-_9g | 48h ~23v 0L 0C | 72h — | 9 Billion Trips — and It Costs the Same to Stand as to Sit |
+- 2026-12-02 c fmt:F4 q1kTI0x5lA8 | 48h ~46v 0L 0C | 72h — | You Think This Is Japan. It's China. | China Travel Expert
+- 2026-12-02 b fmt:F4 e_5F13AxyI8 | 48h 56v 0L 0C | 72h 53v 0L 0C | Tom Cruise Filmed Here — Living Canal Town, or a Movie Set? 
+- 2026-12-02 a fmt:F4 7oaefUqQ5HI | 48h 42v 0L 0C | 72h 42v 0L 0C | Climb It by Day, or Catch the Night Lights? Xi'an's Wild Goo
+- 2026-12-01 d fmt:- FcewlUdhqig | 48h ~2v 0L 0C | 72h ~3v 0L 0C | The China Haul: Why Tourists Fly Home With Full Suitcases | 
+- 2026-12-01 c fmt:F4 KN36HpP7p-8 | 48h ~53v 1L 0C | 72h ~53v 1L 0C | Tourists Film China's Taxis Like Sci-Fi — Because No One's D
+- 2026-12-01 b fmt:F4 2fhwuWMC1p4 | 48h 73v 0L 0C | 72h 74v 0L 0C | A Town on Stilts Over a River: Real Heritage, or Rebuilt? Fe
+- 2026-12-01 a fmt:F4 XF9RUgMvIWc | 48h 30v 0L 0C | 72h 31v 0L 0C | Climb the Tower, or Row the Lake? Beijing's Summer Palace | 
+- 2026-11-30 d fmt:- PKl9mKuueXg | 48h ~4v 0L 0C | 72h ~5v 0L 0C | The $46 City That Melts Away Every Spring | China Travel Exp
+- 2026-11-30 c fmt:F4 kMz0QSemtfQ | 48h ~199v 2L 0C | 72h ~232v 2L 0C | People Think This City Is CGI — Then a Train Goes Through a 
+- 2026-11-30 b fmt:F4 PO-kTLyECbM | 48h 38v 0L 0C | 72h 40v 0L 0C | This Chinese Village Was Built as a Giant Ox — Genius, or a 
+- 2026-11-30 a fmt:F4 e89wxT3kqEw | 48h 14v 0L 0C | 72h 14v 0L 0C | A Clan Under One Roof: Oldest Apartment Block — or a Fortres
+- 2026-11-29 d fmt:- WmsR49N5Mc0 | 48h ~2v 0L 0C | 72h ~2v 0L 0C | The Night 400 Million Chinese Voted — by Text Message | Chin
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-04 post-mortem (baseline = 14d median views of Shorts ≥3d old: 86)
 - 2026-12-02 b e_5F13AxyI8 | 56v 0L 0C @2d | ×0.65 | baseline | Tom Cruise Filmed Here — Living Canal Town, or a Movie Set? Xitang | C
 - 2026-12-02 c q1kTI0x5lA8 | 46v 0L 0C @2d | ×0.53 | baseline | You Think This Is Japan. It's China. | China Travel Expert
