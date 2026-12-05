@@ -1,0 +1,173 @@
+# HOOKS.md — 钩子学习库（owner 2026-09-20 直令：每条用能引发讨论的钩子 → 发完分析 → 沉淀这里 → 下一条先学这里）
+
+> **每天的 run 必须先读本文件再写第 1 条字幕**，收工时跑
+> `NODE_USE_ENV_PROXY=1 node scripts/hook-ledger.mjs` 自动更新下半部分实测数据。
+> 上半部分（铁律 + 模板库）是人写的，只有拿到新结论才手动改。
+
+## 铁律
+1. **第 1 条字幕 = 钩子 = 标题**，三者同一句话，0-3 秒内说完。
+2. **必须 discussion-worthy**：观众看完这一句要能"想回一句"。判据三选一——
+   **能不同意**（观点）/ **要做选择**（二选一）/ **被推翻认知**（他原本以为的错了）。
+   只是"知道了一个事实"= 不合格（我们 274 条 0 评论就是这么来的）。
+3. 必须含数字/价格/倍数（HOOK v4 不变）——数字给讨论提供**可争论的锚**。
+4. 钩子里的每个数字当次双源核实；不确定就换选题，不许模糊化蒙混。
+5. 一条只争一件事。钩子里塞两个论点 = 观众一个都不回。
+6. **同龄才比、样本够才下结论、POV 句式只给第一人称画面（2026-10-17，POV 8 周计划）**：
+   - 钩子只在**同龄**比（48h / 72h ±6h，看 postmortem 的 EQUAL-AGE 段），同时对比两条基线：
+     近 28 天同龄中位、固定的 09-15..09-30 同龄中位（后者要 Analytics API 开通才算得出，
+     没开就注明"仅一条基线"）。postmortem 标了 LOW-REACH DAY（外部对照组信号）的样本不算。
+   - **n≥6 条干净样本之前，任何类型都不叫"已验证"，也不叫"避免"。** 下方 AUTO 区
+     "已验证（≥3 条）""避免"的标签在 hook-ledger.mjs 改代码前只作参考。
+     例：现在"MISCONCEPTION 偏弱"只有 n=3，**没有被证明**。
+   - **"POV:" 和 "Would you…?" 句式只用于 F1/F2**（第一人称画面）。账本里配航拍/风景
+     库存的这类标题只拿到个位数到二十几播放。F3/F4 改用 "X or Y — which?" 形式。
+7. **人称、地名、数字的诚实（2026-10-17）**：
+   - "I / my / we" 只用在老板自己拍的素材（F1）上；库存/授权素材只用 "you"。
+     固定品牌句 "I'm your China Travel Expert" 不算亲身经历，保留。
+   - 地名只说在素材 slug / Commons 文件名点了名的片段上（pov-library 的 `placeSpeakable`）；
+     px-39312225 只能说 "Great Wall"，不说哪一段。
+   - 速度、台阶数、距离、路线等数字，只有来源覆盖到**这个片段或这个地点**才写；否则不写。
+
+## 古建筑版例句（2026-10-19 起全部槽位都是古建筑；数字发布当次重核，来源见 plans/architecture-facts.md）
+（以下全部取自 queue 里已核验的 `arch-*` 选题和价格研究；新写法照这个句型，数字一律当次重核。）
+- DEBATE："Forbidden City's 9,999 rooms? Surveys count 8,886. What counts?"（arch-01）/
+  "Real or rebuilt? Is this pagoda still 'ancient'? Tell me I'm wrong."（格式建议 R6，年份当次核）
+- STAKES："No same-day tickets: Forbidden City releases them 7 days ahead, 20:00."（arch-02）
+- PRICE-SHOCK（F3）："Versailles: €35. The Forbidden City: ¥60 — under €8."（arch-06）/
+  诚实反差也做："Rome's Colosseum: $20. Xi'an's Terracotta Army: $18. Same price — which?"（价格研究 07）
+- CHOICE（F4 写成 "X or Y — which?"，不用 "Would you…?"）："Walking Dubrovnik's walls: $45.
+  Xi'an's 13.7 km Ming wall: $8. Which wall?"（价格研究 05，仅夏季价）
+- INSIDER（还缺样本）："Count the roof beasts: only one building in China has 10."（arch-04）
+- MISCONCEPTION（偏弱，少用）："The Forbidden City opened in 1420. Its biggest hall? Built 1695."（arch-05）
+
+## 模板库（按讨论强度排序，括号内为实测代号）
+### A. DEBATE 观点分裂（最强，必然有人反对）
+- "X is the most overrated stop in <city>. Here's where locals go instead."
+- "Skip <famous site>. The one 20 minutes away is better and free."
+- "<City A> beats <City B> for first-timers — and it's not close."
+- 山野版："Skip Wuzhen's ¥190 ticket — this water town is free to enter." /
+  "China's biggest Miao village: 1,000 stilt houses for ¥90 — real, or a theme park? Tell me I'm wrong."
+### B. CHOICE 二选一（逼站队，回复成本最低）
+- "$240 train or $28 raft — which trip are you booking?"
+- "Street food stall or hotel breakfast in China? Pick one."
+- **山野版（2026-09-26 竞品实测：同一句 "Would you walk this mountain path for free?"
+  一周内两条 1.1M + 0.7M 播放，见 state/competitors.md）**——2026-10-19 起 "Would you…?"
+  只配 F1/F2 第一人称画面（铁律 6）；F4 把同样的选择写成 "X or Y — which?"：
+  "Would you walk this path for $30? 3,000 stone pillars, one ticket." /
+  "99 hairpin bends or the world's longest cable car — which way up Tianmen?" /
+  "Guilin or Zhangjiajie for your first China trip? Pick one."
+### C. MISCONCEPTION 认知推翻（"我一直以为…"）
+- "Everyone thinks you need cash in China. You need neither cash nor a card."
+- "You don't need a visa for <N> days. Most travellers still book one."
+- 山野版："Everyone thinks China's parks are cheap. Zhangjiajie costs the same as Yosemite." /
+  "This 'forest' is a 270-million-year-old sea floor."
+### D. STAKES 利害（会痛，所以会问）
+- "This one mistake voids your visa-free entry."
+- "Book the wrong train seat and you stand for 5 hours."
+### E. PRICE-SHOCK 价格反差（引发"真的假的/我那边不是这样"）
+- "Switzerland's famous train: $290. Same view in China: $25."
+- 山野版："Antelope Canyon: a $90 tour. China's rainbow hills: $10 at the gate." /
+  "Bolivia's salt flat: a $150 tour. China's mirror of the sky: ¥60 and a bullet train."
+- 实测注意（n=7，×0.82）：**小差价没人回**（$27 vs $7 打车 ×0.52）；要 ≥4 倍、且是观众
+  自己付过的东西（按摩 $25 vs $120 ×4.11）。
+### F. INSIDER 内行信息（引发"还有哪里？"）
+- "Locals never queue here — they enter from the north gate."
+- INSIDER 的样本从 F1 的 R-07 来（owner-recuts.json）。
+### G. POV 第一人称（2026-10-17；只用于 F1/F2，[verify] = 发布当次双源核实后才填，填不了就删掉那半句）
+- F1（老板素材重剪，钩子见 plans/owner-recuts.json）：
+  "Stairs or SLIDE down the Great Wall?"（R-01；票价两源核实后可改成
+  "Would you pay ¥[verify] to slide down the Great Wall?"）/
+  "Forbidden City sold out? Tickets drop 7 days ahead — here's Plan B on foot"（R-02）/
+  "5 am city or 6:30 am mountains — which do you wake up to?"（R-04；时间只取自文件元数据）
+- F2（授权 POV，只用 `placeSpeakable`）：
+  "POV: Hong Kong's double-decker tram — HK$[verify] for this view. Would you ride it?"（**只在 cityScope = approved 时用**——城市 POV 未获批前 F2 只用非城市片段；香港只做旅游）/
+  "Window seat on a D-train: misty hills, small villages. Train or plane?"（**只配 wm-c02**：
+  画面就是雾山和村庄；wm-c01 是城市和工地，不配这句；不写时速）/
+  "POV: temple steps in Dali's old town. Keep climbing or turn back?"（不写台阶数）
+- F3（价格卡）："Mutianyu toboggan: ¥[verify]. A US alpine coaster: $[verify]. Which would you ride?"
+  （**不配老板的慕田峪镜头**：那些镜头 10-22 发 R-01，与它成对的 R-08 永远不能再发，
+  任何老板镜头 8 周内也不能复用。只能配 slug 写明 Mutianyu 的 Pexels 片段（10-17 为 0 条）
+  或 MAP-FORMAT；都没有就不做这条）
+### ❌ PLAIN-FACT / SPECTACLE-FACT 纯知识卡（不是钩子类型）
+- "苏绣一根丝线劈成 48 股" —— 无可回复点。要用必须改写成 A-F 之一：
+  "Machine embroidery costs 1/50 of this. Can you tell them apart?"
+- **2026-09-26 复盘（owner："hook 做得不足"）**：09-20 建库后 6 天，22 条里 16 条仍是
+  SPECTACLE-FACT/PLAIN-FACT（数字 + 无争论点），讨论型每类只攒到 1-2 条样本，
+  等于没学到东西。根因：旧排行榜把"播放高于中位数"的数字卡也列进"下一条用"。
+  已改：脚本只推荐讨论型；`今日三槽依次用` 是**指派**不是菜单；样本 <3 的类型必须排进去
+  补样本；非讨论型每天 ≤1（只限 slot d 路线超级数字）、每周 ≤3，AUTO 区打印配额。
+- 数字卡唯一合法用法：做 A-F 钩子里的**锚**（"3,000 pillars" 放进 "Would you walk…"）。
+
+## 收尾必须承接钩子
+钩子提出的争论，最后一条字幕要把话筒递出去（either-or 提问 / "tell me I'm wrong"），
+并由 `scripts/youtube-comment.mjs` 把同一个问题发成第一条评论。
+
+## 每条视频上传后写入账本
+run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 标 `HOOK-NEW:<描述>`，
+连续 3 条同写法 ×基准 ≥1.3 则由人（我）在本文件模板库新增一类。
+
+
+<!-- AUTO:BEGIN — rewritten by scripts/hook-ledger.mjs, do not hand-edit below -->
+## 📊 实测排行（2026-12-05，近 30 天、满 3 天的 112 条；baseline 中位数 57 播放）
+
+| 钩子类型 | 讨论型? | 条数 | 均播放 | 相对基准 | 点赞率 | 评论 | 评/千播 |
+|---|---|---|---|---|---|---|---|
+| DEBATE | ✅ | 2 ⚠️样本不足 | 532 | ×9.32 | 0.38% | 0 | 0 |
+| MISCONCEPTION | ✅ | 9 | 210 | ×3.68 | 0.26% | 0 | 0 |
+| CHOICE | ✅ | 25 | 200 | ×3.5 | 0.56% | 0 | 0 |
+| PLAIN-FACT | ❌ 数字锚而已 | 35 | 168 | ×2.96 | 0.36% | 0 | 0 |
+| PRICE-SHOCK | ✅ | 10 | 126 | ×2.21 | 0.56% | 0 | 0 |
+| INSIDER | ✅ | 3 | 92 | ×1.61 | 3.64% | 0 | 0 |
+| SPECTACLE-FACT | ❌ 数字锚而已 | 28 | 71 | ×1.25 | 0.55% | 0 | 0 |
+
+**今日三槽依次用（a / c / d）**：MISCONCEPTION / CHOICE / PRICE-SHOCK
+**已验证（≥3 条且 ≥×1.0）**：MISCONCEPTION / CHOICE / PRICE-SHOCK / INSIDER
+**补样本（<3 条，必须排进去才学得到）**：STAKES(0) / DEBATE(2)
+**避免**：SPECTACLE-FACT / PLAIN-FACT 永远不是钩子类型（数字只能放进讨论型钩子里）
+**非讨论型配额**：近 7 天已用 9/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 19/28 — **超额，本周剩余全部讨论型**
+
+## 📒 近期逐条账本（新→旧）
+
+| 日期 | 播放 | ×基准 | 赞 | 评 | 类型 | 钩子原文 |
+|---|---|---|---|---|---|---|
+| 2026-12-04d | 23 | ×0.40 | 0 | 0 | PLAIN-FACT | Here's a Lunar New Year tradition that quietly went digital. |
+| 2026-12-04c | 66 | ×1.16 | 0 | 0 | STAKES | You picture the Terracotta Army as grey clay soldiers. They were |
+| 2026-12-04b | 39 | ×0.68 | 0 | 0 | INSIDER | The soup inside a Chinese soup dumpling goes in as a solid — and |
+| 2026-12-04a | 121 | ×2.12 | 0 | 0 | DEBATE | Beijing's Temple of Heaven is nearly 4x the size of the Forbidde |
+| 2026-12-03d | 23 | ×0.40 | 0 | 0 | STAKES | Here's a line most tourists never hear about. |
+| 2026-12-03c | 29 | ×0.51 | 0 | 0 | MISCONCEPTION | You think fortune cookies are Chinese? {\fs13}I'm your China Tra |
+| 2026-12-03b | 28 | ×0.49 | 0 | 0 | CHOICE | China's prettiest water town — a living town, or a beautiful sta |
+| 2026-12-03a | 16 | ×0.28 | 0 | 0 | CHOICE | Suzhou has nine gardens on the UNESCO list. Which one gets your  |
+| 2026-12-02d | 23 | ×0.40 | 0 | 0 | PLAIN-FACT | Every winter, China tries to go home all at once. |
+| 2026-12-02c | 47 | ×0.82 | 0 | 0 | PLAIN-FACT | Scrolling online, you'd swear this misty village is in Japan. It |
+| 2026-12-02b | 53 | ×0.93 | 0 | 0 | CHOICE | Parts of Mission: Impossible III were filmed right here — Tom Cr |
+| 2026-12-02a | 42 | ×0.74 | 0 | 0 | CHOICE | A brick pagoda in Xi'an went up in 652 — for one monk's books. C |
+| 2026-12-01d | 2 | ×0.04 | 0 | 0 | PLAIN-FACT | Foreign tourists now fly into China with empty suitcases — and f |
+| 2026-12-01c | 54 | ×0.95 | 1 | 0 | PLAIN-FACT | China's self-driving taxis look like a one-off tech demo. In cit |
+| 2026-12-01b | 74 | ×1.30 | 0 | 0 | CHOICE | A whole town built on stilts over a river. Clever flood-proof en |
+| 2026-12-01a | 31 | ×0.54 | 0 | 0 | CHOICE | This tower crowns a hill above a royal lake in Beijing. Climb up |
+| 2026-11-30d | 5 | ×0.09 | 0 | 0 | PRICE-SHOCK | $46 gets you into the biggest ice city on Earth — and every spri |
+| 2026-11-30c | 233 | ×4.09 | 2 | 0 | MISCONCEPTION | You think this skyline is CGI from a video game. It's a real Chi |
+| 2026-11-30b | 40 | ×0.70 | 0 | 0 | CHOICE | This Anhui village was deliberately laid out as a giant ox. Feng |
+| 2026-11-30a | 14 | ×0.25 | 0 | 0 | CHOICE | This round giant in Fujian holds a whole Hakka clan. Oldest apar |
+| 2026-11-29d | 2 | ×0.04 | 0 | 0 | PLAIN-FACT | Here's the night China first voted — with its thumbs. |
+| 2026-11-29c | 224 | ×3.93 | 9 | 0 | INSIDER | That panda at your local zoo? It isn't your country's — it's on  |
+| 2026-11-29b | 18 | ×0.32 | 0 | 0 | CHOICE | An 800-year-old town where 25,000 people still live — or a touri |
+| 2026-11-29a | 121 | ×2.12 | 1 | 0 | CHOICE | The Great Wall you climb — or the third that's already vanished? |
+| 2026-11-28d | 160 | ×2.81 | 3 | 0 | PLAIN-FACT | A quiet shift you won't see on a postcard. |
+| 2026-11-28c | 128 | ×2.25 | 1 | 0 | MISCONCEPTION | Americans are "Chinamaxxing" — copying Chinese habits off TikTok |
+| 2026-11-28b | 64 | ×1.12 | 0 | 0 | PLAIN-FACT | In China, red isn't just a colour — it's luck you hang on your d |
+| 2026-11-28a | 20 | ×0.35 | 0 | 0 | SPECTACLE-FACT | The Forbidden City hides about 13 km of drains underground. {\fs |
+| 2026-11-27d | 2 | ×0.04 | 0 | 0 | PLAIN-FACT | He'd already made a fortune in phones. |
+| 2026-11-27c | 33 | ×0.58 | 0 | 0 | CHOICE | See 10 sights in a day like China's "special-forces" tourists —  |
+| 2026-11-27b | 39 | ×0.68 | 0 | 0 | CHOICE | In China, everyone eats off the same shared plates. Warm traditi |
+| 2026-11-27a | 3 | ×0.05 | 0 | 0 | INSIDER | Everyone photographs the Terracotta Army — almost no one sees wh |
+| 2026-11-26d | 403 | ×7.07 | 2 | 0 | PLAIN-FACT | At her peak — she just stopped. |
+| 2026-11-26c | 38 | ×0.67 | 0 | 0 | MISCONCEPTION | Cash or your phone — which one actually gets you through a week  |
+| 2026-11-26b | 90 | ×1.58 | 0 | 0 | CHOICE | A whole country that naps after lunch — smart habit, or just sla |
+| 2026-11-26a | 48 | ×0.84 | 1 | 0 | INSIDER | This hall in Beijing hides a secret clock inside its pillars. {\ |
+| 2026-11-25d | 8 | ×0.14 | 0 | 0 | PLAIN-FACT | Owe a fortune: disappear, or pay it back in public. |
+| 2026-11-25c | 86 | ×1.51 | 0 | 0 | PLAIN-FACT | Half of TikTok is sipping hot water to "become more Chinese." In |
+| 2026-11-25b | 112 | ×1.96 | 0 | 0 | CHOICE | A park full of dancing grandmas at full volume — public nuisance |
+| 2026-11-25a | 319 | ×5.60 | 4 | 0 | CHOICE | Yungang's giant Buddha, or the 51,000 carved around it — which d |
+<!-- AUTO:END -->
