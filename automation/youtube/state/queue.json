@@ -5122,6 +5122,84 @@
     "https://www.fujian.gov.cn/english/cultureandtravel/cultureandarts/202508/t20250805_6988152.htm",
     "https://whc.unesco.org/archive/advisory_body_evaluation/1113.pdf"
    ]
+  },
+  {
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Ming city walls (Nanjing · Xi'an)",
+   "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 2.5 s slug-named real city-wall open + 3-4 s close (Nanjing/Xi'an named only if the slug/Commons title names it; else map card); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "series": "How Ancient China Built It",
+   "priority": 3,
+   "verify": {
+    "verdict": "ledger in plans/mechanism/city-wall-rice-mortar/longform-script.md",
+    "at": "2026-12-06"
+   },
+   "whyNow": "child Short of M-Long #7",
+   "addedAt": "2026-12-06",
+   "addedBy": "weekly manager 2026-12-06",
+   "status": "hold-until-2027-02-19",
+   "id": "arch-M-23",
+   "title": "One Drop of Iodine Finds Rice in a 600-Year-Old Wall",
+   "hookType": "INSIDER",
+   "hook": "One drop of iodine finds rice inside a 600-year-old wall.",
+   "angle": "Child of M-Long #7 (rice mortar, 2027-02-19); weekly M slot Sat 2027-03-06. Brief #1 in plans/mechanism/city-wall-rice-mortar/child-shorts.md; say 'colour change' on screen, not 'purple' (R15 medium).",
+   "renderer": "TODO (scene parts of plans/mechanism/city-wall-rice-mortar/scenes.json; arch-M-25 can reuse render_rice_mortar.py helpers)",
+   "sources": [],
+   "note": ""
+  },
+  {
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Ming city walls (Nanjing · Xi'an)",
+   "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 2.5 s slug-named real city-wall open + 3-4 s close (Nanjing/Xi'an named only if the slug/Commons title names it; else map card); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "series": "How Ancient China Built It",
+   "priority": 3,
+   "verify": {
+    "verdict": "ledger in plans/mechanism/city-wall-rice-mortar/longform-script.md",
+    "at": "2026-12-06"
+   },
+   "whyNow": "child Short of M-Long #7",
+   "addedAt": "2026-12-06",
+   "addedBy": "weekly manager 2026-12-06",
+   "status": "hold-until-2027-02-19",
+   "id": "arch-M-24",
+   "title": "Every Brick in This Wall Is Signed",
+   "hookType": "STAKES",
+   "hook": "Every brick in this wall carries a name.",
+   "angle": "Child of M-Long #7 (rice mortar, 2027-02-19); weekly M slot Sat 2027-03-13. Brief #2; ledger R21-R25. Never 'bad brickmakers were executed'; '≈25 km survive (most sources)' optional.",
+   "renderer": "TODO (scene parts of plans/mechanism/city-wall-rice-mortar/scenes.json; arch-M-25 can reuse render_rice_mortar.py helpers)",
+   "sources": [],
+   "note": ""
+  },
+  {
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Ming city walls (Nanjing · Xi'an)",
+   "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 2.5 s slug-named real city-wall open + 3-4 s close (Nanjing/Xi'an named only if the slug/Commons title names it; else map card); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "series": "How Ancient China Built It",
+   "priority": 3,
+   "verify": {
+    "verdict": "ledger in plans/mechanism/city-wall-rice-mortar/longform-script.md",
+    "at": "2026-12-06"
+   },
+   "whyNow": "child Short of M-Long #7",
+   "addedAt": "2026-12-06",
+   "addedBy": "weekly manager 2026-12-06",
+   "status": "hold-until-2027-02-19",
+   "id": "arch-M-25",
+   "title": "This Mortar Turns Back Into Stone",
+   "hookType": "MISCONCEPTION",
+   "hook": "This mortar turns back into the stone it came from.",
+   "angle": "Child of M-Long #7 (rice mortar, 2027-02-19); weekly M slot Sat 2027-03-20. Brief #3; lime cycle limestone→quicklime→slaked lime→CaCO3 (carbonation). No strength comparison (arch-M-04 did it).",
+   "renderer": "TODO (scene parts of plans/mechanism/city-wall-rice-mortar/scenes.json; arch-M-25 can reuse render_rice_mortar.py helpers)",
+   "sources": [],
+   "note": ""
   }
  ]
 }
