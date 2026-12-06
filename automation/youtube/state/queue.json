@@ -4841,9 +4841,9 @@
    "site": "Han Great Wall, Dunhuang / Gansu",
    "hookType": "INSIDER",
    "hook": "Desert Great Wall: gravel + reed layers, 2,000 years.",
-   "angle": "Child of M-Long #3. Brief #2 in child-shorts.md; ledger G8,G9,G11 ('reportedly'); drop sand-ditch step if G11 unsourced. Renderer: TODO render_gw_reeds.py (scene JSON via render_svg_anim.py works).",
+   "angle": "Child of M-Long #3. Brief #2 in child-shorts.md; ledger G8,G9,G11 ('reportedly'); drop sand-ditch step if G11 unsourced. Renderer DONE (was TODO) render_gw_reeds.py (scene JSON via render_svg_anim.py works).",
    "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 3 s slug-named real photo/clip at the end; no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
-   "renderer": "TODO (see angle)",
+   "renderer": "DONE 2026-12-06: python3 -I scripts/mechanism/render_gw_reeds.py <outdir> -> gw_reeds_1080x1920.mp4 (28 s; ~28 s render; content faded by 25 s for the real photo close; nothing below y=1260, numpy-checked). Steps: gravel+earth layer -> reed/branch layer -> repeat x7 (schematic, not to scale) -> Han/Dunhuang 111 BC card -> sources card.",
    "series": "How Ancient China Built It",
    "priority": 5,
    "sources": [],
@@ -4854,8 +4854,8 @@
    "whyNow": "child Short of M-Long #3 (Fri 2026-12-11)",
    "addedAt": "2026-11-08",
    "addedBy": "weekly manager 2026-11-08",
-   "status": "hold-until-2026-12-25",
-   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2026-12-25)"
+   "status": "hold-until-2026-12-12",
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2026-12-25) | weekly review 2026-12-06: released for Sat 12-12 M slot (otherwise no eligible M seed 12-12 -> F4). Sand-ditch step DROPPED (G11 single-source); G10 Phragmites not used. Hook on screen: \"This Great Wall has reeds inside\". Child CTA to M-Long #3 only after it publishes 12-25; before that use the channel CTA."
   },
   {
    "id": "arch-M-13",

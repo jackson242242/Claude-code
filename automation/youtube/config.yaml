@@ -210,7 +210,7 @@ longform:
   durationMin: [6, 9]       # one 6-9 min search guide; the answer comes in the first 30 s
   language: english-only    # NO Chinese anywhere: title/description/narration/captions
   lanes: [search-guide, mechanism-explainer]   # G: title = exact search query · M-Long: 10-14 min narrated "How Ancient China Built It" from plans/mechanism/<topic>/ text assets (playbook §4L)
-  mLongFridays: ["2026-11-13", "2026-12-11", "2026-12-25", "2027-01-08", "2027-01-22", "2027-02-05"]   # weekly review 2026-11-29: #2 FC drainage slipped 11-27 -> 12-11 (renderer render_diagrams_fcdrain.py now pre-built); #3 Great Wall 12-25, #4 Dujiangyan 01-08, #5 Zhaozhou 01-22, #6 Tulou 02-05 (subjectOrder index unchanged)
+  mLongFridays: ["2026-11-13", "2026-12-11", "2026-12-25", "2027-01-08", "2027-01-22", "2027-02-05", "2027-02-19"]   # weekly review 2026-11-29: #2 FC drainage slipped 11-27 -> 12-11 (renderer render_diagrams_fcdrain.py now pre-built); #3 Great Wall 12-25, #4 Dujiangyan 01-08, #5 Zhaozhou 01-22, #6 Tulou 02-05 (subjectOrder index unchanged); weekly review 2026-12-06: #7 city-wall rice mortar 02-19 (plans/mechanism/city-wall-rice-mortar/)
   mLongFirst: plans/mechanism/yingxian
   childShorts: 3            # same-place Shorts in the next 7 days, 2-s CTA "Full route: tap the related video above"
   footageAudit: ">=3 min slug-named non-aerial footage passing a 3-frame check, audited 2 days before (Wednesday)"
@@ -266,10 +266,18 @@ roadTo1m:
     enabled: true
     slot: b
     minShortsPerDay: 4            # 3 core + 1 explore; the weekly manager may not lower this
-    lanes: [china-food, china-builds, city-travel, unreal-china, china-culture, small-town]
+    lanes: [china-food, china-builds, city-travel, unreal-china, china-culture, small-town, china-wildlife]
+    current: china-wildlife       # weekly review 2026-12-06 = THE one variable this week (see laneChange20261206)
     samplesPerLane: 5
     keepIf: "72h median >= 3x same-window core median, or any video >= 20,000 views"
     dropIf: "5 samples and neither keep condition met -> replace with a lane not tried yet"
+    judged: { china-food: "dropped 11-09 (round 1)", china-builds: dropped, city-travel: dropped, unreal-china: dropped, china-culture: dropped, small-town: "dropped 12-03 (72h 17/40/74/53/~28 -> median ~40 vs core ~44)" }
+    laneChange20261206:           # weekly review 2026-12-06 = THE one variable this week
+      problem: "all 6 lanes were used up by 12-03, so on 12-04/05 the routine re-ran china-food (round 2, 2 samples) instead of 'a lane not tried yet' (playbook 0f) - no new lane had been written into config"
+      rule: "from 2026-12-07, slot b = explore lane china-wildlife, 5 samples (12-07..12-11), judged by keepIf/dropIf at the 12-13 or 12-20 review. china-food round 2 stops at 2/5 (not judged; its round-1 verdict stands)."
+      lane: "china-wildlife = China's animals, one animal + one number/fact per Short: giant panda (Chengdu base, loans, bamboo), golden snub-nosed monkey, red-crowned crane, Yangtze finless porpoise, Chinese alligator, snow leopard, Chinese giant salamander, Przewalski's horse return, plus city animals (cats, pigeons, Beijing swifts). Type-level animal footage is fine; a PLACE (base, reserve, city) is named only over slug-named footage. 2 sources per number. No politics: panda loans = loan mechanics and conservation only; no Tibet/Xinjiang framing; no wildlife-trade or wet-market stories."
+      evidence: "the two best non-POV Shorts of the last 2 weeks were animal stories: 11-29 c panda loans 224v @72h (week's #2 overall) and 11-28 d cat cities 159v @72h (best fmt:E ever; other fmt:E 2-27). n=2, weak - that is what the explore slot is for."
+      rollback: "not a format/volume change (still 4/day, slot b stays explore). If all-format clean 72h median falls >=30% again on 12-13 (vs this week's ~35), the reviewer looks for the cause first; this lane is only 1 of 4 daily slots."
 
 # ================= MULTI-CHANNEL TEST (owner 2026-10-29; plans/multi-channel-test.md) =================
 multiChannel:

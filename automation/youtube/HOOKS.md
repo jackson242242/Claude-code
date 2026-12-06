@@ -108,21 +108,22 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 
 
 <!-- AUTO:BEGIN — rewritten by scripts/hook-ledger.mjs, do not hand-edit below -->
-## 📊 实测排行（2026-12-05，近 30 天、满 3 天的 112 条；baseline 中位数 57 播放）
+## 📊 实测排行（2026-12-06，近 30 天、满 3 天的 112 条；baseline 中位数 57 播放）
 
 | 钩子类型 | 讨论型? | 条数 | 均播放 | 相对基准 | 点赞率 | 评论 | 评/千播 |
 |---|---|---|---|---|---|---|---|
 | DEBATE | ✅ | 2 ⚠️样本不足 | 532 | ×9.32 | 0.38% | 0 | 0 |
-| MISCONCEPTION | ✅ | 9 | 210 | ×3.68 | 0.26% | 0 | 0 |
-| CHOICE | ✅ | 25 | 200 | ×3.5 | 0.56% | 0 | 0 |
-| PLAIN-FACT | ❌ 数字锚而已 | 35 | 168 | ×2.96 | 0.36% | 0 | 0 |
-| PRICE-SHOCK | ✅ | 10 | 126 | ×2.21 | 0.56% | 0 | 0 |
-| INSIDER | ✅ | 3 | 92 | ×1.61 | 3.64% | 0 | 0 |
-| SPECTACLE-FACT | ❌ 数字锚而已 | 28 | 71 | ×1.25 | 0.55% | 0 | 0 |
+| CHOICE | ✅ | 26 | 194 | ×3.4 | 0.54% | 0 | 0 |
+| MISCONCEPTION | ✅ | 10 | 192 | ×3.36 | 0.26% | 0 | 0 |
+| PLAIN-FACT | ❌ 数字锚而已 | 35 | 169 | ×2.96 | 0.36% | 0 | 0 |
+| PRICE-SHOCK | ✅ | 9 | 139 | ×2.44 | 0.48% | 0 | 0 |
+| INSIDER | ✅ | 3 | 92 | ×1.61 | 3.62% | 0 | 0 |
+| SPECTACLE-FACT | ❌ 数字锚而已 | 26 | 76 | ×1.33 | 0.46% | 0 | 0 |
+| STAKES | ✅ | 1 ⚠️样本不足 | 31 | ×0.54 | 0% | 0 | 0 |
 
-**今日三槽依次用（a / c / d）**：MISCONCEPTION / CHOICE / PRICE-SHOCK
-**已验证（≥3 条且 ≥×1.0）**：MISCONCEPTION / CHOICE / PRICE-SHOCK / INSIDER
-**补样本（<3 条，必须排进去才学得到）**：STAKES(0) / DEBATE(2)
+**今日三槽依次用（a / c / d）**：CHOICE / MISCONCEPTION / PRICE-SHOCK
+**已验证（≥3 条且 ≥×1.0）**：CHOICE / MISCONCEPTION / PRICE-SHOCK / INSIDER
+**补样本（<3 条，必须排进去才学得到）**：STAKES(1) / DEBATE(2)
 **避免**：SPECTACLE-FACT / PLAIN-FACT 永远不是钩子类型（数字只能放进讨论型钩子里）
 **非讨论型配额**：近 7 天已用 9/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 19/28 — **超额，本周剩余全部讨论型**
 
@@ -130,44 +131,44 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 
 | 日期 | 播放 | ×基准 | 赞 | 评 | 类型 | 钩子原文 |
 |---|---|---|---|---|---|---|
-| 2026-12-04d | 23 | ×0.40 | 0 | 0 | PLAIN-FACT | Here's a Lunar New Year tradition that quietly went digital. |
-| 2026-12-04c | 66 | ×1.16 | 0 | 0 | STAKES | You picture the Terracotta Army as grey clay soldiers. They were |
-| 2026-12-04b | 39 | ×0.68 | 0 | 0 | INSIDER | The soup inside a Chinese soup dumpling goes in as a solid — and |
-| 2026-12-04a | 121 | ×2.12 | 0 | 0 | DEBATE | Beijing's Temple of Heaven is nearly 4x the size of the Forbidde |
-| 2026-12-03d | 23 | ×0.40 | 0 | 0 | STAKES | Here's a line most tourists never hear about. |
+| 2026-12-05d | 55 | ×0.96 | 0 | 0 | SPECTACLE-FACT | For 2,000 years, Chinese New Year meant firecrackers — |
+| 2026-12-05c | 108 | ×1.89 | 0 | 0 | PLAIN-FACT | In China, the hottest sight might be a long queue — just to take |
+| 2026-12-05b | 77 | ×1.35 | 0 | 0 | MISCONCEPTION | You think dumplings are THE Chinese New Year food. Half the coun |
+| 2026-12-05a | 102 | ×1.79 | 2 | 0 | PLAIN-FACT | You picture the Great Wall as one endless grey brick dragon. |
+| 2026-12-04d | 43 | ×0.75 | 0 | 0 | PLAIN-FACT | Here's a Lunar New Year tradition that quietly went digital. |
+| 2026-12-04c | 68 | ×1.19 | 0 | 0 | STAKES | You picture the Terracotta Army as grey clay soldiers. They were |
+| 2026-12-04b | 40 | ×0.70 | 0 | 0 | INSIDER | The soup inside a Chinese soup dumpling goes in as a solid — and |
+| 2026-12-04a | 124 | ×2.18 | 0 | 0 | DEBATE | Beijing's Temple of Heaven is nearly 4x the size of the Forbidde |
+| 2026-12-03d | 31 | ×0.54 | 0 | 0 | STAKES | Here's a line most tourists never hear about. |
 | 2026-12-03c | 29 | ×0.51 | 0 | 0 | MISCONCEPTION | You think fortune cookies are Chinese? {\fs13}I'm your China Tra |
-| 2026-12-03b | 28 | ×0.49 | 0 | 0 | CHOICE | China's prettiest water town — a living town, or a beautiful sta |
-| 2026-12-03a | 16 | ×0.28 | 0 | 0 | CHOICE | Suzhou has nine gardens on the UNESCO list. Which one gets your  |
-| 2026-12-02d | 23 | ×0.40 | 0 | 0 | PLAIN-FACT | Every winter, China tries to go home all at once. |
+| 2026-12-03b | 29 | ×0.51 | 0 | 0 | CHOICE | China's prettiest water town — a living town, or a beautiful sta |
+| 2026-12-03a | 17 | ×0.30 | 0 | 0 | CHOICE | Suzhou has nine gardens on the UNESCO list. Which one gets your  |
+| 2026-12-02d | 22 | ×0.39 | 0 | 0 | PLAIN-FACT | Every winter, China tries to go home all at once. |
 | 2026-12-02c | 47 | ×0.82 | 0 | 0 | PLAIN-FACT | Scrolling online, you'd swear this misty village is in Japan. It |
 | 2026-12-02b | 53 | ×0.93 | 0 | 0 | CHOICE | Parts of Mission: Impossible III were filmed right here — Tom Cr |
 | 2026-12-02a | 42 | ×0.74 | 0 | 0 | CHOICE | A brick pagoda in Xi'an went up in 652 — for one monk's books. C |
-| 2026-12-01d | 2 | ×0.04 | 0 | 0 | PLAIN-FACT | Foreign tourists now fly into China with empty suitcases — and f |
+| 2026-12-01d | 4 | ×0.07 | 0 | 0 | PLAIN-FACT | Foreign tourists now fly into China with empty suitcases — and f |
 | 2026-12-01c | 54 | ×0.95 | 1 | 0 | PLAIN-FACT | China's self-driving taxis look like a one-off tech demo. In cit |
 | 2026-12-01b | 74 | ×1.30 | 0 | 0 | CHOICE | A whole town built on stilts over a river. Clever flood-proof en |
-| 2026-12-01a | 31 | ×0.54 | 0 | 0 | CHOICE | This tower crowns a hill above a royal lake in Beijing. Climb up |
+| 2026-12-01a | 34 | ×0.60 | 0 | 0 | CHOICE | This tower crowns a hill above a royal lake in Beijing. Climb up |
 | 2026-11-30d | 5 | ×0.09 | 0 | 0 | PRICE-SHOCK | $46 gets you into the biggest ice city on Earth — and every spri |
 | 2026-11-30c | 233 | ×4.09 | 2 | 0 | MISCONCEPTION | You think this skyline is CGI from a video game. It's a real Chi |
 | 2026-11-30b | 40 | ×0.70 | 0 | 0 | CHOICE | This Anhui village was deliberately laid out as a giant ox. Feng |
-| 2026-11-30a | 14 | ×0.25 | 0 | 0 | CHOICE | This round giant in Fujian holds a whole Hakka clan. Oldest apar |
+| 2026-11-30a | 15 | ×0.26 | 0 | 0 | CHOICE | This round giant in Fujian holds a whole Hakka clan. Oldest apar |
 | 2026-11-29d | 2 | ×0.04 | 0 | 0 | PLAIN-FACT | Here's the night China first voted — with its thumbs. |
 | 2026-11-29c | 224 | ×3.93 | 9 | 0 | INSIDER | That panda at your local zoo? It isn't your country's — it's on  |
-| 2026-11-29b | 18 | ×0.32 | 0 | 0 | CHOICE | An 800-year-old town where 25,000 people still live — or a touri |
+| 2026-11-29b | 20 | ×0.35 | 0 | 0 | CHOICE | An 800-year-old town where 25,000 people still live — or a touri |
 | 2026-11-29a | 121 | ×2.12 | 1 | 0 | CHOICE | The Great Wall you climb — or the third that's already vanished? |
 | 2026-11-28d | 160 | ×2.81 | 3 | 0 | PLAIN-FACT | A quiet shift you won't see on a postcard. |
-| 2026-11-28c | 128 | ×2.25 | 1 | 0 | MISCONCEPTION | Americans are "Chinamaxxing" — copying Chinese habits off TikTok |
+| 2026-11-28c | 129 | ×2.26 | 1 | 0 | MISCONCEPTION | Americans are "Chinamaxxing" — copying Chinese habits off TikTok |
 | 2026-11-28b | 64 | ×1.12 | 0 | 0 | PLAIN-FACT | In China, red isn't just a colour — it's luck you hang on your d |
 | 2026-11-28a | 20 | ×0.35 | 0 | 0 | SPECTACLE-FACT | The Forbidden City hides about 13 km of drains underground. {\fs |
 | 2026-11-27d | 2 | ×0.04 | 0 | 0 | PLAIN-FACT | He'd already made a fortune in phones. |
-| 2026-11-27c | 33 | ×0.58 | 0 | 0 | CHOICE | See 10 sights in a day like China's "special-forces" tourists —  |
+| 2026-11-27c | 34 | ×0.60 | 0 | 0 | CHOICE | See 10 sights in a day like China's "special-forces" tourists —  |
 | 2026-11-27b | 39 | ×0.68 | 0 | 0 | CHOICE | In China, everyone eats off the same shared plates. Warm traditi |
 | 2026-11-27a | 3 | ×0.05 | 0 | 0 | INSIDER | Everyone photographs the Terracotta Army — almost no one sees wh |
-| 2026-11-26d | 403 | ×7.07 | 2 | 0 | PLAIN-FACT | At her peak — she just stopped. |
+| 2026-11-26d | 416 | ×7.30 | 2 | 0 | PLAIN-FACT | At her peak — she just stopped. |
 | 2026-11-26c | 38 | ×0.67 | 0 | 0 | MISCONCEPTION | Cash or your phone — which one actually gets you through a week  |
 | 2026-11-26b | 90 | ×1.58 | 0 | 0 | CHOICE | A whole country that naps after lunch — smart habit, or just sla |
-| 2026-11-26a | 48 | ×0.84 | 1 | 0 | INSIDER | This hall in Beijing hides a secret clock inside its pillars. {\ |
-| 2026-11-25d | 8 | ×0.14 | 0 | 0 | PLAIN-FACT | Owe a fortune: disappear, or pay it back in public. |
-| 2026-11-25c | 86 | ×1.51 | 0 | 0 | PLAIN-FACT | Half of TikTok is sipping hot water to "become more Chinese." In |
-| 2026-11-25b | 112 | ×1.96 | 0 | 0 | CHOICE | A park full of dancing grandmas at full volume — public nuisance |
-| 2026-11-25a | 319 | ×5.60 | 4 | 0 | CHOICE | Yungang's giant Buddha, or the 51,000 carved around it — which d |
+| 2026-11-26a | 49 | ×0.86 | 1 | 0 | INSIDER | This hall in Beijing hides a secret clock inside its pillars. {\ |
 <!-- AUTO:END -->

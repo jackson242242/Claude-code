@@ -1,3 +1,33 @@
+## 2026-12-06 post-mortem (baseline = 14d median views of Shorts ≥3d old: 64)
+- 2026-12-04 a 5-Rc33ytesc | 124v 0L 0C @2d | ×1.94 | baseline | Temple of Heaven: Nearly 4x the Forbidden City, and Tourists Skip It |
+- 2026-12-05 c WTvq6A1qrlU | 108v 0L 0C @1d | ×1.69 | baseline | China's 打卡 (Daka) Tourism: Queue for the Photo, or Skip It for the Rea
+- 2026-12-05 a oKGRdeqy5w0 | 102v 2L 0C @1d | ×1.59 | baseline | The Great Wall Isn't All Brick — Only ~8,850 of 21,196 km | China Trav
+- 2026-12-05 b QoMEdlLJIW4 | 77v 0L 0C @1d | ×1.20 | baseline | North Dumplings or South Rice Cake? The Chinese New Year Food Divide |
+- 2026-12-04 c JlHElp11imw | 68v 0L 0C @2d | ×1.06 | baseline | The Terracotta Army Was Never Grey — It Was Painted, and the Color Van
+- 2026-12-05 d aV0cmgEYRlE | 55v 0L 0C @1d | ×0.86 | baseline | China's New Year Went Quiet: Why Cities Banned Fireworks — and Started
+- 2026-12-04 d eqxaWRp2q7A | 43v 0L 0C @2d | ×0.67 | baseline | China's Red Envelopes Went Digital — 46 Billion in 6 Days | China Trav
+- 2026-12-04 b 6oGFOeKj_Co | 40v 0L 0C @2d | ×0.63 | baseline | The Soup Goes In Solid — Who Invented the Soup Dumpling? | China Trave
+- like-rate (fresh Shorts): 0.32% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 56v (n=105) · 72h 56v (n=101)
+- 2026-12-04 a fmt:F4 5-Rc33ytesc | 48h 124v 0L 0C | 72h — | Temple of Heaven: Nearly 4x the Forbidden City, and Tourists
+- 2026-12-03 d fmt:- Ld37X5YQMmY | 48h ~27v 0L 0C | 72h — | A Single Line Decides Which Half of China Gets Winter Heat |
+- 2026-12-03 c fmt:F4 0rAcBoDrgKk | 48h ~29v 0L 0C | 72h — | Fortune Cookies Aren't Chinese — You Won't Find One in China
+- 2026-12-03 b fmt:F4 OIhrxIvEhqs | 48h 28v 0L 0C | 72h — | Was China's Prettiest Water Town Rebuilt as a Stage? Wuzhen 
+- 2026-12-03 a fmt:F4 FtgngBQbgL4 | 48h 16v 0L 0C | 72h 17v 0L 0C | Suzhou Has 9 UNESCO Gardens — Which One Gets Your Afternoon?
+- 2026-12-02 d fmt:- YyGADrL-_9g | 48h ~23v 0L 0C | 72h ~23v 0L 0C | 9 Billion Trips — and It Costs the Same to Stand as to Sit |
+- 2026-12-02 c fmt:F4 q1kTI0x5lA8 | 48h ~46v 0L 0C | 72h ~47v 0L 0C | You Think This Is Japan. It's China. | China Travel Expert
+- 2026-12-02 b fmt:F4 e_5F13AxyI8 | 48h 56v 0L 0C | 72h 53v 0L 0C | Tom Cruise Filmed Here — Living Canal Town, or a Movie Set? 
+- 2026-12-02 a fmt:F4 7oaefUqQ5HI | 48h 42v 0L 0C | 72h 42v 0L 0C | Climb It by Day, or Catch the Night Lights? Xi'an's Wild Goo
+- 2026-12-01 d fmt:- FcewlUdhqig | 48h ~2v 0L 0C | 72h ~3v 0L 0C | The China Haul: Why Tourists Fly Home With Full Suitcases | 
+- 2026-12-01 c fmt:F4 KN36HpP7p-8 | 48h ~53v 1L 0C | 72h ~53v 1L 0C | Tourists Film China's Taxis Like Sci-Fi — Because No One's D
+- 2026-12-01 b fmt:F4 2fhwuWMC1p4 | 48h 73v 0L 0C | 72h 74v 0L 0C | A Town on Stilts Over a River: Real Heritage, or Rebuilt? Fe
+- 2026-12-01 a fmt:F4 XF9RUgMvIWc | 48h 30v 0L 0C | 72h 31v 0L 0C | Climb the Tower, or Row the Lake? Beijing's Summer Palace | 
+- 2026-11-30 d fmt:- PKl9mKuueXg | 48h ~4v 0L 0C | 72h ~5v 0L 0C | The $46 City That Melts Away Every Spring | China Travel Exp
+- 2026-11-30 c fmt:F4 kMz0QSemtfQ | 48h ~199v 2L 0C | 72h ~232v 2L 0C | People Think This City Is CGI — Then a Train Goes Through a 
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-05 post-mortem (baseline = 14d median views of Shorts ≥3d old: 82)
 - 2026-12-04 a 5-Rc33ytesc | 121v 0L 0C @1d | ×1.48 | baseline | Temple of Heaven: Nearly 4x the Forbidden City, and Tourists Skip It |
 - 2026-12-04 c JlHElp11imw | 66v 0L 0C @1d | ×0.80 | baseline | The Terracotta Army Was Never Grey — It Was Painted, and the Color Van
