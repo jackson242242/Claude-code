@@ -131,11 +131,11 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 
 | 日期 | 播放 | ×基准 | 赞 | 评 | 类型 | 钩子原文 |
 |---|---|---|---|---|---|---|
-| 2026-12-05d | 55 | ×0.96 | 0 | 0 | SPECTACLE-FACT | For 2,000 years, Chinese New Year meant firecrackers — |
+| 2026-12-05d | 60 | ×1.05 | 0 | 0 | SPECTACLE-FACT | For 2,000 years, Chinese New Year meant firecrackers — |
 | 2026-12-05c | 108 | ×1.89 | 0 | 0 | PLAIN-FACT | In China, the hottest sight might be a long queue — just to take |
 | 2026-12-05b | 77 | ×1.35 | 0 | 0 | MISCONCEPTION | You think dumplings are THE Chinese New Year food. Half the coun |
 | 2026-12-05a | 102 | ×1.79 | 2 | 0 | PLAIN-FACT | You picture the Great Wall as one endless grey brick dragon. |
-| 2026-12-04d | 43 | ×0.75 | 0 | 0 | PLAIN-FACT | Here's a Lunar New Year tradition that quietly went digital. |
+| 2026-12-04d | 44 | ×0.77 | 0 | 0 | PLAIN-FACT | Here's a Lunar New Year tradition that quietly went digital. |
 | 2026-12-04c | 68 | ×1.19 | 0 | 0 | STAKES | You picture the Terracotta Army as grey clay soldiers. They were |
 | 2026-12-04b | 40 | ×0.70 | 0 | 0 | INSIDER | The soup inside a Chinese soup dumpling goes in as a solid — and |
 | 2026-12-04a | 124 | ×2.18 | 0 | 0 | DEBATE | Beijing's Temple of Heaven is nearly 4x the size of the Forbidde |
