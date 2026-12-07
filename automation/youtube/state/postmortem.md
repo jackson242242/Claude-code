@@ -1,3 +1,33 @@
+## 2026-12-07 post-mortem (baseline = 14d median views of Shorts ≥3d old: 55)
+- 2026-12-06 b UOq4bs607aE | 165v 1L 0C @1d | ×3.00 | WINNER — replicate this hook shape today | China Holds ~60% of the Snow Leopard's Range — So Why Downlist It? | C
+- 2026-12-05 a oKGRdeqy5w0 | 114v 2L 0C @2d | ×2.07 | WINNER — replicate this hook shape today | The Great Wall Isn't All Brick — Only ~8,850 of 21,196 km | China Trav
+- 2026-12-05 c WTvq6A1qrlU | 109v 0L 0C @2d | ×1.98 | baseline | China's 打卡 (Daka) Tourism: Queue for the Photo, or Skip It for the Rea
+- 2026-12-05 d aV0cmgEYRlE | 84v 0L 0C @2d | ×1.53 | baseline | China's New Year Went Quiet: Why Cities Banned Fireworks — and Started
+- 2026-12-05 b QoMEdlLJIW4 | 79v 0L 0C @2d | ×1.44 | baseline | North Dumplings or South Rice Cake? The Chinese New Year Food Divide |
+- 2026-12-06 a v5ug7AaySvU | 74v 0L 0C @1d | ×1.35 | baseline | A Cliff Carved With 51,000 Buddhas — Yungang's Giant, or the Crowd? | 
+- 2026-12-06 d EV7ZXkThBls | 43v 0L 0C @1d | ×0.78 | baseline | China's Winter Is a $65 Billion Rush — On Ice That Melts in Weeks | Ch
+- 2026-12-06 c fQpjtOrL4-Y | 40v 0L 0C @1d | ×0.73 | baseline | Green Tea, Black Tea — Same Plant. And the Oldest Tea Is 2,100 Years O
+- like-rate (fresh Shorts): 0.42% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 56v (n=106) · 72h 56v (n=102)
+- 2026-12-05 b fmt:F4 QoMEdlLJIW4 | 48h 79v 0L 0C | 72h — | North Dumplings or South Rice Cake? The Chinese New Year Foo
+- 2026-12-05 a fmt:- oKGRdeqy5w0 | 48h 114v 2L 0C | 72h — | The Great Wall Isn't All Brick — Only ~8,850 of 21,196 km | 
+- 2026-12-04 d fmt:- eqxaWRp2q7A | 48h ~45v 0L 0C | 72h — | China's Red Envelopes Went Digital — 46 Billion in 6 Days | 
+- 2026-12-04 c fmt:F4 JlHElp11imw | 48h ~74v 0L 0C | 72h — | The Terracotta Army Was Never Grey — It Was Painted, and the
+- 2026-12-04 b fmt:F4 6oGFOeKj_Co | 48h 40v 0L 0C | 72h 41v 0L 0C | The Soup Goes In Solid — Who Invented the Soup Dumpling? | C
+- 2026-12-04 a fmt:F4 5-Rc33ytesc | 48h 124v 0L 0C | 72h 127v 0L 0C | Temple of Heaven: Nearly 4x the Forbidden City, and Tourists
+- 2026-12-03 d fmt:- Ld37X5YQMmY | 48h ~27v 0L 0C | 72h ~31v 0L 0C | A Single Line Decides Which Half of China Gets Winter Heat |
+- 2026-12-03 c fmt:F4 0rAcBoDrgKk | 48h ~29v 0L 0C | 72h ~30v 0L 0C | Fortune Cookies Aren't Chinese — You Won't Find One in China
+- 2026-12-03 b fmt:F4 OIhrxIvEhqs | 48h 28v 0L 0C | 72h 29v 0L 0C | Was China's Prettiest Water Town Rebuilt as a Stage? Wuzhen 
+- 2026-12-03 a fmt:F4 FtgngBQbgL4 | 48h 16v 0L 0C | 72h 17v 0L 0C | Suzhou Has 9 UNESCO Gardens — Which One Gets Your Afternoon?
+- 2026-12-02 d fmt:- YyGADrL-_9g | 48h ~23v 0L 0C | 72h ~23v 0L 0C | 9 Billion Trips — and It Costs the Same to Stand as to Sit |
+- 2026-12-02 c fmt:F4 q1kTI0x5lA8 | 48h ~46v 0L 0C | 72h ~47v 0L 0C | You Think This Is Japan. It's China. | China Travel Expert
+- 2026-12-02 b fmt:F4 e_5F13AxyI8 | 48h 56v 0L 0C | 72h 53v 0L 0C | Tom Cruise Filmed Here — Living Canal Town, or a Movie Set? 
+- 2026-12-02 a fmt:F4 7oaefUqQ5HI | 48h 42v 0L 0C | 72h 42v 0L 0C | Climb It by Day, or Catch the Night Lights? Xi'an's Wild Goo
+- 2026-12-01 d fmt:- FcewlUdhqig | 48h ~2v 0L 0C | 72h ~3v 0L 0C | The China Haul: Why Tourists Fly Home With Full Suitcases | 
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-06 post-mortem (baseline = 14d median views of Shorts ≥3d old: 64)
 - 2026-12-04 a 5-Rc33ytesc | 124v 0L 0C @2d | ×1.94 | baseline | Temple of Heaven: Nearly 4x the Forbidden City, and Tourists Skip It |
 - 2026-12-05 c WTvq6A1qrlU | 108v 0L 0C @1d | ×1.69 | baseline | China's 打卡 (Daka) Tourism: Queue for the Photo, or Skip It for the Rea

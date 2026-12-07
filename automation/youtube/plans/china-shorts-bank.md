@@ -34,7 +34,7 @@
 - Beijing 2008: where were you during the opening ceremony?
 - The Spring Festival Gala and its catchphrases
 - Grabbing red envelopes on a phone: the 2015 craze
-- Collecting the Five Fortunes every New Year
+- Collecting the Five Fortunes every New Year [used 2026-12-07 slot d — fmt:E STAKES tHmta6VWJXk; Alipay 集五福: 2016 first year ~300 billion "咻" scans, 791,405 users collected all five and split ¥215M (~¥271.66/~US$40 each), 敬业福 deliberately scarce; cumulative ~900M users over the decade. Sources: Kuai Technology/MyDrivers https://news.mydrivers.com/1/469/469182.htm + TMTPost https://www.tmtpost.com/1504440.html + China Daily https://www.chinadaily.com.cn/a/202501/16/WS6788cde6a310f1265a1db529.html. Framed 2016 figures as first-year; type-level phone/red-envelope footage; either-or close. AI narration disclosed.]
 - Shared-bike mountains: a boom you could see from the sky
 - Double 11: how a singles' joke became the biggest shopping day
 
