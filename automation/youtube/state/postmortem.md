@@ -1,3 +1,33 @@
+## 2026-12-08 post-mortem (baseline = 14d median views of Shorts ≥3d old: 56)
+- 2026-12-07 b ioWYWusBYJE | 898v 11L 0C @1d | ×16.04 | WINNER — replicate this hook shape today | A Giant Panda Has a Meat-Eater's Gut — So Why Does It Live on Bamboo? 
+- 2026-12-06 b UOq4bs607aE | 180v 1L 0C @2d | ×3.21 | WINNER — replicate this hook shape today | China Holds ~60% of the Snow Leopard's Range — So Why Downlist It? | C
+- 2026-12-07 a D08oGbS9Mwk | 78v 0L 0C @1d | ×1.39 | baseline | The Forbidden City: Walk the Emperor's Grand Axis, or Get Lost in the 
+- 2026-12-06 a v5ug7AaySvU | 73v 0L 0C @2d | ×1.30 | baseline | A Cliff Carved With 51,000 Buddhas — Yungang's Giant, or the Crowd? | 
+- 2026-12-07 c Dn1nb81V394 | 53v 0L 0C @1d | ×0.95 | baseline | In China, White Is for Funerals and Red Is for Weddings — the Opposite
+- 2026-12-06 c fQpjtOrL4-Y | 49v 0L 0C @2d | ×0.88 | baseline | Green Tea, Black Tea — Same Plant. And the Oldest Tea Is 2,100 Years O
+- 2026-12-06 d EV7ZXkThBls | 43v 0L 0C @2d | ×0.77 | baseline | China's Winter Is a $65 Billion Rush — On Ice That Melts in Weeks | Ch
+- 2026-12-07 d tHmta6VWJXk | 13v 0L 0C @1d | ×0.23 | LOSER — avoid this shape today | China's New Year Game: 300 Billion Scans — and Only 791,000 Won the Po
+- like-rate (fresh Shorts): 0.87% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 68v (n=106) · 72h 66v (n=102)
+- 2026-12-06 b fmt:F4 UOq4bs607aE | 48h 180v 1L 0C | 72h — | China Holds ~60% of the Snow Leopard's Range — So Why Downli
+- 2026-12-06 a fmt:F4 v5ug7AaySvU | 48h 73v 0L 0C | 72h — | A Cliff Carved With 51,000 Buddhas — Yungang's Giant, or the
+- 2026-12-05 d fmt:- aV0cmgEYRlE | 48h ~85v 0L 0C | 72h — | China's New Year Went Quiet: Why Cities Banned Fireworks — a
+- 2026-12-05 c fmt:F4 WTvq6A1qrlU | 48h ~111v 0L 0C | 72h — | China's 打卡 (Daka) Tourism: Queue for the Photo, or Skip It f
+- 2026-12-05 b fmt:F4 QoMEdlLJIW4 | 48h 79v 0L 0C | 72h 78v 0L 0C | North Dumplings or South Rice Cake? The Chinese New Year Foo
+- 2026-12-05 a fmt:- oKGRdeqy5w0 | 48h 114v 2L 0C | 72h 113v 2L 0C | The Great Wall Isn't All Brick — Only ~8,850 of 21,196 km | 
+- 2026-12-04 d fmt:- eqxaWRp2q7A | 48h ~45v 0L 0C | 72h ~46v 0L 0C | China's Red Envelopes Went Digital — 46 Billion in 6 Days | 
+- 2026-12-04 c fmt:F4 JlHElp11imw | 48h ~74v 0L 0C | 72h ~80v 0L 0C | The Terracotta Army Was Never Grey — It Was Painted, and the
+- 2026-12-04 b fmt:F4 6oGFOeKj_Co | 48h 40v 0L 0C | 72h 41v 0L 0C | The Soup Goes In Solid — Who Invented the Soup Dumpling? | C
+- 2026-12-04 a fmt:F4 5-Rc33ytesc | 48h 124v 0L 0C | 72h 127v 0L 0C | Temple of Heaven: Nearly 4x the Forbidden City, and Tourists
+- 2026-12-03 d fmt:- Ld37X5YQMmY | 48h ~27v 0L 0C | 72h ~31v 0L 0C | A Single Line Decides Which Half of China Gets Winter Heat |
+- 2026-12-03 c fmt:F4 0rAcBoDrgKk | 48h ~29v 0L 0C | 72h ~30v 0L 0C | Fortune Cookies Aren't Chinese — You Won't Find One in China
+- 2026-12-03 b fmt:F4 OIhrxIvEhqs | 48h 28v 0L 0C | 72h 29v 0L 0C | Was China's Prettiest Water Town Rebuilt as a Stage? Wuzhen 
+- 2026-12-03 a fmt:F4 FtgngBQbgL4 | 48h 16v 0L 0C | 72h 17v 0L 0C | Suzhou Has 9 UNESCO Gardens — Which One Gets Your Afternoon?
+- 2026-12-02 d fmt:- YyGADrL-_9g | 48h ~23v 0L 0C | 72h ~23v 0L 0C | 9 Billion Trips — and It Costs the Same to Stand as to Sit |
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-07 post-mortem (baseline = 14d median views of Shorts ≥3d old: 55)
 - 2026-12-06 b UOq4bs607aE | 165v 1L 0C @1d | ×3.00 | WINNER — replicate this hook shape today | China Holds ~60% of the Snow Leopard's Range — So Why Downlist It? | C
 - 2026-12-05 a oKGRdeqy5w0 | 114v 2L 0C @2d | ×2.07 | WINNER — replicate this hook shape today | The Great Wall Isn't All Brick — Only ~8,850 of 21,196 km | China Trav

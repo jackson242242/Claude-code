@@ -32,7 +32,7 @@
 - QQ: the penguin that taught China to chat
 - "Shamate": the wild hair of small-town youth
 - Beijing 2008: where were you during the opening ceremony?
-- The Spring Festival Gala and its catchphrases
+- The Spring Festival Gala and its catchphrases [used 2026-12-08 slot d — fmt:E STAKES _XrRWTBgFyg; 春晚 CCTV New Year's Gala: aired every Lunar New Year's Eve since 1983, ~4h to midnight; 2019 aggregate reach ~1.173 billion across TV+online; Guinness World Records = world's most-watched TV program. Sources: Guinness https://www.guinnessworldrecords.com/world-records/102651-most-watched-national-network-tv-broadcast-reach + Wikipedia https://en.wikipedia.org/wiki/CCTV_New_Year%27s_Gala + China Daily 2019 https://www.chinadaily.com.cn/a/201902/06/WS5c5a926ea3106c65c34e8445.html. Noted billion-figures combine TV+online (≠ Guinness TV-reach metric). Type-level family-watching-TV footage, nothing captioned as a place; AI narration (OpenAI marin) disclosed, WER 0.0%.]
 - Grabbing red envelopes on a phone: the 2015 craze
 - Collecting the Five Fortunes every New Year [used 2026-12-07 slot d — fmt:E STAKES tHmta6VWJXk; Alipay 集五福: 2016 first year ~300 billion "咻" scans, 791,405 users collected all five and split ¥215M (~¥271.66/~US$40 each), 敬业福 deliberately scarce; cumulative ~900M users over the decade. Sources: Kuai Technology/MyDrivers https://news.mydrivers.com/1/469/469182.htm + TMTPost https://www.tmtpost.com/1504440.html + China Daily https://www.chinadaily.com.cn/a/202501/16/WS6788cde6a310f1265a1db529.html. Framed 2016 figures as first-year; type-level phone/red-envelope footage; either-or close. AI narration disclosed.]
 - Shared-bike mountains: a boom you could see from the sky
