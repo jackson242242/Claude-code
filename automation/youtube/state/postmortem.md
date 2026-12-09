@@ -1,3 +1,33 @@
+## 2026-12-09 post-mortem (baseline = 14d median views of Shorts ≥3d old: 54)
+- 2026-12-07 b ioWYWusBYJE | 979v 14L 0C @2d | ×18.13 | WINNER — replicate this hook shape today | A Giant Panda Has a Meat-Eater's Gut — So Why Does It Live on Bamboo? 
+- 2026-12-08 c xjFST9DkWwU | 561v 1L 0C @1d | ×10.39 | WINNER — replicate this hook shape today | Lion or Dragon? The Chinese New Year Mix-Up Everyone Makes | China Tra
+- 2026-12-08 a 2CxS0geszOw | 184v 6L 0C @1d | ×3.41 | WINNER — replicate this hook shape today | China's Giant Buddha: Boat to His Feet, or Stairs Past His Ear? | Chin
+- 2026-12-08 b IOabKqr6Ul0 | 91v 6L 0C @1d | ×1.69 | baseline | Called a Panda, Not a Bear: What Is the Red Panda, Really? | China Tra
+- 2026-12-07 a D08oGbS9Mwk | 78v 0L 0C @2d | ×1.44 | baseline | The Forbidden City: Walk the Emperor's Grand Axis, or Get Lost in the 
+- 2026-12-07 c Dn1nb81V394 | 52v 0L 0C @2d | ×0.96 | baseline | In China, White Is for Funerals and Red Is for Weddings — the Opposite
+- 2026-12-07 d tHmta6VWJXk | 15v 0L 0C @2d | ×0.28 | LOSER — avoid this shape today | China's New Year Game: 300 Billion Scans — and Only 791,000 Won the Po
+- 2026-12-08 d _XrRWTBgFyg | 14v 0L 0C @1d | ×0.26 | LOSER — avoid this shape today | A Billion People Watch One Show Each New Year: China's Spring Festival
+- like-rate (fresh Shorts): 1.37% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 73v (n=106) · 72h 74v (n=102)
+- 2026-12-07 b fmt:F4 ioWYWusBYJE | 48h 979v 14L 0C | 72h — | A Giant Panda Has a Meat-Eater's Gut — So Why Does It Live o
+- 2026-12-07 a fmt:F4 D08oGbS9Mwk | 48h 78v 0L 0C | 72h — | The Forbidden City: Walk the Emperor's Grand Axis, or Get Lo
+- 2026-12-06 d fmt:- EV7ZXkThBls | 48h ~43v 0L 0C | 72h — | China's Winter Is a $65 Billion Rush — On Ice That Melts in 
+- 2026-12-06 c fmt:F4 fQpjtOrL4-Y | 48h ~49v 0L 0C | 72h — | Green Tea, Black Tea — Same Plant. And the Oldest Tea Is 2,1
+- 2026-12-06 b fmt:F4 UOq4bs607aE | 48h 180v 1L 0C | 72h 184v 1L 0C | China Holds ~60% of the Snow Leopard's Range — So Why Downli
+- 2026-12-06 a fmt:F4 v5ug7AaySvU | 48h 73v 0L 0C | 72h 74v 0L 0C | A Cliff Carved With 51,000 Buddhas — Yungang's Giant, or the
+- 2026-12-05 d fmt:- aV0cmgEYRlE | 48h ~85v 0L 0C | 72h ~86v 0L 0C | China's New Year Went Quiet: Why Cities Banned Fireworks — a
+- 2026-12-05 c fmt:F4 WTvq6A1qrlU | 48h ~111v 0L 0C | 72h ~117v 0L 0C | China's 打卡 (Daka) Tourism: Queue for the Photo, or Skip It f
+- 2026-12-05 b fmt:F4 QoMEdlLJIW4 | 48h 79v 0L 0C | 72h 78v 0L 0C | North Dumplings or South Rice Cake? The Chinese New Year Foo
+- 2026-12-05 a fmt:- oKGRdeqy5w0 | 48h 114v 2L 0C | 72h 113v 2L 0C | The Great Wall Isn't All Brick — Only ~8,850 of 21,196 km | 
+- 2026-12-04 d fmt:- eqxaWRp2q7A | 48h ~45v 0L 0C | 72h ~46v 0L 0C | China's Red Envelopes Went Digital — 46 Billion in 6 Days | 
+- 2026-12-04 c fmt:F4 JlHElp11imw | 48h ~74v 0L 0C | 72h ~80v 0L 0C | The Terracotta Army Was Never Grey — It Was Painted, and the
+- 2026-12-04 b fmt:F4 6oGFOeKj_Co | 48h 40v 0L 0C | 72h 41v 0L 0C | The Soup Goes In Solid — Who Invented the Soup Dumpling? | C
+- 2026-12-04 a fmt:F4 5-Rc33ytesc | 48h 124v 0L 0C | 72h 127v 0L 0C | Temple of Heaven: Nearly 4x the Forbidden City, and Tourists
+- 2026-12-03 d fmt:- Ld37X5YQMmY | 48h ~27v 0L 0C | 72h ~31v 0L 0C | A Single Line Decides Which Half of China Gets Winter Heat |
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-08 post-mortem (baseline = 14d median views of Shorts ≥3d old: 56)
 - 2026-12-07 b ioWYWusBYJE | 898v 11L 0C @1d | ×16.04 | WINNER — replicate this hook shape today | A Giant Panda Has a Meat-Eater's Gut — So Why Does It Live on Bamboo? 
 - 2026-12-06 b UOq4bs607aE | 180v 1L 0C @2d | ×3.21 | WINNER — replicate this hook shape today | China Holds ~60% of the Snow Leopard's Range — So Why Downlist It? | C
