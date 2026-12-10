@@ -163,6 +163,38 @@
   }
   .colophon .name { color: var(--ink); }
 
+  /* ——— exhibitions: quiet list under the gallery ——— */
+  .exhibitions {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 0 1.5rem 4.5rem;
+    text-align: center;
+  }
+  .exhibitions h2 {
+    font-size: 0.62rem;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 1.6rem;
+  }
+  .show { margin-bottom: 1.8rem; line-height: 1.75; }
+  .show .status {
+    display: inline-block;
+    font-size: 0.58rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.35rem;
+  }
+  .show .title { font-size: 0.95rem; color: var(--ink); }
+  .show .meta, .show .note {
+    font-size: 0.72rem;
+    color: var(--muted);
+    letter-spacing: 0.03em;
+  }
+  .show .note { font-style: italic; }
+
   /* ——— lightbox ——— */
   .lightbox {
     position: fixed;
@@ -304,6 +336,11 @@
 
 <main class="grid" id="grid"></main>
 
+<section class="exhibitions" aria-label="Exhibitions">
+  <h2>Exhibitions</h2>
+  <div id="shows"></div>
+</section>
+
 <p class="colophon"><span class="name">Alexandra Huang</span><br>sketches · studies · visual notes — pencil, mostly · © 2026</p>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
@@ -320,8 +357,38 @@ const WORKS = [
   { src: 'works/elements-of-art.jpg', title: 'The elements of art',               cat: 'Visual Notes', year: 2026 },
   { src: 'works/color-theory.jpg',    title: 'Color theory',                      cat: 'Visual Notes', year: 2026 },
 ];
+// ——— exhibitions: newest first; status (upcoming / on view / past) is worked out from the dates ———
+const EXHIBITIONS = [
+  {
+    title: 'Kindred Spirits — NYSATA Regions 9 & 10 Student/Teacher Exhibition',
+    venue: 'The Firefly Artists Gallery, 90 Main Street, Northport, NY',
+    start: '2027-02-13', end: '2027-03-02',
+    reception: 'Reception Sunday, February 28, 3–5 pm',
+    note: 'Sole student selected from her school',
+  },
+];
 // set to a file like 'music.mp3' to play a real track instead of the music box
 const MUSIC_SRC = null;
+
+// ——— exhibitions list ———
+const fmtDate = (iso) => new Date(`${iso}T12:00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+const showStatus = (s) => {
+  const today = new Date().toISOString().slice(0, 10);
+  if (today < s.start) return 'Upcoming';
+  if (today <= s.end) return 'On view now';
+  return '';
+};
+const showsEl = document.getElementById('shows');
+EXHIBITIONS.forEach(s => {
+  const status = showStatus(s);
+  const div = document.createElement('div');
+  div.className = 'show';
+  div.innerHTML = `${status ? `<span class="status">${status}</span><br>` : ''}
+    <span class="title">${s.title}</span><br>
+    <span class="meta">${s.venue}<br>${fmtDate(s.start)} – ${fmtDate(s.end)}${status && s.reception ? ` · ${s.reception}` : ''}</span>
+    ${s.note ? `<br><span class="note">${s.note}</span>` : ''}`;
+  showsEl.appendChild(div);
+});
 
 // ——— gallery ———
 const grid = document.getElementById('grid');
