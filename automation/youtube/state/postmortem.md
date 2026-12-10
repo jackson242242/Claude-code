@@ -1,3 +1,33 @@
+## 2026-12-10 post-mortem (baseline = 14d median views of Shorts ≥3d old: 49)
+- 2026-12-09 b lDWjcVPjrZc | 899v 22L 0C @1d | ×18.35 | WINNER — replicate this hook shape today | The Pallas's Cat: Grumpy Internet Star, or China's Toughest Little Pre
+- 2026-12-08 c xjFST9DkWwU | 838v 1L 0C @2d | ×17.10 | WINNER — replicate this hook shape today | Lion or Dragon? The Chinese New Year Mix-Up Everyone Makes | China Tra
+- 2026-12-08 a 2CxS0geszOw | 205v 6L 0C @2d | ×4.18 | WINNER — replicate this hook shape today | China's Giant Buddha: Boat to His Feet, or Stairs Past His Ear? | Chin
+- 2026-12-08 b IOabKqr6Ul0 | 191v 8L 0C @2d | ×3.90 | WINNER — replicate this hook shape today | Called a Panda, Not a Bear: What Is the Red Panda, Really? | China Tra
+- 2026-12-09 d anHHNRgEi0I | 113v 1L 0C @1d | ×2.31 | WINNER — replicate this hook shape today | 9.4 Billion Trips in 40 Days: The Biggest Human Migration on Earth | C
+- 2026-12-09 c zhrj9O6H9sk | 56v 0L 0C @1d | ×1.14 | baseline | China Is as Wide as 5 Time Zones — and Officially Runs on Just One | C
+- 2026-12-09 a ArrP0tL5wlg | 36v 0L 0C @1d | ×0.73 | baseline | China's Summer Palace: Row Across the Lake, or Climb to the Hilltop To
+- 2026-12-08 d _XrRWTBgFyg | 29v 0L 0C @2d | ×0.59 | baseline | A Billion People Watch One Show Each New Year: China's Spring Festival
+- like-rate (fresh Shorts): 1.61% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 74v (n=106) · 72h 77v (n=102)
+- 2026-12-08 b fmt:F4 IOabKqr6Ul0 | 48h 191v 8L 0C | 72h — | Called a Panda, Not a Bear: What Is the Red Panda, Really? |
+- 2026-12-08 a fmt:F4 2CxS0geszOw | 48h 205v 6L 0C | 72h — | China's Giant Buddha: Boat to His Feet, or Stairs Past His E
+- 2026-12-07 d fmt:- tHmta6VWJXk | 48h ~15v 0L 0C | 72h — | China's New Year Game: 300 Billion Scans — and Only 791,000 
+- 2026-12-07 c fmt:F4 Dn1nb81V394 | 48h ~52v 0L 0C | 72h — | In China, White Is for Funerals and Red Is for Weddings — th
+- 2026-12-07 b fmt:F4 ioWYWusBYJE | 48h 979v 14L 0C | 72h 989v 14L 0C | A Giant Panda Has a Meat-Eater's Gut — So Why Does It Live o
+- 2026-12-07 a fmt:F4 D08oGbS9Mwk | 48h 78v 0L 0C | 72h 78v 0L 0C | The Forbidden City: Walk the Emperor's Grand Axis, or Get Lo
+- 2026-12-06 d fmt:- EV7ZXkThBls | 48h ~43v 0L 0C | 72h ~43v 0L 0C | China's Winter Is a $65 Billion Rush — On Ice That Melts in 
+- 2026-12-06 c fmt:F4 fQpjtOrL4-Y | 48h ~49v 0L 0C | 72h ~49v 0L 0C | Green Tea, Black Tea — Same Plant. And the Oldest Tea Is 2,1
+- 2026-12-06 b fmt:F4 UOq4bs607aE | 48h 180v 1L 0C | 72h 184v 1L 0C | China Holds ~60% of the Snow Leopard's Range — So Why Downli
+- 2026-12-06 a fmt:F4 v5ug7AaySvU | 48h 73v 0L 0C | 72h 74v 0L 0C | A Cliff Carved With 51,000 Buddhas — Yungang's Giant, or the
+- 2026-12-05 d fmt:- aV0cmgEYRlE | 48h ~85v 0L 0C | 72h ~86v 0L 0C | China's New Year Went Quiet: Why Cities Banned Fireworks — a
+- 2026-12-05 c fmt:F4 WTvq6A1qrlU | 48h ~111v 0L 0C | 72h ~117v 0L 0C | China's 打卡 (Daka) Tourism: Queue for the Photo, or Skip It f
+- 2026-12-05 b fmt:F4 QoMEdlLJIW4 | 48h 79v 0L 0C | 72h 78v 0L 0C | North Dumplings or South Rice Cake? The Chinese New Year Foo
+- 2026-12-05 a fmt:- oKGRdeqy5w0 | 48h 114v 2L 0C | 72h 113v 2L 0C | The Great Wall Isn't All Brick — Only ~8,850 of 21,196 km | 
+- 2026-12-04 d fmt:- eqxaWRp2q7A | 48h ~45v 0L 0C | 72h ~46v 0L 0C | China's Red Envelopes Went Digital — 46 Billion in 6 Days | 
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-09 post-mortem (baseline = 14d median views of Shorts ≥3d old: 54)
 - 2026-12-07 b ioWYWusBYJE | 979v 14L 0C @2d | ×18.13 | WINNER — replicate this hook shape today | A Giant Panda Has a Meat-Eater's Gut — So Why Does It Live on Bamboo? 
 - 2026-12-08 c xjFST9DkWwU | 561v 1L 0C @1d | ×10.39 | WINNER — replicate this hook shape today | Lion or Dragon? The Chinese New Year Mix-Up Everyone Makes | China Tra
