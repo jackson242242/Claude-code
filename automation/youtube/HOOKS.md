@@ -108,67 +108,67 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 
 
 <!-- AUTO:BEGIN — rewritten by scripts/hook-ledger.mjs, do not hand-edit below -->
-## 📊 实测排行（2026-12-11，近 30 天、满 3 天的 112 条；baseline 中位数 76 播放）
+## 📊 实测排行（2026-12-12，近 30 天、满 3 天的 112 条；baseline 中位数 77 播放）
 
 | 钩子类型 | 讨论型? | 条数 | 均播放 | 相对基准 | 点赞率 | 评论 | 评/千播 |
 |---|---|---|---|---|---|---|---|
-| DEBATE | ✅ | 3 | 403 | ×5.3 | 0.33% | 0 | 0 |
-| MISCONCEPTION | ✅ | 12 | 249 | ×3.28 | 0.2% | 0 | 0 |
-| CHOICE | ✅ | 29 | 219 | ×2.88 | 0.74% | 0 | 0 |
-| PLAIN-FACT | ❌ 数字锚而已 | 35 | 186 | ×2.45 | 0.46% | 0 | 0 |
-| SPECTACLE-FACT | ❌ 数字锚而已 | 21 | 83 | ×1.1 | 0.29% | 0 | 0 |
-| INSIDER | ✅ | 4 | 80 | ×1.05 | 3.14% | 0 | 0 |
-| STAKES | ✅ | 2 ⚠️样本不足 | 56 | ×0.74 | 0% | 0 | 0 |
-| PRICE-SHOCK | ✅ | 6 | 30 | ×0.4 | 1.1% | 0 | 0 |
+| DEBATE | ✅ | 3 | 404 | ×5.24 | 0.33% | 0 | 0 |
+| MISCONCEPTION | ✅ | 12 | 249 | ×3.24 | 0.2% | 0 | 0 |
+| CHOICE | ✅ | 29 | 219 | ×2.85 | 0.74% | 0 | 0 |
+| PLAIN-FACT | ❌ 数字锚而已 | 38 | 205 | ×2.66 | 0.77% | 0 | 0 |
+| SPECTACLE-FACT | ❌ 数字锚而已 | 19 | 91 | ×1.18 | 0.29% | 0 | 0 |
+| INSIDER | ✅ | 4 | 80 | ×1.03 | 3.14% | 0 | 0 |
+| STAKES | ✅ | 2 ⚠️样本不足 | 57 | ×0.73 | 0% | 0 | 0 |
+| PRICE-SHOCK | ✅ | 5 | 35 | ×0.46 | 1.13% | 0 | 0 |
 
 **今日三槽依次用（a / c / d）**：DEBATE / MISCONCEPTION / CHOICE
 **已验证（≥3 条且 ≥×1.0）**：DEBATE / MISCONCEPTION / CHOICE / INSIDER
 **补样本（<3 条，必须排进去才学得到）**：STAKES(2)
 **避免**：SPECTACLE-FACT / PLAIN-FACT 永远不是钩子类型（数字只能放进讨论型钩子里）；讨论型里已证实偏弱：PRICE-SHOCK
-**非讨论型配额**：近 7 天已用 18/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 10/28 — **超额，本周剩余全部讨论型**
+**非讨论型配额**：近 7 天已用 21/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 7/28 — **超额，本周剩余全部讨论型**
 
 ## 📒 近期逐条账本（新→旧）
 
 | 日期 | 播放 | ×基准 | 赞 | 评 | 类型 | 钩子原文 |
 |---|---|---|---|---|---|---|
-| 2026-12-10d | 3 | ×0.04 | 0 | 0 | STAKES | Here's a mistake almost everyone makes about the Chinese zodiac. |
-| 2026-12-10c | 193 | ×2.54 | 0 | 0 | PLAIN-FACT | People swear this Chinese city is computer-generated. It's real  |
-| 2026-12-10b | 18 | ×0.24 | 0 | 0 | PLAIN-FACT | In Chinese art, this crane has meant long life and immortality f |
-| 2026-12-10a | 70 | ×0.92 | 0 | 0 | PLAIN-FACT | In Dali, Yunnan, three stone pagodas have stood for over a thous |
-| 2026-12-09d | 162 | ×2.13 | 3 | 0 | PLAIN-FACT | Every winter, China does something no other country even tries. |
-| 2026-12-09c | 58 | ×0.76 | 0 | 0 | PLAIN-FACT | Here's one that trips people up: the US is this wide and runs on |
-| 2026-12-09b | 1008 | ×13.26 | 26 | 0 | PLAIN-FACT | The internet calls it fat and grumpy. It's neither — so what is  |
-| 2026-12-09a | 35 | ×0.46 | 0 | 0 | CHOICE | At Beijing's Summer Palace — row a boat across the lake, or clim |
-| 2026-12-08d | 32 | ×0.42 | 0 | 0 | PLAIN-FACT | Every Lunar New Year's Eve, one TV show pulls in the biggest liv |
-| 2026-12-08c | 990 | ×13.03 | 1 | 0 | MISCONCEPTION | That "dragon" with two dancers inside at Chinese New Year? It's  |
-| 2026-12-08b | 210 | ×2.76 | 8 | 0 | PLAIN-FACT | It's called a panda and lives on bamboo — so why is it no kind o |
-| 2026-12-08a | 208 | ×2.74 | 6 | 0 | CHOICE | See China's giant Buddha from a boat at his feet, or hike the cl |
-| 2026-12-07d | 15 | ×0.20 | 0 | 0 | SPECTACLE-FACT | In 2016, about 300 billion phone scans chased one New Year prize |
+| 2026-12-11d | 21 | ×0.27 | 0 | 0 | PLAIN-FACT | You probably think Chinese New Year is one big day. Fireworks, a |
+| 2026-12-11c | 107 | ×1.39 | 0 | 0 | PLAIN-FACT | This looks like a Chinese ink painting someone invented — but it |
+| 2026-12-11b | 53 | ×0.69 | 0 | 0 | PLAIN-FACT | A bird this gaudy looks like it should be the rarest thing alive |
+| 2026-12-11a | 86 | ×1.12 | 0 | 0 | PLAIN-FACT | China's most complete ancient city wall rings all of Xi'an — but |
+| 2026-12-10d | 5 | ×0.06 | 0 | 0 | STAKES | Here's a mistake almost everyone makes about the Chinese zodiac. |
+| 2026-12-10c | 350 | ×4.55 | 0 | 0 | PLAIN-FACT | People swear this Chinese city is computer-generated. It's real  |
+| 2026-12-10b | 32 | ×0.42 | 0 | 0 | PLAIN-FACT | In Chinese art, this crane has meant long life and immortality f |
+| 2026-12-10a | 69 | ×0.90 | 0 | 0 | PLAIN-FACT | In Dali, Yunnan, three stone pagodas have stood for over a thous |
+| 2026-12-09d | 200 | ×2.60 | 4 | 0 | PLAIN-FACT | Every winter, China does something no other country even tries. |
+| 2026-12-09c | 59 | ×0.77 | 0 | 0 | PLAIN-FACT | Here's one that trips people up: the US is this wide and runs on |
+| 2026-12-09b | 1009 | ×13.10 | 26 | 0 | PLAIN-FACT | The internet calls it fat and grumpy. It's neither — so what is  |
+| 2026-12-09a | 35 | ×0.45 | 0 | 0 | CHOICE | At Beijing's Summer Palace — row a boat across the lake, or clim |
+| 2026-12-08d | 33 | ×0.43 | 0 | 0 | PLAIN-FACT | Every Lunar New Year's Eve, one TV show pulls in the biggest liv |
+| 2026-12-08c | 990 | ×12.86 | 1 | 0 | MISCONCEPTION | That "dragon" with two dancers inside at Chinese New Year? It's  |
+| 2026-12-08b | 211 | ×2.74 | 8 | 0 | PLAIN-FACT | It's called a panda and lives on bamboo — so why is it no kind o |
+| 2026-12-08a | 214 | ×2.78 | 6 | 0 | CHOICE | See China's giant Buddha from a boat at his feet, or hike the cl |
+| 2026-12-07d | 15 | ×0.19 | 0 | 0 | SPECTACLE-FACT | In 2016, about 300 billion phone scans chased one New Year prize |
 | 2026-12-07c | 52 | ×0.68 | 0 | 0 | PLAIN-FACT | In the West, white is for weddings and red says "stop." In China |
-| 2026-12-07b | 989 | ×13.01 | 14 | 0 | CHOICE | A giant panda has the gut of a meat-eater — but lives almost ent |
-| 2026-12-07a | 77 | ×1.01 | 0 | 0 | CHOICE | The Forbidden City's grand central route, or its hidden side cou |
-| 2026-12-06d | 44 | ×0.58 | 0 | 0 | PLAIN-FACT | Every winter, China throws itself at the cold. |
+| 2026-12-07b | 989 | ×12.84 | 14 | 0 | CHOICE | A giant panda has the gut of a meat-eater — but lives almost ent |
+| 2026-12-07a | 77 | ×1.00 | 0 | 0 | CHOICE | The Forbidden City's grand central route, or its hidden side cou |
+| 2026-12-06d | 44 | ×0.57 | 0 | 0 | PLAIN-FACT | Every winter, China throws itself at the cold. |
 | 2026-12-06c | 49 | ×0.64 | 0 | 0 | PLAIN-FACT | Green tea and black tea aren't two different plants. They're the |
-| 2026-12-06b | 184 | ×2.42 | 1 | 0 | SPECTACLE-FACT | China may hold more snow leopards than anywhere — about 60% of t |
-| 2026-12-06a | 74 | ×0.97 | 0 | 0 | SPECTACLE-FACT | A whole cliff in Shanxi was carved into Buddhas — over 51,000 of |
-| 2026-12-05d | 86 | ×1.13 | 0 | 0 | SPECTACLE-FACT | For 2,000 years, Chinese New Year meant firecrackers — |
-| 2026-12-05c | 116 | ×1.53 | 0 | 0 | PLAIN-FACT | In China, the hottest sight might be a long queue — just to take |
-| 2026-12-05b | 78 | ×1.03 | 0 | 0 | MISCONCEPTION | You think dumplings are THE Chinese New Year food. Half the coun |
-| 2026-12-05a | 113 | ×1.49 | 2 | 0 | PLAIN-FACT | You picture the Great Wall as one endless grey brick dragon. |
-| 2026-12-04d | 47 | ×0.62 | 0 | 0 | PLAIN-FACT | Here's a Lunar New Year tradition that quietly went digital. |
-| 2026-12-04c | 79 | ×1.04 | 0 | 0 | STAKES | You picture the Terracotta Army as grey clay soldiers. They were |
+| 2026-12-06b | 184 | ×2.39 | 1 | 0 | SPECTACLE-FACT | China may hold more snow leopards than anywhere — about 60% of t |
+| 2026-12-06a | 74 | ×0.96 | 0 | 0 | SPECTACLE-FACT | A whole cliff in Shanxi was carved into Buddhas — over 51,000 of |
+| 2026-12-05d | 86 | ×1.12 | 0 | 0 | SPECTACLE-FACT | For 2,000 years, Chinese New Year meant firecrackers — |
+| 2026-12-05c | 116 | ×1.51 | 0 | 0 | PLAIN-FACT | In China, the hottest sight might be a long queue — just to take |
+| 2026-12-05b | 78 | ×1.01 | 0 | 0 | MISCONCEPTION | You think dumplings are THE Chinese New Year food. Half the coun |
+| 2026-12-05a | 113 | ×1.47 | 2 | 0 | PLAIN-FACT | You picture the Great Wall as one endless grey brick dragon. |
+| 2026-12-04d | 47 | ×0.61 | 0 | 0 | PLAIN-FACT | Here's a Lunar New Year tradition that quietly went digital. |
+| 2026-12-04c | 80 | ×1.04 | 0 | 0 | STAKES | You picture the Terracotta Army as grey clay soldiers. They were |
 | 2026-12-04b | 42 | ×0.55 | 0 | 0 | INSIDER | The soup inside a Chinese soup dumpling goes in as a solid — and |
-| 2026-12-04a | 145 | ×1.91 | 0 | 0 | DEBATE | Beijing's Temple of Heaven is nearly 4x the size of the Forbidde |
+| 2026-12-04a | 148 | ×1.92 | 0 | 0 | DEBATE | Beijing's Temple of Heaven is nearly 4x the size of the Forbidde |
 | 2026-12-03d | 33 | ×0.43 | 0 | 0 | STAKES | Here's a line most tourists never hear about. |
 | 2026-12-03c | 32 | ×0.42 | 0 | 0 | MISCONCEPTION | You think fortune cookies are Chinese? {\fs13}I'm your China Tra |
 | 2026-12-03b | 30 | ×0.39 | 0 | 0 | CHOICE | China's prettiest water town — a living town, or a beautiful sta |
 | 2026-12-03a | 19 | ×0.25 | 0 | 0 | CHOICE | Suzhou has nine gardens on the UNESCO list. Which one gets your  |
-| 2026-12-02d | 22 | ×0.29 | 0 | 0 | PLAIN-FACT | Every winter, China tries to go home all at once. |
-| 2026-12-02c | 47 | ×0.62 | 0 | 0 | PLAIN-FACT | Scrolling online, you'd swear this misty village is in Japan. It |
-| 2026-12-02b | 54 | ×0.71 | 0 | 0 | CHOICE | Parts of Mission: Impossible III were filmed right here — Tom Cr |
-| 2026-12-02a | 45 | ×0.59 | 0 | 0 | CHOICE | A brick pagoda in Xi'an went up in 652 — for one monk's books. C |
-| 2026-12-01d | 6 | ×0.08 | 0 | 0 | PLAIN-FACT | Foreign tourists now fly into China with empty suitcases — and f |
-| 2026-12-01c | 58 | ×0.76 | 1 | 0 | PLAIN-FACT | China's self-driving taxis look like a one-off tech demo. In cit |
-| 2026-12-01b | 76 | ×1.00 | 0 | 0 | CHOICE | A whole town built on stilts over a river. Clever flood-proof en |
-| 2026-12-01a | 37 | ×0.49 | 0 | 0 | CHOICE | This tower crowns a hill above a royal lake in Beijing. Climb up |
+| 2026-12-02d | 23 | ×0.30 | 0 | 0 | PLAIN-FACT | Every winter, China tries to go home all at once. |
+| 2026-12-02c | 47 | ×0.61 | 0 | 0 | PLAIN-FACT | Scrolling online, you'd swear this misty village is in Japan. It |
+| 2026-12-02b | 58 | ×0.75 | 0 | 0 | CHOICE | Parts of Mission: Impossible III were filmed right here — Tom Cr |
+| 2026-12-02a | 45 | ×0.58 | 0 | 0 | CHOICE | A brick pagoda in Xi'an went up in 652 — for one monk's books. C |
 <!-- AUTO:END -->

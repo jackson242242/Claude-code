@@ -1,3 +1,33 @@
+## 2026-12-12 post-mortem (baseline = 14d median views of Shorts ≥3d old: 52)
+- 2026-12-10 c bHOEQUyBbss | 350v 0L 0C @2d | ×6.73 | WINNER — replicate this hook shape today | This Real Chinese City Looks Like a Video Game — Which Chongqing? | Ch
+- 2026-12-11 c NZH8K2tb7nk | 107v 0L 0C @1d | ×2.06 | WINNER — replicate this hook shape today | This Real Chinese River Looks Like an Ink Painting — Cruise It, or Cyc
+- 2026-12-11 a qOa8fEbDMUk | 86v 0L 0C @1d | ×1.65 | baseline | China's Most Complete Ancient City Wall — But How Old Is It Really? | 
+- 2026-12-10 a s-W8ePhLpJ0 | 69v 0L 0C @2d | ×1.33 | baseline | These Pagodas Survived the Quake That Flattened Dali — Genius or Luck?
+- 2026-12-11 b 1NjENWjhJv8 | 53v 0L 0C @1d | ×1.02 | baseline | This Bird Looks Too Gaudy to Be Real — So Why Is It Only 'Least Concer
+- 2026-12-10 b HwN_BHuzCsw | 32v 0L 0C @2d | ×0.62 | baseline | China's 'Immortality' Crane Is One of Earth's Rarest Birds | China Tra
+- 2026-12-11 d 89WaHIJ9tWs | 21v 0L 0C @1d | ×0.40 | LOSER — avoid this shape today | You Think Chinese New Year Is One Day. It's Actually 15. | China Trave
+- 2026-12-10 d SreSpEdxYEs | 5v 0L 0C @2d | ×0.10 | LOSER — avoid this shape today | Your Chinese Zodiac Sign Might Be Wrong — the Date Everyone Misses | C
+- like-rate (fresh Shorts): 0.00% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 74v (n=106) · 72h 78v (n=102)
+- 2026-12-10 b fmt:F4 HwN_BHuzCsw | 48h 32v 0L 0C | 72h — | China's 'Immortality' Crane Is One of Earth's Rarest Birds |
+- 2026-12-10 a fmt:F4 s-W8ePhLpJ0 | 48h 69v 0L 0C | 72h — | These Pagodas Survived the Quake That Flattened Dali — Geniu
+- 2026-12-09 d fmt:- anHHNRgEi0I | 48h ~178v 3L 0C | 72h — | 9.4 Billion Trips in 40 Days: The Biggest Human Migration on
+- 2026-12-09 c fmt:F4 zhrj9O6H9sk | 48h ~58v 0L 0C | 72h — | China Is as Wide as 5 Time Zones — and Officially Runs on Ju
+- 2026-12-09 b fmt:F4 lDWjcVPjrZc | 48h 1008v 26L 0C | 72h 1009v 26L 0C | The Pallas's Cat: Grumpy Internet Star, or China's Toughest 
+- 2026-12-09 a fmt:F4 ArrP0tL5wlg | 48h 35v 0L 0C | 72h 35v 0L 0C | China's Summer Palace: Row Across the Lake, or Climb to the 
+- 2026-12-08 d fmt:- _XrRWTBgFyg | 48h ~30v 0L 0C | 72h ~32v 0L 0C | A Billion People Watch One Show Each New Year: China's Sprin
+- 2026-12-08 c fmt:F4 xjFST9DkWwU | 48h ~884v 1L 0C | 72h ~990v 1L 0C | Lion or Dragon? The Chinese New Year Mix-Up Everyone Makes |
+- 2026-12-08 b fmt:F4 IOabKqr6Ul0 | 48h 191v 8L 0C | 72h 210v 8L 0C | Called a Panda, Not a Bear: What Is the Red Panda, Really? |
+- 2026-12-08 a fmt:F4 2CxS0geszOw | 48h 205v 6L 0C | 72h 208v 6L 0C | China's Giant Buddha: Boat to His Feet, or Stairs Past His E
+- 2026-12-07 d fmt:- tHmta6VWJXk | 48h ~15v 0L 0C | 72h ~15v 0L 0C | China's New Year Game: 300 Billion Scans — and Only 791,000 
+- 2026-12-07 c fmt:F4 Dn1nb81V394 | 48h ~52v 0L 0C | 72h ~52v 0L 0C | In China, White Is for Funerals and Red Is for Weddings — th
+- 2026-12-07 b fmt:F4 ioWYWusBYJE | 48h 979v 14L 0C | 72h 989v 14L 0C | A Giant Panda Has a Meat-Eater's Gut — So Why Does It Live o
+- 2026-12-07 a fmt:F4 D08oGbS9Mwk | 48h 78v 0L 0C | 72h 78v 0L 0C | The Forbidden City: Walk the Emperor's Grand Axis, or Get Lo
+- 2026-12-06 d fmt:- EV7ZXkThBls | 48h ~43v 0L 0C | 72h ~43v 0L 0C | China's Winter Is a $65 Billion Rush — On Ice That Melts in 
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-11 post-mortem (baseline = 14d median views of Shorts ≥3d old: 52)
 - 2026-12-09 b lDWjcVPjrZc | 1008v 26L 0C @2d | ×19.38 | WINNER — replicate this hook shape today | The Pallas's Cat: Grumpy Internet Star, or China's Toughest Little Pre
 - 2026-12-10 c bHOEQUyBbss | 193v 0L 0C @1d | ×3.71 | WINNER — replicate this hook shape today | This Real Chinese City Looks Like a Video Game — Which Chongqing? | Ch
