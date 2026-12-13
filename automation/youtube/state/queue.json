@@ -4870,7 +4870,7 @@
    "hook": "One Great Wall section stands ON a river: nine arches.",
    "angle": "Child of M-Long #3. Brief #3 in child-shorts.md; ledger G18-G23. Never say UNESCO/original/only-without-'often described'. Footage: slug-named Jiumenkou clip only, else map-format card. Renderer: TODO render_jiumenkou.py.",
    "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 3 s slug-named real photo/clip at the end; no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
-   "renderer": "TODO (see angle)",
+   "renderer": "DONE 2026-12-13: python3 -I scripts/mechanism/render_jiumenkou.py <outdir> -> jiumenkou_1080x1920.mp4 (28 s; ~22 s render; content faded by 25 s for the real photo close; nothing below y=1260, numpy-checked every 5th frame). Steps: river 'about 100 m' (G19) -> 8 stone piers -> 9 arches, counter 'arch n of 9' (G20 count only) -> wall walks across -> date card Ming 'around 1381' (G22) + 'often described as the only Great Wall section built across a river' (G23) -> sources card. G21 granite/iron, G24 gates and the 5x7 m arch size NOT used.",
    "series": "How Ancient China Built It",
    "priority": 5,
    "sources": [],
@@ -4881,8 +4881,8 @@
    "whyNow": "child Short of M-Long #3 (Fri 2026-12-11)",
    "addedAt": "2026-11-08",
    "addedBy": "weekly manager 2026-11-08",
-   "status": "hold-until-2026-12-25",
-   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2026-12-25)"
+   "status": "hold-until-2026-12-19",
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2026-12-25) | weekly review 2026-12-13: released for Sat 12-19 M slot (otherwise no eligible M seed 12-19 -> F4). End photo: slug-named Jiumenkou only, else map-format card. CTA to M-Long #3 only after it publishes 12-25; before that the channel CTA."
   },
   {
    "pillar": "china-architecture",

@@ -210,7 +210,7 @@ longform:
   durationMin: [6, 9]       # one 6-9 min search guide; the answer comes in the first 30 s
   language: english-only    # NO Chinese anywhere: title/description/narration/captions
   lanes: [search-guide, mechanism-explainer]   # G: title = exact search query · M-Long: 10-14 min narrated "How Ancient China Built It" from plans/mechanism/<topic>/ text assets (playbook §4L)
-  mLongFridays: ["2026-11-13", "2026-12-11", "2026-12-25", "2027-01-08", "2027-01-22", "2027-02-05", "2027-02-19"]   # weekly review 2026-11-29: #2 FC drainage slipped 11-27 -> 12-11 (renderer render_diagrams_fcdrain.py now pre-built); #3 Great Wall 12-25, #4 Dujiangyan 01-08, #5 Zhaozhou 01-22, #6 Tulou 02-05 (subjectOrder index unchanged); weekly review 2026-12-06: #7 city-wall rice mortar 02-19 (plans/mechanism/city-wall-rice-mortar/)
+  mLongFridays: ["2026-11-13", "2026-12-18", "2026-12-25", "2027-01-08", "2027-01-22", "2027-02-05", "2027-02-19", "2027-03-05"]   # weekly review 2026-12-13: #2 FC drainage MISSED 12-11 (Friday routine read the old G-Friday list, not this key) -> make-up 2026-12-18 (G lane paused, slot free); #8 hanging-temple 03-05 (plans/mechanism/hanging-temple/). weekly review 2026-11-29: #2 FC drainage slipped 11-27 -> 12-11 (renderer render_diagrams_fcdrain.py now pre-built); #3 Great Wall 12-25, #4 Dujiangyan 01-08, #5 Zhaozhou 01-22, #6 Tulou 02-05 (subjectOrder index unchanged); weekly review 2026-12-06: #7 city-wall rice mortar 02-19 (plans/mechanism/city-wall-rice-mortar/)
   mLongFirst: plans/mechanism/yingxian
   childShorts: 3            # same-place Shorts in the next 7 days, 2-s CTA "Full route: tap the related video above"
   footageAudit: ">=3 min slug-named non-aerial footage passing a 3-frame check, audited 2 days before (Wednesday)"
@@ -234,7 +234,7 @@ roadTo1m:
   stage1Kill: ">=12 M-Long episodes AND >=6 months with none >=10x lane median -> stop M-Long, write the needs-human-voice report"
   budgets: { openaiUsdPerMonth: 8, openaiHardStop: 10, vidiqFloor: 40, vidiqPulseMinBalance: 60, dataApiUnitsPerDay: 8000, pexelsReqPerRun: 60, agentHoursPerWeek: 15, overCapCutFirst: F4 }
   weeklyRules: "one variable per week; rollback a change that coincides with >=30% drop in 72h median two weeks running; pre-registered prediction scored next week; 3-video guardrail audit"
-  subjectOrder: [yingxian-pagoda, forbidden-city-drainage, great-wall-rammed-earth-jiumenkou, dujiangyan, zhaozhou-bridge, tulou-rammed-earth, city-wall-rice-mortar]
+  subjectOrder: [yingxian-pagoda, forbidden-city-drainage, great-wall-rammed-earth-jiumenkou, dujiangyan, zhaozhou-bridge, tulou-rammed-earth, city-wall-rice-mortar, hanging-temple]
   spendDecision: "owner 2026-10-23: keep $0-9/month. Voice = OpenAI gpt-4o-mini-tts (cap $2/month) once ElevenLabs credits end (owner cancels the subscription); ElevenLabs v4 voice and AI 3D shots (Veo 3.1 Lite, $0.48/8 s, tested 10-23) are NOT used; visuals stay code-drawn. Re-ask only if a stage gate is passed."
   aiAnimation: off
   stage0Extended: "2026-12-07"   # weekly review 2026-11-05: only 1 clean M sample (10-24); every format collapsed to ~6 views from 10-26 (LOW-REACH) -> §4 rule 'one of two -> extend 2 weeks'
@@ -266,12 +266,18 @@ roadTo1m:
     enabled: true
     slot: b
     minShortsPerDay: 4            # 3 core + 1 explore; the weekly manager may not lower this
-    lanes: [china-food, china-builds, city-travel, unreal-china, china-culture, small-town, china-wildlife]
-    current: china-wildlife       # weekly review 2026-12-06 = THE one variable this week (see laneChange20261206)
+    lanes: [china-food, china-builds, city-travel, unreal-china, china-culture, small-town, china-wildlife, china-archaeology]
+    current: china-archaeology    # weekly review 2026-12-13: explore lane on Tue/Thu/Sat only (see wildlifeKept20261213); Mon/Wed/Fri/Sun slot b = china-wildlife (kept, core)
+    core: { china-wildlife: { slot: b, days: [Mon, Wed, Fri, Sun] } }
     samplesPerLane: 5
     keepIf: "72h median >= 3x same-window core median, or any video >= 20,000 views"
     dropIf: "5 samples and neither keep condition met -> replace with a lane not tried yet"
-    judged: { china-food: "dropped 11-09 (round 1)", china-builds: dropped, city-travel: dropped, unreal-china: dropped, china-culture: dropped, small-town: "dropped 12-03 (72h 17/40/74/53/~28 -> median ~40 vs core ~44)" }
+    judged: { china-food: "dropped 11-09 (round 1)", china-builds: dropped, city-travel: dropped, unreal-china: dropped, china-culture: dropped, small-town: "dropped 12-03 (72h 17/40/74/53/~28 -> median ~40 vs core ~44)", china-wildlife: "KEPT 12-13 (72h 184/989/210/1009/33 -> median 210 vs same-window core median 59 = 3.6x >= 3x)" }
+    wildlifeKept20261213:         # weekly review 2026-12-13 = THE one variable this week
+      verdict: "china-wildlife 5 samples 12-06..12-10: 72h 184 / 989 / 210 / 1009 / 33 (12-10 @48h) -> median 210; same-window core (slots a/c/d) median 59 -> 3.6x >= keepIf 3x -> KEPT. Without the LOW-REACH day 12-09: 197 vs 60.5 = 3.3x, same verdict."
+      rule: "from 2026-12-14: slot b on Mon/Wed/Fri/Sun = china-wildlife core series (charismatic animals first: the winners were giant panda 989, Pallas's cat 1009, red panda 210, snow leopard 184; crane 33 lost). Slot b on Tue/Thu/Sat = explore lane china-archaeology (5 samples, judged by keepIf/dropIf vs same-window core median). Still 4 Shorts/day; slots a/c/d unchanged."
+      lane: "china-archaeology = one find + one sourced number per Short (plans/china-shorts-bank.md section 9: Sanxingdui masks, Terracotta colours, Mawangdui, Liangzhu, Jiahu bone flutes, Han jade suits...). Museum/site named only over slug-named footage; objects = type-level museum footage or code-drawn cards, never AI imagery; 2 sources per number; no politics; no 'mystery/aliens' framing."
+      rollback: "if the clean all-format 72h median falls >=30% two weeks running vs 12-06..12-10 (~72), restore slot b = wildlife every day."
     laneChange20261206:           # weekly review 2026-12-06 = THE one variable this week
       problem: "all 6 lanes were used up by 12-03, so on 12-04/05 the routine re-ran china-food (round 2, 2 samples) instead of 'a lane not tried yet' (playbook 0f) - no new lane had been written into config"
       rule: "from 2026-12-07, slot b = explore lane china-wildlife, 5 samples (12-07..12-11), judged by keepIf/dropIf at the 12-13 or 12-20 review. china-food round 2 stops at 2/5 (not judged; its round-1 verdict stands)."

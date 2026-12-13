@@ -1,3 +1,33 @@
+## 2026-12-13 post-mortem (baseline = 14d median views of Shorts ≥3d old: 52)
+- 2026-12-11 c NZH8K2tb7nk | 106v 0L 0C @2d | ×2.04 | WINNER — replicate this hook shape today | This Real Chinese River Looks Like an Ink Painting — Cruise It, or Cyc
+- 2026-12-11 a qOa8fEbDMUk | 103v 0L 0C @2d | ×1.98 | baseline | China's Most Complete Ancient City Wall — But How Old Is It Really? | 
+- 2026-12-12 b cKApwwxHt1g | 82v 0L 0C @1d | ×1.58 | baseline | The Monkey Built for Snow: China's Golden Snub-Nosed Monkey | China Tr
+- 2026-12-11 b 1NjENWjhJv8 | 55v 0L 0C @2d | ×1.06 | baseline | This Bird Looks Too Gaudy to Be Real — So Why Is It Only 'Least Concer
+- 2026-12-12 c 87m-c0wpwZ4 | 55v 0L 0C @1d | ×1.06 | baseline | The Chinese Water Town With French Glass Mansions — Nanxun | China Tra
+- 2026-12-12 a RdT_fGO8obE | 49v 0L 0C @1d | ×0.94 | baseline | The Great Wall Has Reeds Inside — China's 2,000-Year Desert Wall | Chi
+- 2026-12-11 d 89WaHIJ9tWs | 45v 0L 0C @2d | ×0.87 | baseline | You Think Chinese New Year Is One Day. It's Actually 15. | China Trave
+- 2026-12-12 d yR0STAoFw64 | 7v 0L 0C @1d | ×0.13 | LOSER — avoid this shape today | China's Invisible Heating Line: Warm North, Freezing South | China Tra
+- like-rate (fresh Shorts): 0.00% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 74v (n=105) · 72h 75v (n=101)
+- 2026-12-11 a fmt:F4 qOa8fEbDMUk | 48h 103v 0L 0C | 72h — | China's Most Complete Ancient City Wall — But How Old Is It 
+- 2026-12-10 d fmt:- SreSpEdxYEs | 48h ~6v 0L 0C | 72h — | Your Chinese Zodiac Sign Might Be Wrong — the Date Everyone 
+- 2026-12-10 c fmt:F4 bHOEQUyBbss | 48h ~378v 0L 0C | 72h — | This Real Chinese City Looks Like a Video Game — Which Chong
+- 2026-12-10 b fmt:F4 HwN_BHuzCsw | 48h 32v 0L 0C | 72h — | China's 'Immortality' Crane Is One of Earth's Rarest Birds |
+- 2026-12-10 a fmt:F4 s-W8ePhLpJ0 | 48h 69v 0L 0C | 72h 69v 0L 0C | These Pagodas Survived the Quake That Flattened Dali — Geniu
+- 2026-12-09 d fmt:- anHHNRgEi0I | 48h ~178v 3L 0C | 72h ~200v 4L 0C | 9.4 Billion Trips in 40 Days: The Biggest Human Migration on
+- 2026-12-09 c fmt:F4 zhrj9O6H9sk | 48h ~58v 0L 0C | 72h ~59v 0L 0C | China Is as Wide as 5 Time Zones — and Officially Runs on Ju
+- 2026-12-09 b fmt:F4 lDWjcVPjrZc | 48h 1008v 26L 0C | 72h 1009v 26L 0C | The Pallas's Cat: Grumpy Internet Star, or China's Toughest 
+- 2026-12-09 a fmt:F4 ArrP0tL5wlg | 48h 35v 0L 0C | 72h 35v 0L 0C | China's Summer Palace: Row Across the Lake, or Climb to the 
+- 2026-12-08 d fmt:- _XrRWTBgFyg | 48h ~30v 0L 0C | 72h ~32v 0L 0C | A Billion People Watch One Show Each New Year: China's Sprin
+- 2026-12-08 c fmt:F4 xjFST9DkWwU | 48h ~884v 1L 0C | 72h ~990v 1L 0C | Lion or Dragon? The Chinese New Year Mix-Up Everyone Makes |
+- 2026-12-08 b fmt:F4 IOabKqr6Ul0 | 48h 191v 8L 0C | 72h 210v 8L 0C | Called a Panda, Not a Bear: What Is the Red Panda, Really? |
+- 2026-12-08 a fmt:F4 2CxS0geszOw | 48h 205v 6L 0C | 72h 208v 6L 0C | China's Giant Buddha: Boat to His Feet, or Stairs Past His E
+- 2026-12-07 d fmt:- tHmta6VWJXk | 48h ~15v 0L 0C | 72h ~15v 0L 0C | China's New Year Game: 300 Billion Scans — and Only 791,000 
+- 2026-12-07 c fmt:F4 Dn1nb81V394 | 48h ~52v 0L 0C | 72h ~52v 0L 0C | In China, White Is for Funerals and Red Is for Weddings — th
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-12 post-mortem (baseline = 14d median views of Shorts ≥3d old: 52)
 - 2026-12-10 c bHOEQUyBbss | 350v 0L 0C @2d | ×6.73 | WINNER — replicate this hook shape today | This Real Chinese City Looks Like a Video Game — Which Chongqing? | Ch
 - 2026-12-11 c NZH8K2tb7nk | 107v 0L 0C @1d | ×2.06 | WINNER — replicate this hook shape today | This Real Chinese River Looks Like an Ink Painting — Cruise It, or Cyc
