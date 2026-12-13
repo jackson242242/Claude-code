@@ -134,11 +134,11 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 | 2026-12-12d | 7 | ×0.09 | 0 | 0 | PLAIN-FACT | In China, one invisible line decides whether your winter is warm |
 | 2026-12-12c | 55 | ×0.71 | 0 | 0 | PLAIN-FACT | This looks like any pretty Chinese water town. But Nanxun, betwe |
 | 2026-12-12b | 82 | ×1.05 | 0 | 0 | PLAIN-FACT | You picture monkeys in a steamy jungle. This one is built for th |
-| 2026-12-12a | 49 | ×0.63 | 0 | 0 | PLAIN-FACT | You know the Great Wall as brick and stone — but one desert stre |
+| 2026-12-12a | 52 | ×0.67 | 0 | 0 | PLAIN-FACT | You know the Great Wall as brick and stone — but one desert stre |
 | 2026-12-11d | 45 | ×0.58 | 0 | 0 | PLAIN-FACT | You probably think Chinese New Year is one big day. Fireworks, a |
 | 2026-12-11c | 106 | ×1.36 | 0 | 0 | PLAIN-FACT | This looks like a Chinese ink painting someone invented — but it |
 | 2026-12-11b | 55 | ×0.71 | 0 | 0 | PLAIN-FACT | A bird this gaudy looks like it should be the rarest thing alive |
-| 2026-12-11a | 103 | ×1.32 | 0 | 0 | PLAIN-FACT | China's most complete ancient city wall rings all of Xi'an — but |
+| 2026-12-11a | 105 | ×1.35 | 0 | 0 | PLAIN-FACT | China's most complete ancient city wall rings all of Xi'an — but |
 | 2026-12-10d | 7 | ×0.09 | 0 | 0 | STAKES | Here's a mistake almost everyone makes about the Chinese zodiac. |
 | 2026-12-10c | 435 | ×5.58 | 0 | 0 | PLAIN-FACT | People swear this Chinese city is computer-generated. It's real  |
 | 2026-12-10b | 38 | ×0.49 | 0 | 0 | PLAIN-FACT | In Chinese art, this crane has meant long life and immortality f |
