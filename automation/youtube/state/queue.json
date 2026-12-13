@@ -5201,6 +5201,81 @@
    "renderer": "TODO (scene parts of plans/mechanism/city-wall-rice-mortar/scenes.json; arch-M-25 can reuse render_rice_mortar.py helpers)",
    "sources": [],
    "note": ""
+  },
+  {
+   "id": "arch-M-26",
+   "title": "The Wedge That Locks a Temple to a Cliff",
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Hanging Temple (Xuankong Si), Hunyuan, Datong, Shanxi",
+   "hookType": "INSIDER",
+   "hook": "This beam locks itself into the rock.",
+   "angle": "Child of M-Long #8 (2027-03-05). Brief #1; ledger H19-H22,H25; no beam diameter/socket depth; tag 'hemlock · tung oil (some sources: oak)'. Never a single height number, never 'oak' as fact, never UNESCO. Real open/close only over slug-named pxp-30326823 / pxp-30326824. Renderer: TODO render_hanging_<topic>.py (scene parts of plans/mechanism/hanging-temple/scenes.json).",
+   "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 2.5 s slug-named real city-wall open + 3-4 s close (Nanjing/Xi'an named only if the slug/Commons title names it; else map card); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "renderer": "TODO (see angle)",
+   "series": "How Ancient China Built It",
+   "priority": 5,
+   "sources": [],
+   "verify": {
+    "verdict": "ledger in plans/mechanism/hanging-temple/longform-script.md",
+    "at": "2026-12-13"
+   },
+   "whyNow": "child Short of M-Long #8 (Fri 2027-03-05)",
+   "addedAt": "2026-12-13",
+   "addedBy": "weekly manager 2026-12-13",
+   "status": "hold-until-2027-03-05"
+  },
+  {
+   "id": "arch-M-27",
+   "title": "A Wooden Temple That Barely Sees the Rain",
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Hanging Temple (Xuankong Si), Hunyuan, Datong, Shanxi",
+   "hookType": "STAKES",
+   "hook": "Wood in the open rots. This temple hides under the cliff.",
+   "angle": "Child of M-Long #8 (2027-03-05). Brief #2; ledger H29-H31 (+H6); no '1,500-year-old wood'. Never a single height number, never 'oak' as fact, never UNESCO. Real open/close only over slug-named pxp-30326823 / pxp-30326824. Renderer: TODO render_hanging_<topic>.py (scene parts of plans/mechanism/hanging-temple/scenes.json).",
+   "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 2.5 s slug-named real city-wall open + 3-4 s close (Nanjing/Xi'an named only if the slug/Commons title names it; else map card); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "renderer": "TODO (see angle)",
+   "series": "How Ancient China Built It",
+   "priority": 5,
+   "sources": [],
+   "verify": {
+    "verdict": "ledger in plans/mechanism/hanging-temple/longform-script.md",
+    "at": "2026-12-13"
+   },
+   "whyNow": "child Short of M-Long #8 (Fri 2027-03-05)",
+   "addedAt": "2026-12-13",
+   "addedBy": "weekly manager 2026-12-13",
+   "status": "hold-until-2027-03-05"
+  },
+  {
+   "id": "arch-M-28",
+   "title": "Why Build a Temple Halfway Up a Cliff?",
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Hanging Temple (Xuankong Si), Hunyuan, Datong, Shanxi",
+   "hookType": "DEBATE",
+   "hook": "Floods, raids or faith? Why is this temple up a cliff?",
+   "angle": "Child of M-Long #8 (2027-03-05). Brief #3; ledger H8, H9 (only if re-sourced, else skip that step), H5, H10, H4. Never a single height number, never 'oak' as fact, never UNESCO. Real open/close only over slug-named pxp-30326823 / pxp-30326824. Renderer: TODO render_hanging_<topic>.py (scene parts of plans/mechanism/hanging-temple/scenes.json).",
+   "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 2.5 s slug-named real city-wall open + 3-4 s close (Nanjing/Xi'an named only if the slug/Commons title names it; else map card); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "renderer": "TODO (see angle)",
+   "series": "How Ancient China Built It",
+   "priority": 5,
+   "sources": [],
+   "verify": {
+    "verdict": "ledger in plans/mechanism/hanging-temple/longform-script.md",
+    "at": "2026-12-13"
+   },
+   "whyNow": "child Short of M-Long #8 (Fri 2027-03-05)",
+   "addedAt": "2026-12-13",
+   "addedBy": "weekly manager 2026-12-13",
+   "status": "hold-until-2027-03-05"
   }
  ]
 }
