@@ -1,3 +1,33 @@
+## 2026-12-14 post-mortem (baseline = 14d median views of Shorts ≥3d old: 58)
+- 2026-12-13 c uecyAOb_8Ms | 266v 0L 0C @1d | ×4.59 | WINNER — replicate this hook shape today | Most 'Chinese Food' You Know Isn't Actually From China | China Travel 
+- 2026-12-12 b cKApwwxHt1g | 82v 0L 0C @2d | ×1.41 | baseline | The Monkey Built for Snow: China's Golden Snub-Nosed Monkey | China Tr
+- 2026-12-13 a zqN0pKrAi7Q | 75v 0L 0C @1d | ×1.29 | baseline | This 'Ancient' Chinese Pagoda Is Barely 20 Years Old — Leifeng, West L
+- 2026-12-12 a RdT_fGO8obE | 57v 0L 0C @2d | ×0.98 | baseline | The Great Wall Has Reeds Inside — China's 2,000-Year Desert Wall | Chi
+- 2026-12-12 c 87m-c0wpwZ4 | 56v 0L 0C @2d | ×0.97 | baseline | The Chinese Water Town With French Glass Mansions — Nanxun | China Tra
+- 2026-12-13 b ERpMkjazXtc | 25v 0L 0C @1d | ×0.43 | LOSER — avoid this shape today | The Only Truly Wild Horse Left — and It Once Vanished Completely | Chi
+- 2026-12-12 d yR0STAoFw64 | 20v 1L 0C @2d | ×0.34 | LOSER — avoid this shape today | China's Invisible Heating Line: Warm North, Freezing South | China Tra
+- 2026-12-13 d DJKfvZwisiY | 4v 0L 0C @1d | ×0.07 | LOSER — avoid this shape today | A Red Envelope Used to Be Cash. Now a Billion Are a Phone Buzz. | Chin
+- like-rate (fresh Shorts): 0.17% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 74v (n=106) · 72h 75v (n=102)
+- 2026-12-12 b fmt:F4 cKApwwxHt1g | 48h 82v 0L 0C | 72h — | The Monkey Built for Snow: China's Golden Snub-Nosed Monkey 
+- 2026-12-12 a fmt:- RdT_fGO8obE | 48h 57v 0L 0C | 72h — | The Great Wall Has Reeds Inside — China's 2,000-Year Desert 
+- 2026-12-11 d fmt:- 89WaHIJ9tWs | 48h ~45v 0L 0C | 72h — | You Think Chinese New Year Is One Day. It's Actually 15. | C
+- 2026-12-11 c fmt:F4 NZH8K2tb7nk | 48h ~106v 0L 0C | 72h — | This Real Chinese River Looks Like an Ink Painting — Cruise 
+- 2026-12-11 b fmt:F4 1NjENWjhJv8 | 48h 55v 0L 0C | 72h 55v 0L 0C | This Bird Looks Too Gaudy to Be Real — So Why Is It Only 'Le
+- 2026-12-11 a fmt:F4 qOa8fEbDMUk | 48h 103v 0L 0C | 72h 106v 0L 0C | China's Most Complete Ancient City Wall — But How Old Is It 
+- 2026-12-10 d fmt:- SreSpEdxYEs | 48h ~6v 0L 0C | 72h ~7v 0L 0C | Your Chinese Zodiac Sign Might Be Wrong — the Date Everyone 
+- 2026-12-10 c fmt:F4 bHOEQUyBbss | 48h ~378v 0L 0C | 72h ~435v 0L 0C | This Real Chinese City Looks Like a Video Game — Which Chong
+- 2026-12-10 b fmt:F4 HwN_BHuzCsw | 48h 32v 0L 0C | 72h 38v 0L 0C | China's 'Immortality' Crane Is One of Earth's Rarest Birds |
+- 2026-12-10 a fmt:F4 s-W8ePhLpJ0 | 48h 69v 0L 0C | 72h 69v 0L 0C | These Pagodas Survived the Quake That Flattened Dali — Geniu
+- 2026-12-09 d fmt:- anHHNRgEi0I | 48h ~178v 3L 0C | 72h ~200v 4L 0C | 9.4 Billion Trips in 40 Days: The Biggest Human Migration on
+- 2026-12-09 c fmt:F4 zhrj9O6H9sk | 48h ~58v 0L 0C | 72h ~59v 0L 0C | China Is as Wide as 5 Time Zones — and Officially Runs on Ju
+- 2026-12-09 b fmt:F4 lDWjcVPjrZc | 48h 1008v 26L 0C | 72h 1009v 26L 0C | The Pallas's Cat: Grumpy Internet Star, or China's Toughest 
+- 2026-12-09 a fmt:F4 ArrP0tL5wlg | 48h 35v 0L 0C | 72h 35v 0L 0C | China's Summer Palace: Row Across the Lake, or Climb to the 
+- 2026-12-08 d fmt:- _XrRWTBgFyg | 48h ~30v 0L 0C | 72h ~32v 0L 0C | A Billion People Watch One Show Each New Year: China's Sprin
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-13 post-mortem (baseline = 14d median views of Shorts ≥3d old: 52)
 - 2026-12-11 c NZH8K2tb7nk | 106v 0L 0C @2d | ×2.04 | WINNER — replicate this hook shape today | This Real Chinese River Looks Like an Ink Painting — Cruise It, or Cyc
 - 2026-12-11 a qOa8fEbDMUk | 103v 0L 0C @2d | ×1.98 | baseline | China's Most Complete Ancient City Wall — But How Old Is It Really? | 
