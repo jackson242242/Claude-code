@@ -1,3 +1,33 @@
+## 2026-12-15 post-mortem (baseline = 14d median views of Shorts ≥3d old: 58)
+- 2026-12-14 b 9ToI-bjN1ag | 949v 10L 0C @1d | ×16.36 | WINNER — replicate this hook shape today | You Didn't Know China Has Wild Elephants? It Has Its Own Herds | China
+- 2026-12-13 c uecyAOb_8Ms | 355v 1L 0C @2d | ×6.12 | WINNER — replicate this hook shape today | Most 'Chinese Food' You Know Isn't Actually From China | China Travel 
+- 2026-12-14 c 4BrJqeKEBXY | 182v 0L 0C @1d | ×3.14 | WINNER — replicate this hook shape today | Two People From China Who Can't Understand Each Other Speaking | China
+- 2026-12-14 a 4Ci6cN6SNXk | 91v 2L 0C @1d | ×1.57 | baseline | The Great Wall You Walk Was Rebuilt — and a Third of the Real One Is G
+- 2026-12-13 a zqN0pKrAi7Q | 82v 0L 0C @2d | ×1.41 | baseline | This 'Ancient' Chinese Pagoda Is Barely 20 Years Old — Leifeng, West L
+- 2026-12-14 d e6TtKbo3_fc | 49v 3L 1C @1d | ×0.84 | baseline | Beijing to Shanghai in 4h08m — Train or Plane? | China Travel Expert
+- 2026-12-13 b ERpMkjazXtc | 30v 0L 0C @2d | ×0.52 | baseline | The Only Truly Wild Horse Left — and It Once Vanished Completely | Chi
+- 2026-12-13 d DJKfvZwisiY | 6v 0L 0C @2d | ×0.10 | LOSER — avoid this shape today | A Red Envelope Used to Be Cash. Now a Billion Are a Phone Buzz. | Chin
+- like-rate (fresh Shorts): 0.92% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 74v (n=106) · 72h 77v (n=102)
+- 2026-12-13 b fmt:F4 ERpMkjazXtc | 48h 30v 0L 0C | 72h — | The Only Truly Wild Horse Left — and It Once Vanished Comple
+- 2026-12-13 a fmt:F4 zqN0pKrAi7Q | 48h 82v 0L 0C | 72h — | This 'Ancient' Chinese Pagoda Is Barely 20 Years Old — Leife
+- 2026-12-12 d fmt:- yR0STAoFw64 | 48h ~23v 1L 0C | 72h — | China's Invisible Heating Line: Warm North, Freezing South |
+- 2026-12-12 c fmt:F4 87m-c0wpwZ4 | 48h ~56v 0L 0C | 72h — | The Chinese Water Town With French Glass Mansions — Nanxun |
+- 2026-12-12 b fmt:F4 cKApwwxHt1g | 48h 82v 0L 0C | 72h 82v 0L 0C | The Monkey Built for Snow: China's Golden Snub-Nosed Monkey 
+- 2026-12-12 a fmt:- RdT_fGO8obE | 48h 57v 0L 0C | 72h 58v 0L 0C | The Great Wall Has Reeds Inside — China's 2,000-Year Desert 
+- 2026-12-11 d fmt:- 89WaHIJ9tWs | 48h ~45v 0L 0C | 72h ~46v 0L 0C | You Think Chinese New Year Is One Day. It's Actually 15. | C
+- 2026-12-11 c fmt:F4 NZH8K2tb7nk | 48h ~106v 0L 0C | 72h ~106v 0L 0C | This Real Chinese River Looks Like an Ink Painting — Cruise 
+- 2026-12-11 b fmt:F4 1NjENWjhJv8 | 48h 55v 0L 0C | 72h 55v 0L 0C | This Bird Looks Too Gaudy to Be Real — So Why Is It Only 'Le
+- 2026-12-11 a fmt:F4 qOa8fEbDMUk | 48h 103v 0L 0C | 72h 106v 0L 0C | China's Most Complete Ancient City Wall — But How Old Is It 
+- 2026-12-10 d fmt:- SreSpEdxYEs | 48h ~6v 0L 0C | 72h ~7v 0L 0C | Your Chinese Zodiac Sign Might Be Wrong — the Date Everyone 
+- 2026-12-10 c fmt:F4 bHOEQUyBbss | 48h ~378v 0L 0C | 72h ~435v 0L 0C | This Real Chinese City Looks Like a Video Game — Which Chong
+- 2026-12-10 b fmt:F4 HwN_BHuzCsw | 48h 32v 0L 0C | 72h 38v 0L 0C | China's 'Immortality' Crane Is One of Earth's Rarest Birds |
+- 2026-12-10 a fmt:F4 s-W8ePhLpJ0 | 48h 69v 0L 0C | 72h 69v 0L 0C | These Pagodas Survived the Quake That Flattened Dali — Geniu
+- 2026-12-09 d fmt:- anHHNRgEi0I | 48h ~178v 3L 0C | 72h ~200v 4L 0C | 9.4 Billion Trips in 40 Days: The Biggest Human Migration on
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-14 post-mortem (baseline = 14d median views of Shorts ≥3d old: 58)
 - 2026-12-13 c uecyAOb_8Ms | 266v 0L 0C @1d | ×4.59 | WINNER — replicate this hook shape today | Most 'Chinese Food' You Know Isn't Actually From China | China Travel 
 - 2026-12-12 b cKApwwxHt1g | 82v 0L 0C @2d | ×1.41 | baseline | The Monkey Built for Snow: China's Golden Snub-Nosed Monkey | China Tr
