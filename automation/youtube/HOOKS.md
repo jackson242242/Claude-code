@@ -108,46 +108,50 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 
 
 <!-- AUTO:BEGIN — rewritten by scripts/hook-ledger.mjs, do not hand-edit below -->
-## 📊 实测排行（2026-12-15，近 30 天、满 3 天的 112 条；baseline 中位数 76 播放）
+## 📊 实测排行（2026-12-16，近 30 天、满 3 天的 112 条；baseline 中位数 76 播放）
 
 | 钩子类型 | 讨论型? | 条数 | 均播放 | 相对基准 | 点赞率 | 评论 | 评/千播 |
 |---|---|---|---|---|---|---|---|
 | DEBATE | ✅ | 3 | 404 | ×5.32 | 0.33% | 0 | 0 |
 | MISCONCEPTION | ✅ | 12 | 250 | ×3.28 | 0.2% | 0 | 0 |
-| CHOICE | ✅ | 26 | 202 | ×2.66 | 0.72% | 0 | 0 |
-| PLAIN-FACT | ❌ 数字锚而已 | 43 | 191 | ×2.51 | 0.73% | 0 | 0 |
-| SPECTACLE-FACT | ❌ 数字锚而已 | 17 | 99 | ×1.3 | 0.24% | 0 | 0 |
+| CHOICE | ✅ | 25 | 196 | ×2.57 | 0.61% | 0 | 0 |
+| PLAIN-FACT | ❌ 数字锚而已 | 46 | 189 | ×2.49 | 0.7% | 0 | 0 |
+| SPECTACLE-FACT | ❌ 数字锚而已 | 15 | 87 | ×1.15 | 0.3% | 0 | 0 |
 | INSIDER | ✅ | 4 | 80 | ×1.05 | 3.14% | 0 | 0 |
-| STAKES | ✅ | 3 | 40 | ×0.53 | 0% | 0 | 0 |
-| PRICE-SHOCK | ✅ | 4 | 37 | ×0.48 | 0.68% | 0 | 0 |
+| STAKES | ✅ | 4 | 38 | ×0.5 | 0% | 0 | 0 |
+| PRICE-SHOCK | ✅ | 3 | 30 | ×0.39 | 0% | 0 | 0 |
 
 **今日三槽依次用（a / c / d）**：DEBATE / MISCONCEPTION / CHOICE
 **已验证（≥3 条且 ≥×1.0）**：DEBATE / MISCONCEPTION / CHOICE / INSIDER
 **补样本（<3 条，必须排进去才学得到）**：无
 **避免**：SPECTACLE-FACT / PLAIN-FACT 永远不是钩子类型（数字只能放进讨论型钩子里）；讨论型里已证实偏弱：STAKES / PRICE-SHOCK
-**非讨论型配额**：近 7 天已用 20/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 8/28 — **超额，本周剩余全部讨论型**
+**非讨论型配额**：近 7 天已用 21/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 7/28 — **超额，本周剩余全部讨论型**
 
 ## 📒 近期逐条账本（新→旧）
 
 | 日期 | 播放 | ×基准 | 赞 | 评 | 类型 | 钩子原文 |
 |---|---|---|---|---|---|---|
-| 2026-12-14d | 40 | ×0.53 | 3 | 1 | MISCONCEPTION | Here's a number that breaks most people's brains. |
-| 2026-12-14c | 182 | ×2.39 | 0 | 0 | MISCONCEPTION | You think everyone in China speaks the same "Chinese." Put a Bei |
-| 2026-12-14b | 949 | ×12.49 | 10 | 0 | MISCONCEPTION | You think wild elephants mean Africa, India or Thailand. China h |
-| 2026-12-14a | 93 | ×1.22 | 2 | 0 | PLAIN-FACT | You picture the Great Wall as one endless stone dragon. Most of  |
+| 2026-12-15d | 13 | ×0.17 | 1 | 0 | PLAIN-FACT | Picture a Chinese meal — you picture a crowd. |
+| 2026-12-15c | 29 | ×0.38 | 0 | 0 | MISCONCEPTION | Those slow-motion moves in the park look like gentle stretching. |
+| 2026-12-15b | 23 | ×0.30 | 0 | 0 | PLAIN-FACT | You picture the first humans on Africa's open plains. New teeth  |
+| 2026-12-15a | 65 | ×0.86 | 0 | 0 | PLAIN-FACT | This round giant isn't a stadium. It's a village packed into one |
+| 2026-12-14d | 73 | ×0.96 | 3 | 1 | MISCONCEPTION | Here's a number that breaks most people's brains. |
+| 2026-12-14c | 210 | ×2.76 | 0 | 0 | MISCONCEPTION | You think everyone in China speaks the same "Chinese." Put a Bei |
+| 2026-12-14b | 1003 | ×13.20 | 14 | 0 | MISCONCEPTION | You think wild elephants mean Africa, India or Thailand. China h |
+| 2026-12-14a | 108 | ×1.42 | 2 | 0 | PLAIN-FACT | You picture the Great Wall as one endless stone dragon. Most of  |
 | 2026-12-13d | 6 | ×0.08 | 0 | 0 | PLAIN-FACT | A red envelope once meant crisp cash, pressed into your hand for |
-| 2026-12-13c | 358 | ×4.71 | 1 | 0 | PLAIN-FACT | That fortune cookie after your Chinese takeout? It isn't from Ch |
+| 2026-12-13c | 379 | ×4.99 | 1 | 0 | PLAIN-FACT | That fortune cookie after your Chinese takeout? It isn't from Ch |
 | 2026-12-13b | 31 | ×0.41 | 0 | 0 | STAKES | You've seen "wild" horses before. You've almost certainly never  |
-| 2026-12-13a | 87 | ×1.14 | 0 | 0 | PLAIN-FACT | This looks like a thousand-year-old Chinese pagoda. It's barely  |
-| 2026-12-12d | 26 | ×0.34 | 1 | 0 | PLAIN-FACT | In China, one invisible line decides whether your winter is warm |
+| 2026-12-13a | 88 | ×1.16 | 0 | 0 | PLAIN-FACT | This looks like a thousand-year-old Chinese pagoda. It's barely  |
+| 2026-12-12d | 28 | ×0.37 | 1 | 0 | PLAIN-FACT | In China, one invisible line decides whether your winter is warm |
 | 2026-12-12c | 56 | ×0.74 | 0 | 0 | PLAIN-FACT | This looks like any pretty Chinese water town. But Nanxun, betwe |
-| 2026-12-12b | 82 | ×1.08 | 0 | 0 | PLAIN-FACT | You picture monkeys in a steamy jungle. This one is built for th |
-| 2026-12-12a | 58 | ×0.76 | 0 | 0 | PLAIN-FACT | You know the Great Wall as brick and stone — but one desert stre |
+| 2026-12-12b | 81 | ×1.07 | 0 | 0 | PLAIN-FACT | You picture monkeys in a steamy jungle. This one is built for th |
+| 2026-12-12a | 60 | ×0.79 | 0 | 0 | PLAIN-FACT | You know the Great Wall as brick and stone — but one desert stre |
 | 2026-12-11d | 46 | ×0.61 | 0 | 0 | PLAIN-FACT | You probably think Chinese New Year is one big day. Fireworks, a |
 | 2026-12-11c | 106 | ×1.39 | 0 | 0 | PLAIN-FACT | This looks like a Chinese ink painting someone invented — but it |
 | 2026-12-11b | 55 | ×0.72 | 0 | 0 | PLAIN-FACT | A bird this gaudy looks like it should be the rarest thing alive |
 | 2026-12-11a | 107 | ×1.41 | 0 | 0 | PLAIN-FACT | China's most complete ancient city wall rings all of Xi'an — but |
-| 2026-12-10d | 8 | ×0.11 | 0 | 0 | STAKES | Here's a mistake almost everyone makes about the Chinese zodiac. |
+| 2026-12-10d | 9 | ×0.12 | 0 | 0 | STAKES | Here's a mistake almost everyone makes about the Chinese zodiac. |
 | 2026-12-10c | 438 | ×5.76 | 0 | 0 | PLAIN-FACT | People swear this Chinese city is computer-generated. It's real  |
 | 2026-12-10b | 38 | ×0.50 | 0 | 0 | PLAIN-FACT | In Chinese art, this crane has meant long life and immortality f |
 | 2026-12-10a | 69 | ×0.91 | 0 | 0 | PLAIN-FACT | In Dali, Yunnan, three stone pagodas have stood for over a thous |
@@ -158,7 +162,7 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 | 2026-12-08d | 35 | ×0.46 | 0 | 0 | PLAIN-FACT | Every Lunar New Year's Eve, one TV show pulls in the biggest liv |
 | 2026-12-08c | 991 | ×13.04 | 1 | 0 | MISCONCEPTION | That "dragon" with two dancers inside at Chinese New Year? It's  |
 | 2026-12-08b | 211 | ×2.78 | 8 | 0 | PLAIN-FACT | It's called a panda and lives on bamboo — so why is it no kind o |
-| 2026-12-08a | 224 | ×2.95 | 6 | 0 | CHOICE | See China's giant Buddha from a boat at his feet, or hike the cl |
+| 2026-12-08a | 226 | ×2.97 | 6 | 0 | CHOICE | See China's giant Buddha from a boat at his feet, or hike the cl |
 | 2026-12-07d | 15 | ×0.20 | 0 | 0 | SPECTACLE-FACT | In 2016, about 300 billion phone scans chased one New Year prize |
 | 2026-12-07c | 52 | ×0.68 | 0 | 0 | PLAIN-FACT | In the West, white is for weddings and red says "stop." In China |
 | 2026-12-07b | 990 | ×13.03 | 14 | 0 | CHOICE | A giant panda has the gut of a meat-eater — but lives almost ent |
@@ -167,8 +171,4 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 | 2026-12-06c | 49 | ×0.64 | 0 | 0 | PLAIN-FACT | Green tea and black tea aren't two different plants. They're the |
 | 2026-12-06b | 184 | ×2.42 | 1 | 0 | SPECTACLE-FACT | China may hold more snow leopards than anywhere — about 60% of t |
 | 2026-12-06a | 74 | ×0.97 | 0 | 0 | SPECTACLE-FACT | A whole cliff in Shanxi was carved into Buddhas — over 51,000 of |
-| 2026-12-05d | 87 | ×1.14 | 0 | 0 | SPECTACLE-FACT | For 2,000 years, Chinese New Year meant firecrackers — |
-| 2026-12-05c | 116 | ×1.53 | 0 | 0 | PLAIN-FACT | In China, the hottest sight might be a long queue — just to take |
-| 2026-12-05b | 78 | ×1.03 | 0 | 0 | MISCONCEPTION | You think dumplings are THE Chinese New Year food. Half the coun |
-| 2026-12-05a | 113 | ×1.49 | 2 | 0 | PLAIN-FACT | You picture the Great Wall as one endless grey brick dragon. |
 <!-- AUTO:END -->
