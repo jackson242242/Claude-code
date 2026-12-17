@@ -1,3 +1,33 @@
+## 2026-12-17 post-mortem (baseline = 14d median views of Shorts ≥3d old: 61)
+- 2026-12-16 c CNhZeOj4-ds | 1021v 1L 0C @1d | ×16.74 | WINNER — replicate this hook shape today | You Think 'Chinese Food' Is One Thing — It's Actually Eight | China Tr
+- 2026-12-16 a JzS-YxLa7u8 | 92v 2L 0C @1d | ×1.51 | baseline | No Nails Hold This 2,500-Year-Old Roof Together — Overbuilt, or Genius
+- 2026-12-15 a dvBSdOVHThE | 66v 0L 0C @2d | ×1.08 | baseline | This Earth Giant Housed 800 People — No Steel, No Concrete | China Tra
+- 2026-12-15 c 0PSrcHm_kfQ | 29v 0L 0C @2d | ×0.48 | LOSER — avoid this shape today | Those Slow Park Moves Aren't Stretching — Tai Chi Is a Fighting Art | 
+- 2026-12-15 b k4sJzX_iQf4 | 23v 0L 0C @2d | ×0.38 | LOSER — avoid this shape today | Teeth in a China Cave Rewound Human History 200,000 Years | China Trav
+- 2026-12-16 d y4PSe6XJJcs | 14v 0L 0C @1d | ×0.23 | LOSER — avoid this shape today | A Hot Meal at Your Door in 30 Minutes — So Why Cook? | China Travel Ex
+- 2026-12-15 d K3J-AI7XyaM | 13v 1L 0C @2d | ×0.21 | LOSER — avoid this shape today | A Table for Ten, or a Pot for One? China's Solo-Dining Boom | China Tr
+- 2026-12-16 b r9IWkK8vcNY | 8v 0L 0C @1d | ×0.13 | LOSER — avoid this shape today | The World's Rarest Ape Isn't African — ~40 Live in One China Forest | 
+- like-rate (fresh Shorts): 0.32% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 73v (n=106) · 72h 74v (n=102)
+- 2026-12-15 b fmt:F4 k4sJzX_iQf4 | 48h 23v 0L 0C | 72h — | Teeth in a China Cave Rewound Human History 200,000 Years | 
+- 2026-12-15 a fmt:F4 dvBSdOVHThE | 48h 66v 0L 0C | 72h — | This Earth Giant Housed 800 People — No Steel, No Concrete |
+- 2026-12-14 d fmt:- e6TtKbo3_fc | 48h ~73v 3L 1C | 72h — | Beijing to Shanghai in 4h08m — Train or Plane? | China Trave
+- 2026-12-14 c fmt:F4 4BrJqeKEBXY | 48h ~210v 0L 0C | 72h — | Two People From China Who Can't Understand Each Other Speaki
+- 2026-12-14 b fmt:F4 9ToI-bjN1ag | 48h 1003v 14L 0C | 72h 1004v 13L 0C | You Didn't Know China Has Wild Elephants? It Has Its Own Her
+- 2026-12-14 a fmt:F4 4Ci6cN6SNXk | 48h 108v 2L 0C | 72h 111v 2L 0C | The Great Wall You Walk Was Rebuilt — and a Third of the Rea
+- 2026-12-13 d fmt:- DJKfvZwisiY | 48h ~6v 0L 0C | 72h ~6v 0L 0C | A Red Envelope Used to Be Cash. Now a Billion Are a Phone Bu
+- 2026-12-13 c fmt:F4 uecyAOb_8Ms | 48h ~362v 1L 0C | 72h ~379v 1L 0C | Most 'Chinese Food' You Know Isn't Actually From China | Chi
+- 2026-12-13 b fmt:F4 ERpMkjazXtc | 48h 30v 0L 0C | 72h 31v 0L 0C | The Only Truly Wild Horse Left — and It Once Vanished Comple
+- 2026-12-13 a fmt:F4 zqN0pKrAi7Q | 48h 82v 0L 0C | 72h 88v 0L 0C | This 'Ancient' Chinese Pagoda Is Barely 20 Years Old — Leife
+- 2026-12-12 d fmt:- yR0STAoFw64 | 48h ~23v 1L 0C | 72h ~27v 1L 0C | China's Invisible Heating Line: Warm North, Freezing South |
+- 2026-12-12 c fmt:F4 87m-c0wpwZ4 | 48h ~56v 0L 0C | 72h ~56v 0L 0C | The Chinese Water Town With French Glass Mansions — Nanxun |
+- 2026-12-12 b fmt:F4 cKApwwxHt1g | 48h 82v 0L 0C | 72h 82v 0L 0C | The Monkey Built for Snow: China's Golden Snub-Nosed Monkey 
+- 2026-12-12 a fmt:- RdT_fGO8obE | 48h 57v 0L 0C | 72h 58v 0L 0C | The Great Wall Has Reeds Inside — China's 2,000-Year Desert 
+- 2026-12-11 d fmt:- 89WaHIJ9tWs | 48h ~45v 0L 0C | 72h ~46v 0L 0C | You Think Chinese New Year Is One Day. It's Actually 15. | C
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-16 post-mortem (baseline = 14d median views of Shorts ≥3d old: 58)
 - 2026-12-14 b 9ToI-bjN1ag | 1003v 14L 0C @2d | ×17.29 | WINNER — replicate this hook shape today | You Didn't Know China Has Wild Elephants? It Has Its Own Herds | China
 - 2026-12-14 c 4BrJqeKEBXY | 210v 0L 0C @2d | ×3.62 | WINNER — replicate this hook shape today | Two People From China Who Can't Understand Each Other Speaking | China
