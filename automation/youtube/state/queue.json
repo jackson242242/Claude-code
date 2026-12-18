@@ -5276,6 +5276,72 @@
    "addedAt": "2026-12-13",
    "addedBy": "weekly manager 2026-12-13",
    "status": "hold-until-2027-03-05"
+  },
+  {
+   "id": "fcdrain-child-1",
+   "title": "Those Dragon Heads Are Secret Drain Spouts",
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "palace",
+   "site": "Forbidden City, Beijing",
+   "hookType": "INSIDER",
+   "hook": "Those dragon heads on the Forbidden City terraces are drain spouts.",
+   "angle": "Child Short #1 of the 2026-12-18 M-Long (eUW8LM-pEqk). 3-tier terrace -> rain -> chishou spouts throw water clear -> why it protects the marble. Ledger F15-F17. Say 'more than a thousand', never an exact count. Ends 2s CTA 'Full video: tap the related video above'. Fills next F4 slot 12-19..12-24.",
+   "footage": "Slug-named FC photos (img set from runs/2026-12-18-L) for open/close + scripts/mechanism/render_fc_drain.py terrace-spouts scene for the middle. No AI imagery.",
+   "frame0": "real slug-named FC terrace photo",
+   "series": "FC-drainage M-Long children",
+   "priority": 1,
+   "status": "active",
+   "sources": [
+    "https://artsandculture.google.com",
+    "https://news.cgtn.com/news/2023-08-05/Ancient-drainage-system-at-Palace-Museum-still-functional-today-1m1l15PyKNG/index.html"
+   ],
+   "parentMLong": "eUW8LM-pEqk"
+  },
+  {
+   "id": "fcdrain-child-2",
+   "title": "The Forbidden City Isn't Flat — and That's the Point",
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "palace",
+   "site": "Forbidden City, Beijing",
+   "hookType": "MISCONCEPTION",
+   "hook": "The Forbidden City looks flat — it isn't, and that is how it drains.",
+   "angle": "Child Short #2 of the 2026-12-18 M-Long (eUW8LM-pEqk). Gate levels ~46 m (north) vs ~44.3 m (south) -> rain rolls south -> leaves via the moat. Ledger F6-F7, F4. Mention the 'dense walls weaken this' caveat. 2s CTA. Fills an F4 slot 12-19..12-24.",
+   "footage": "Slug-named FC photos + render_fc_drain.py slope scene (S1). No AI imagery.",
+   "frame0": "real slug-named FC photo",
+   "series": "FC-drainage M-Long children",
+   "priority": 2,
+   "status": "active",
+   "sources": [
+    "https://www.travelchinaguide.com/attraction/beijing/forbidden-city/drainage-system.htm",
+    "https://www.chinadaily.com.cn/culture/2016-07/26/content_26220950.htm"
+   ],
+   "parentMLong": "eUW8LM-pEqk"
+  },
+  {
+   "id": "fcdrain-child-3",
+   "title": "13 km of the Forbidden City's Drains Are Hidden",
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "palace",
+   "site": "Forbidden City, Beijing",
+   "hookType": "STAKES",
+   "hook": "About 13 km of the Forbidden City's drains run underground, unseen.",
+   "angle": "Child Short #3 of the 2026-12-18 M-Long (eUW8LM-pEqk). Open ditch -> covered culvert -> Inner Golden Water River (5 bridges) -> moat. Ledger F8-F12. End card 'dredged 3x a year now' OK (F21 re-sourced 2026-12-18: China Daily 2023-08-01 + CGTN 2023-08-05). 2s CTA. Fills an F4 slot 12-19..12-24.",
+   "footage": "Slug-named FC photos + render_fc_drain.py ditches/river scenes (S3/S4). No AI imagery.",
+   "frame0": "real slug-named FC photo",
+   "series": "FC-drainage M-Long children",
+   "priority": 3,
+   "status": "active",
+   "sources": [
+    "https://www.chinadaily.com.cn/china/2016-07/22/content_26183948.htm",
+    "https://www.chinadaily.com.cn/culture/2016-07/26/content_26220950.htm"
+   ],
+   "parentMLong": "eUW8LM-pEqk"
   }
  ]
 }

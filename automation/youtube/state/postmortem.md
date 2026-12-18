@@ -1,3 +1,33 @@
+## 2026-12-18 post-mortem (baseline = 14d median views of Shorts ≥3d old: 61)
+- 2026-12-16 c CNhZeOj4-ds | 1015v 1L 0C @2d | ×16.64 | WINNER — replicate this hook shape today | You Think 'Chinese Food' Is One Thing — It's Actually Eight | China Tr
+- 2026-12-17 a EiZVgTLNmw8 | 122v 3L 0C @1d | ×2.00 | WINNER — replicate this hook shape today | China's Grandest Roof Gets 10 Beasts — Status, or Secret Engineering? 
+- 2026-12-16 a JzS-YxLa7u8 | 90v 2L 0C @2d | ×1.48 | baseline | No Nails Hold This 2,500-Year-Old Roof Together — Overbuilt, or Genius
+- 2026-12-17 c NOC5LM_EAjw | 81v 0L 0C @1d | ×1.33 | baseline | That Numbing Buzz in Sichuan Food Isn't Chili Heat — It's a Vibration 
+- 2026-12-17 b jgBN5uiraEM | 54v 0L 0C @1d | ×0.89 | baseline | You Think the Silk Road Was Desert — Its Biggest Route Was the Sea | C
+- 2026-12-17 d 1q0INbfkbro | 19v 0L 0C @1d | ×0.31 | LOSER — avoid this shape today | China Runs on Tea — So Why Does One Chain Have 29,000 Coffee Shops? | 
+- 2026-12-16 d y4PSe6XJJcs | 17v 0L 0C @2d | ×0.28 | LOSER — avoid this shape today | A Hot Meal at Your Door in 30 Minutes — So Why Cook? | China Travel Ex
+- 2026-12-16 b r9IWkK8vcNY | 8v 0L 0C @2d | ×0.13 | LOSER — avoid this shape today | The World's Rarest Ape Isn't African — ~40 Live in One China Forest | 
+- like-rate (fresh Shorts): 0.43% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 69v (n=106) · 72h 73v (n=102)
+- 2026-12-16 b fmt:F4 r9IWkK8vcNY | 48h 8v 0L 0C | 72h — | The World's Rarest Ape Isn't African — ~40 Live in One China
+- 2026-12-16 a fmt:F4 JzS-YxLa7u8 | 48h 90v 2L 0C | 72h — | No Nails Hold This 2,500-Year-Old Roof Together — Overbuilt,
+- 2026-12-15 d fmt:- K3J-AI7XyaM | 48h ~13v 1L 0C | 72h — | A Table for Ten, or a Pot for One? China's Solo-Dining Boom 
+- 2026-12-15 c fmt:F4 0PSrcHm_kfQ | 48h ~30v 0L 0C | 72h — | Those Slow Park Moves Aren't Stretching — Tai Chi Is a Fight
+- 2026-12-15 b fmt:F4 k4sJzX_iQf4 | 48h 23v 0L 0C | 72h 23v 0L 0C | Teeth in a China Cave Rewound Human History 200,000 Years | 
+- 2026-12-15 a fmt:F4 dvBSdOVHThE | 48h 66v 0L 0C | 72h 66v 0L 0C | This Earth Giant Housed 800 People — No Steel, No Concrete |
+- 2026-12-14 d fmt:- e6TtKbo3_fc | 48h ~73v 3L 1C | 72h ~73v 3L 1C | Beijing to Shanghai in 4h08m — Train or Plane? | China Trave
+- 2026-12-14 c fmt:F4 4BrJqeKEBXY | 48h ~210v 0L 0C | 72h ~210v 0L 0C | Two People From China Who Can't Understand Each Other Speaki
+- 2026-12-14 b fmt:F4 9ToI-bjN1ag | 48h 1003v 14L 0C | 72h 1004v 13L 0C | You Didn't Know China Has Wild Elephants? It Has Its Own Her
+- 2026-12-14 a fmt:F4 4Ci6cN6SNXk | 48h 108v 2L 0C | 72h 111v 2L 0C | The Great Wall You Walk Was Rebuilt — and a Third of the Rea
+- 2026-12-13 d fmt:- DJKfvZwisiY | 48h ~6v 0L 0C | 72h ~6v 0L 0C | A Red Envelope Used to Be Cash. Now a Billion Are a Phone Bu
+- 2026-12-13 c fmt:F4 uecyAOb_8Ms | 48h ~362v 1L 0C | 72h ~379v 1L 0C | Most 'Chinese Food' You Know Isn't Actually From China | Chi
+- 2026-12-13 b fmt:F4 ERpMkjazXtc | 48h 30v 0L 0C | 72h 31v 0L 0C | The Only Truly Wild Horse Left — and It Once Vanished Comple
+- 2026-12-13 a fmt:F4 zqN0pKrAi7Q | 48h 82v 0L 0C | 72h 88v 0L 0C | This 'Ancient' Chinese Pagoda Is Barely 20 Years Old — Leife
+- 2026-12-12 d fmt:- yR0STAoFw64 | 48h ~23v 1L 0C | 72h ~27v 1L 0C | China's Invisible Heating Line: Warm North, Freezing South |
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-17 post-mortem (baseline = 14d median views of Shorts ≥3d old: 61)
 - 2026-12-16 c CNhZeOj4-ds | 1021v 1L 0C @1d | ×16.74 | WINNER — replicate this hook shape today | You Think 'Chinese Food' Is One Thing — It's Actually Eight | China Tr
 - 2026-12-16 a JzS-YxLa7u8 | 92v 2L 0C @1d | ×1.51 | baseline | No Nails Hold This 2,500-Year-Old Roof Together — Overbuilt, or Genius
