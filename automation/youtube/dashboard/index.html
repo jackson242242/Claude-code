@@ -1,0 +1,283 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="freeform">
+<style>
+/* layout: manager's brief first (what is wrong, what to decide), then the day's content and its reasoning, then the evidence */
+.ct { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); font-size: var(--cds-font-size-body); line-height: 1.55; }
+.ct h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
+.ct h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; text-wrap: balance; }
+.ct p { margin: 0; }
+.ct .muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.ct .lead { max-width: 46em; }
+.ct section { display: flex; flex-direction: column; gap: var(--cds-gap-md); min-width: 0; }
+.ct .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--cds-gap-md); }
+.ct .kpi { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-xs); min-width: 0; }
+.ct .kpi .lab { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.ct .kpi .num { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; }
+.ct .kpi .sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.ct .bar { height: 8px; border-radius: 4px; background: var(--color-border-line); overflow: hidden; }
+.ct .bar > i { display: block; height: 100%; border-radius: 4px; min-width: 3px; }
+.ct .decisions { display: flex; flex-direction: column; gap: var(--cds-gap-md); min-height: 120px; }
+.ct .dec { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+.ct .dec h3 { margin: 0; font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); display: flex; gap: var(--cds-gap-sm); align-items: baseline; flex-wrap: wrap; }
+.ct .pill { font-size: var(--cds-font-size-caption); border: 1px solid var(--color-border-line); border-radius: 999px; padding: 0 8px; white-space: nowrap; font-weight: 400; }
+.ct .pill.hi { border-color: var(--color-bad); color: var(--color-bad); }
+.ct .pill.mid { border-color: var(--color-warn); color: var(--color-warn); }
+.ct .pill.done { border-color: var(--color-ok); color: var(--color-ok); }
+.ct .dec .k { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.ct .opts { display: flex; flex-direction: column; gap: var(--cds-gap-xs); }
+.ct .opt { text-align: left; font: inherit; color: inherit; background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-sm) var(--cds-pad-md); cursor: pointer; }
+.ct .opt:hover { border-color: var(--color-fg-muted); }
+.ct .opt:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
+.ct .opt[aria-pressed="true"] { border-color: var(--color-ok); box-shadow: inset 0 0 0 1px var(--color-ok); }
+.ct .opt[aria-pressed="true"]::after { content: " ✓ 已揀"; color: var(--color-ok); }
+.ct .warnline { color: var(--color-bad); }
+.ct .note { display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+.ct .note textarea { font: inherit; color: inherit; background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); min-height: 4.5em; width: 100%; box-sizing: border-box; resize: vertical; }
+.ct .btn { align-self: flex-start; font: inherit; color: inherit; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-md); cursor: pointer; }
+.ct .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--cds-gap-lg); }
+.ct .chart { position: relative; min-height: 220px; min-width: 0; }
+.ct .chart svg { display: block; width: 100%; }
+.ct .chart text { fill: var(--cds-text-secondary); font-size: var(--cds-font-size-caption); font-family: var(--font-anthropic-sans); font-variant-numeric: tabular-nums; }
+.ct .chart text.val { fill: var(--color-fg); }
+.ct .tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: 4px 8px; font-size: var(--cds-font-size-caption); max-width: 240px; z-index: 2; }
+.ct .fmt { display: flex; flex-direction: column; gap: var(--cds-gap-sm); min-height: 160px; }
+.ct .frow { display: grid; grid-template-columns: minmax(96px, 9.5em) 1fr auto; gap: var(--cds-gap-sm); align-items: center; position: relative; }
+.ct .frow .n { font-size: var(--cds-font-size-caption); }
+.ct .frow .v { font-variant-numeric: tabular-nums; min-width: 3.5em; text-align: right; }
+.ct .frow .track { height: 14px; }
+.ct .frow .track i { display: block; height: 100%; border-radius: 0 4px 4px 0; min-width: 2px; }
+.ct .scroll { overflow-x: auto; }
+.ct table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); }
+.ct th, .ct td { text-align: left; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
+.ct th { color: var(--color-fg-muted); font-weight: 400; white-space: nowrap; }
+.ct td.r, .ct th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ct td.t { min-width: 14em; }
+.ct .plan td.l { min-width: 18em; }
+.ct a { color: inherit; }
+.ct details { border-top: 1px solid var(--color-border-line); padding-top: var(--cds-pad-md); }
+.ct details summary { cursor: pointer; }
+.ct details ul { margin: var(--cds-gap-sm) 0 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: var(--cds-gap-xs); max-width: 52em; }
+</style>
+
+<div class="ct" lang="zh-HK">
+  <header id="top" style="display:flex;flex-direction:column;gap:var(--cds-gap-sm)">
+    <h1>CHINATRAVEL 每日頻道報告</h1>
+    <p class="lead">而家有 <b data-draw="sum" data-source="summary" data-field="subs" data-row="0">—</b> 個訂閱，過去 7 日 <b data-draw="sum" data-fmt="signed" data-source="summary" data-field="subsChange7d" data-row="0">—</b>。照呢個速度，去到 1,000 訂閱要大約 <b data-draw="sum" data-source="summary" data-field="yearsTo1000" data-row="0">—</b> 年，所以重點唔係做多啲片，而係令睇嘅人肯訂閱。</p>
+    <p class="muted">數據日期 <span data-draw="sum" data-source="summary" data-field="date" data-row="0">—</span>。每日由頻道經理（Claude）更新一次。目標：訂閱數，最終係品牌合作。</p>
+  </header>
+
+  <section id="kpi">
+    <div class="kpis">
+      <div class="kpi" id="kpi-subs"><span class="lab">訂閱（目標 1,000）</span><span class="num dash-skeleton" data-draw="sum" data-source="summary" data-field="subs" data-row="0">—</span><div class="bar" data-draw="goalbar"></div><span class="sub">完成 <span data-draw="sum" data-source="summary" data-field="goalPct" data-row="0">—</span>%</span></div>
+      <div class="kpi" id="kpi-week"><span class="lab">過去 7 日新增訂閱</span><span class="num dash-skeleton" data-draw="sum" data-fmt="signed" data-source="summary" data-field="subsChange7d" data-row="0">—</span><span class="sub">平均每日 <span data-draw="sum" data-source="summary" data-field="subsPerDay" data-row="0">—</span> 個</span></div>
+      <div class="kpi" id="kpi-conv"><span class="lab">每 1,000 次播放換到嘅訂閱</span><span class="num dash-skeleton" data-draw="sum" data-source="summary" data-field="subsPer1kViews" data-row="0">—</span><span class="sub">過去 7 日。即係 1,000 個人睇，唔夠 1 個人訂閱</span></div>
+      <div class="kpi" id="kpi-48"><span class="lab">每條片 48 小時播放（中位數）</span><span class="num dash-skeleton" data-draw="sum" data-source="summary" data-field="median48Last7" data-row="0">—</span><span class="sub">近 7 日；之前 7 日係 <span data-draw="sum" data-source="summary" data-field="median48Prev7" data-row="0">—</span></span></div>
+      <div class="kpi" id="kpi-eng"><span class="lab">過去 21 日留言</span><span class="num dash-skeleton" data-draw="sum" data-source="summary" data-field="comments21d" data-row="0">—</span><span class="sub"><span data-draw="sum" data-source="summary" data-field="videos21d" data-row="0">—</span> 條片，<span data-draw="sum" data-source="summary" data-field="likes21d" data-row="0">—</span> 個讚</span></div>
+    </div>
+  </section>
+
+  <section id="decide">
+    <h2>要你拍板嘅問題</h2>
+    <p class="lead">每個問題我都寫咗證據同我嘅建議。㩒一個選項就算拍板，我下一次每日更新會讀到，然後照做同回報結果。未揀嘅我會照建議先做細規模測試，唔會做不可逆嘅改動。</p>
+    <p class="warnline" id="unsaved" hidden>啱啱嗰下冇儲存到。請再㩒一次，或者直接喺對話度話我知。</p>
+    <div class="decisions" data-draw="decisions" data-source="decisions decisions_saved"></div>
+    <div class="note">
+      <label for="owner-note" class="muted">其他想法或者你想試嘅方向（儲存後我下次更新會睇到）</label>
+      <textarea id="owner-note"></textarea>
+      <button class="btn" id="owner-note-save" type="button">儲存留言</button>
+      <span class="muted" id="owner-note-ok" hidden>已儲存。</span>
+    </div>
+  </section>
+
+  <section id="plan">
+    <h2>最近一日做咗咩內容，點解咁做</h2>
+    <p class="muted">每條片嘅選題邏輯同我發佈之前嘅預計。之後可以喺下面「近期影片」對返實際結果。</p>
+    <div class="scroll"><table class="plan" data-draw="plan" data-source="plan"></table></div>
+  </section>
+
+  <section id="evidence">
+    <h2>證據</h2>
+    <div class="two">
+      <div id="c-subs"><p><b>訂閱數</b> <span class="muted">每次記錄一點</span></p><div class="chart" data-draw="subsChart" data-source="daily"></div></div>
+      <div id="c-week"><p><b>每週新片 48 小時播放中位數</b> <span class="muted">按發佈嗰週</span></p><div class="chart" data-draw="weekChart" data-source="weekly"></div></div>
+    </div>
+    <div id="c-fmt"><p><b>邊種格式多人睇</b> <span class="muted">過去 14 日，48 小時播放中位數；括號係條數</span></p><div class="fmt" data-draw="formats" data-source="formats"></div></div>
+  </section>
+
+  <section id="videos">
+    <h2>近期影片</h2>
+    <p class="muted">過去 21 日嘅 Shorts，新至舊。「48 小時」係發佈後 48 小時嘅播放數，未夠鐘就留空。</p>
+    <div class="scroll"><table data-source="videos" data-row-key="videoId">
+      <thead><tr><th data-field="date">日期</th><th data-field="formatName">格式</th><th data-field="title">標題</th><th class="r" data-field="views48">48 小時</th><th class="r" data-field="views">而家</th><th class="r" data-field="likes">讚</th><th class="r" data-field="comments">留言</th></tr></thead>
+      <tbody data-draw="videos"></tbody>
+    </table></div>
+  </section>
+
+  <details id="notes">
+    <summary>品牌合作嘅路線同數字點樣計</summary>
+    <ul>
+      <li>品牌合作冇官方門檻。行內一般講法係幾千個訂閱加穩定互動先有品牌主動搵；呢個係經驗之談，唔係保證。所以而家唯一要追嘅數係訂閱同互動。</li>
+      <li>YouTube 合作夥伴計劃有官方門檻：500 訂閱可以申請初級資格，1,000 訂閱係完整資格（另外仲有播放量或觀看時數要求，以 YouTube 官方頁面為準）。</li>
+      <li>「48 小時播放」係每日讀一次公開播放數，再喺 48 小時前後兩次讀數之間按比例估算。</li>
+      <li>「每 1,000 次播放換到嘅訂閱」＝ 呢段時間新增訂閱 ÷ 呢段時間全頻道新增播放 × 1,000。</li>
+      <li>YouTube 嘅觀看時長、留存率、流量來源我而家讀唔到（頻道未開放數據分析權限），所以呢頁冇呢啲數。</li>
+      <li>訂閱數喺 11 月 22 日之前係每週記錄一次，之後每日一次。</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+dash.loader('summary', { description: '由合併數據檔攞出「summary」', fn: ({ answer }) => answer.summary });
+dash.loader('daily', { description: '由合併數據檔攞出「daily」', fn: ({ answer }) => answer.daily });
+dash.loader('videos', { description: '由合併數據檔攞出「videos」', fn: ({ answer }) => answer.videos });
+dash.loader('formats', { description: '由合併數據檔攞出「formats」', fn: ({ answer }) => answer.formats });
+dash.loader('weekly', { description: '由合併數據檔攞出「weekly」', fn: ({ answer }) => answer.weekly });
+dash.loader('plan', { description: '由合併數據檔攞出「plan」', fn: ({ answer }) => answer.plan });
+dash.loader('decisions', { description: '由合併數據檔攞出「decisions」', fn: ({ answer }) => answer.decisions });
+
+const nf = d3.format(',');
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const ok = (id) => { const d = dash.data(id); return d.status === 'ok' ? d.data : null; };
+
+dash.draw('sum', (node) => {
+  const rows = ok('summary'), st = dash.data('summary').status;
+  if (st !== 'loading') node.classList.remove('dash-skeleton');
+  const v = rows && rows[0] ? rows[0][node.dataset.field] : null;
+  if (v == null) { node.textContent = '—'; return; }
+  if (node.dataset.fmt === 'signed') node.textContent = (v > 0 ? '+' : '') + nf(v);
+  else node.textContent = typeof v === 'number' ? nf(v) : String(v);
+});
+
+dash.draw('goalbar', (node) => {
+  const rows = ok('summary'); node.replaceChildren();
+  if (!rows || !rows[0]) return;
+  const i = el('i'); i.style.width = Math.min(100, rows[0].subs / 10) + '%'; i.style.background = dash.colors[0]; node.append(i);
+});
+
+async function saveDoc(path, row) {
+  let saved = true;
+  try { const db = await claude.use('db'); await db.doc(path).set(row); } catch { saved = false; }
+  document.querySelectorAll('#unsaved').forEach((p) => { p.hidden = saved; });
+  return saved;
+}
+
+dash.draw('decisions', (node) => {
+  const rows = ok('decisions'), saved = ok('decisions_saved') || [];
+  if (!rows) { node.replaceChildren(el('p', 'muted', dash.data('decisions').status === 'error' ? '問題清單載入失敗。' : '—')); return; }
+  if (!rows.length) { node.replaceChildren(el('p', 'muted', '今日冇需要你拍板嘅問題。')); return; }
+  const picked = new Map(saved.map((s) => [s.id, s.choice]));
+  node.replaceChildren(...rows.map((r) => {
+    const card = el('div', 'dec'); card.id = r.id;
+    const h = el('h3'); h.append(el('span', null, r.title), el('span', 'pill ' + (r.severity === '高' ? 'hi' : 'mid'), '影響：' + r.severity));
+    const mine = picked.get(r.id);
+    if (mine) h.append(el('span', 'pill done', '已拍板：' + mine));
+    const p1 = el('p', null, r.problem);
+    const p2 = el('p'); p2.append(el('span', 'k', '證據　'), document.createTextNode(r.evidence));
+    const p3 = el('p'); p3.append(el('span', 'k', '我嘅建議　'), document.createTextNode(r.recommendation));
+    const opts = el('div', 'opts');
+    for (const key of ['A', 'B', 'C']) {
+      const text = r['opt' + key]; if (!text) continue;
+      const b = el('button', 'opt', text); b.type = 'button'; b.setAttribute('aria-pressed', String(mine === key));
+      b.onclick = () => saveDoc('data/team/decisions/' + r.id, { choice: key, option: text, at: new Date().toISOString() });
+      opts.append(b);
+    }
+    card.append(h, p1, p2, p3, opts);
+    return card;
+  }));
+});
+
+document.querySelectorAll('#owner-note-save').forEach((btn) => btn.addEventListener('click', async () => {
+  const ta = document.querySelector('#owner-note'); if (!ta || !ta.value.trim()) return;
+  const done = await saveDoc('data/team/notes/' + new Date().toISOString().replace(/[^0-9]/g, '').slice(0, 14), { text: ta.value.trim(), at: new Date().toISOString() });
+  document.querySelectorAll('#owner-note-ok').forEach((s) => { s.hidden = !done; });
+  if (done) ta.value = '';
+}));
+
+dash.draw('plan', (node) => {
+  const rows = ok('plan'); node.replaceChildren();
+  if (!rows || !rows.length) return;
+  const head = el('tr'); for (const t of ['時段', '格式', '標題', '點解做呢條', '發佈前預計']) head.append(el('th', null, t));
+  const thead = el('thead'); thead.append(head);
+  const tb = el('tbody');
+  for (const r of rows) { const tr = el('tr'); tr.append(el('td', null, r.date.slice(5) + ' ' + r.slot), el('td', null, r.format), el('td', 't', r.title), el('td', 'l', r.logic), el('td', 'l', r.expectation)); tb.append(tr); }
+  node.append(thead, tb);
+});
+
+dash.draw('videos', (tb) => {
+  const rows = ok('videos'); tb.replaceChildren();
+  if (!rows) return;
+  const cell = (v) => (v == null ? '' : nf(v));
+  for (const r of rows.filter((x) => x.live)) {
+    const tr = el('tr'); tr.dataset.key = r.videoId;
+    const t = el('td', 't'); const a = el('a', null, r.title);
+    if (/^https:\/\//.test(r.url)) { a.href = r.url; a.target = '_blank'; a.rel = 'noopener'; }
+    t.append(a);
+    tr.append(el('td', null, r.date.slice(5)), el('td', null, r.formatName), t, el('td', 'r', cell(r.views48)), el('td', 'r', cell(r.views)), el('td', 'r', cell(r.likes)), el('td', 'r', cell(r.comments)));
+    tb.append(tr);
+  }
+});
+
+function tipFor(box) {
+  const tip = el('div', 'tip'); tip.hidden = true; box.append(tip);
+  return {
+    show(evt, text) { tip.textContent = text; tip.hidden = false; const b = box.getBoundingClientRect(); const x = Math.min(Math.max(4, evt.clientX - b.left + 10), Math.max(4, b.width - tip.offsetWidth - 4)); tip.style.left = x + 'px'; tip.style.top = Math.max(0, evt.clientY - b.top - tip.offsetHeight - 8) + 'px'; },
+    hide() { tip.hidden = true; },
+  };
+}
+const pd = d3.utcParse('%Y-%m-%d'), fd = d3.utcFormat('%-m/%-d');
+
+dash.draw('subsChart', (box) => {
+  const rows = ok('daily'); box.replaceChildren();
+  if (!rows || rows.length < 2) { box.append(el('p', 'muted', rows ? '記錄未夠兩點。' : '—')); return; }
+  const W = box.clientWidth || 320, H = 220, m = { t: 18, r: 44, b: 26, l: 36 };
+  const pts = rows.map((r) => ({ d: pd(r.date), v: +r.subs, date: r.date }));
+  const x = d3.scaleUtc(d3.extent(pts, (p) => p.d), [m.l, W - m.r]);
+  const lo = d3.min(pts, (p) => p.v), hi = d3.max(pts, (p) => p.v);
+  const y = d3.scaleLinear([Math.max(0, lo - 5), hi + 5], [H - m.b, m.t]).nice();
+  const svg = d3.select(box).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `訂閱數由 ${pts[0].date} 嘅 ${pts[0].v} 到 ${pts[pts.length - 1].date} 嘅 ${pts[pts.length - 1].v}`);
+  svg.append('g').selectAll('line').data(y.ticks(4)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y).style('stroke', 'var(--cds-chart-grid)');
+  svg.append('g').selectAll('text').data(y.ticks(4)).join('text').attr('x', m.l - 6).attr('y', y).attr('dy', '0.32em').attr('text-anchor', 'end').text((d) => d);
+  svg.append('g').selectAll('text').data(x.ticks(Math.max(2, Math.floor(W / 90)))).join('text').attr('x', x).attr('y', H - 6).attr('text-anchor', 'middle').text(fd);
+  svg.append('path').attr('d', d3.line((p) => x(p.d), (p) => y(p.v))(pts)).attr('fill', 'none').style('stroke', dash.colors[0]).attr('stroke-width', 2);
+  const tip = tipFor(box);
+  svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (p) => x(p.d)).attr('cy', (p) => y(p.v)).attr('r', 4).style('fill', dash.colors[0]).style('stroke', 'var(--color-bg)').attr('stroke-width', 2);
+  svg.append('g').selectAll('circle').data(pts).join('circle').attr('cx', (p) => x(p.d)).attr('cy', (p) => y(p.v)).attr('r', 14).attr('fill', 'transparent')
+    .on('pointermove', (e, p) => tip.show(e, `${p.date}：${p.v} 個訂閱`)).on('pointerleave', tip.hide);
+  const last = pts[pts.length - 1];
+  svg.append('text').attr('class', 'val').attr('x', x(last.d) + 8).attr('y', y(last.v)).attr('dy', '0.32em').text(last.v);
+});
+
+dash.draw('weekChart', (box) => {
+  const rows = ok('weekly'); box.replaceChildren();
+  if (!rows || !rows.length) { box.append(el('p', 'muted', rows ? '未有足夠數據。' : '—')); return; }
+  const W = box.clientWidth || 320, H = 220, m = { t: 22, r: 8, b: 26, l: 8 };
+  const data = rows.slice(-8);
+  const x = d3.scaleBand(data.map((r) => r.week), [m.l, W - m.r]).padding(0.3);
+  const y = d3.scaleLinear([0, d3.max(data, (r) => +r.median48) || 1], [H - m.b, m.t]);
+  const svg = d3.select(box).append('svg').attr('height', H).attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', '每週新片 48 小時播放中位數：' + data.map((r) => `${r.week} ${r.median48}`).join('，'));
+  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', H - m.b).attr('y2', H - m.b).style('stroke', 'var(--cds-chart-axis)');
+  const tip = tipFor(box);
+  const bw = Math.min(x.bandwidth(), 44);
+  svg.append('g').selectAll('path').data(data).join('path')
+    .attr('d', (r) => { const x0 = x(r.week) + (x.bandwidth() - bw) / 2, y0 = y(+r.median48), h = Math.max(2, H - m.b - y0), rr = Math.min(4, h); return `M${x0},${H - m.b}v${-(h - rr)}a${rr},${rr} 0 0 1 ${rr},${-rr}h${bw - 2 * rr}a${rr},${rr} 0 0 1 ${rr},${rr}v${h - rr}z`; })
+    .style('fill', dash.colors[0])
+    .on('pointermove', (e, r) => tip.show(e, `${r.week} 嗰週：中位 ${nf(r.median48)}，最高 ${nf(r.best48)}，${r.measured} 條`)).on('pointerleave', tip.hide);
+  svg.append('g').selectAll('text').data(data).join('text').attr('class', 'val').attr('x', (r) => x(r.week) + x.bandwidth() / 2).attr('y', (r) => y(+r.median48) - 5).attr('text-anchor', 'middle').text((r) => nf(r.median48));
+  svg.append('g').selectAll('text').data(data).join('text').attr('x', (r) => x(r.week) + x.bandwidth() / 2).attr('y', H - 6).attr('text-anchor', 'middle').text((r) => fd(pd(r.week)));
+});
+
+dash.draw('formats', (box) => {
+  const rows = ok('formats'); box.replaceChildren();
+  if (!rows || !rows.length) { box.append(el('p', 'muted', rows ? '未有足夠數據。' : '—')); return; }
+  const max = d3.max(rows, (r) => +r.median48) || 1;
+  const tip = tipFor(box); box.style.position = 'relative';
+  for (const r of rows) {
+    const row = el('div', 'frow');
+    const track = el('div', 'track'); const i = el('i'); i.style.width = (100 * r.median48 / max) + '%'; i.style.background = dash.colors[0]; track.append(i);
+    row.append(el('span', 'n', `${r.formatName}（${r.videos}）`), track, el('span', 'v', nf(r.median48)));
+    row.addEventListener('pointermove', (e) => tip.show(e, `${r.formatName}：中位 ${nf(r.median48)}，最高 ${nf(r.best48)}，讚率 ${r.likeRatePct ?? '—'}%${r.smallSample ? '（樣本少）' : ''}`));
+    row.addEventListener('pointerleave', tip.hide);
+    box.append(row);
+  }
+});
+</script>

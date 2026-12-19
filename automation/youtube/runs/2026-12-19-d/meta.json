@@ -1,0 +1,55 @@
+{
+  "title": "China's High-Speed Rail: 50,000 km. Would You Take the Train, or Fly? | China Travel Expert",
+  "description": "A choice that barely existed 20 years ago: cross China by train, or by plane?\n\nTwo decades ago you'd just fly. Today China runs more than 50,000 km of high-speed rail — the world's largest network, with trains cruising around 300 km/h. Beijing to Shanghai (about 1,300 km) takes roughly 4.5 hours, downtown to downtown — no airport two hours early, no security crawl. Fly and you might still be quicker on paper, but the math isn't as obvious as it used to be.\n\nNarration is AI-generated. Footage is illustrative (Nanjing railway station and type-level train-journey shots).\n\n★ Expert Tip: for trips under ~1,200 km (Beijing–Shanghai, Shanghai–Xi'an), the train usually beats flying once you count airport time; above that, flying pulls ahead.\n\nSo if the trip were yours — would you take the train, or the plane? Tell me below.\n\n二十年前几乎不存在的选择：在中国出远门，坐高铁还是坐飞机？如今中国高铁运营里程已超5万公里，是世界最大的高铁网，时速约300公里。京沪约1300公里，高铁约4个半小时，市中心到市中心，不用提前两小时到机场。旁白为AI生成，画面为示意（南京火车站与通识级列车镜头）。你会选火车，还是飞机？评论区聊聊。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nContext (verified 2026-12-19):\n• China's high-speed rail passed 50,000 km of operating length in late 2025 (about 50,400 km at year-end), the world's largest HSR network — SCMP https://www.scmp.com/economy/china-economy/article/3293188/chinas-high-speed-rail-network-track-breach-50000km-milestone-2025 and People's Daily https://en.people.cn/n3/2026/0105/c90000-20410146.html\n• Beijing–Shanghai high-speed service covers ~1,318 km; fastest trains run around 4.5 hours — China Daily https://www.chinadaily.com.cn/a/202601/05/WS695b1190a310d6866eb31ef7.html\n🎙️ Narration: AI-generated (OpenAI text-to-speech)\n🎞️ Footage (Pexels License, illustrative): Nanjing railway station and type-level train-journey shots\n🎵 Music: Lofi Chill 01 (AI-generated, vidIQ)\n\n#ChinaTravel #ChinaTravelExpert #HighSpeedRail",
+  "tags": [
+    "china high speed rail",
+    "china bullet train",
+    "high speed rail",
+    "beijing to shanghai train",
+    "china train",
+    "china travel tips",
+    "china explained",
+    "china travel",
+    "china travel expert"
+  ],
+  "categoryId": "19",
+  "defaultLanguage": "en",
+  "privacyStatus": "private",
+  "publishAt": "2026-12-19T23:00:00Z",
+  "music": "lofi-chill-01.mp3",
+  "aiFootage": false,
+  "format": "E",
+  "footage": "ground",
+  "povType": "none",
+  "owner": false,
+  "aspect": "9x16",
+  "hookType": "CHOICE",
+  "logic": "週六 d 槽固定 fmt:E「China, Explained in 40s」敘事體（§0h），CHOICE 二選一（AUTO a/c/d 第二型 CHOICE）。選高鐵：普適、無政治、數字硬（>5萬公里、300km/h、京滬4.5h），本次重核（2025年底約5.04萬公里/世界最大）。marin 旁白披露 AI；無中國 HSR slug 片→用 slug 實名南京火車站做頭尾書擋+通識級車窗/車廂，剔除可辨識 KTX/新幹線外國列車（LOOK 時發現並替換）。",
+  "expectation": "48h 10-40 views：fmt:E 一向最弱（12-17d 咖啡30、12-18d 4-2-1 30、近期個位~三十幾），但高鐵話題普適、二選一評論友好；預期仍落在 fmt:E 區間下緣，低於 Shorts 中位數。",
+  "localizations": {
+    "es": {
+      "title": "El tren bala de China: 50.000 km. ¿Tren o avión? | China Travel Expert",
+      "description": "Hace 20 años solo volabas. Hoy China tiene más de 50.000 km de alta velocidad — la mayor red del mundo, a unos 300 km/h. Pekín–Shanghái (~1.300 km) son unas 4,5 horas, de centro a centro, sin llegar al aeropuerto dos horas antes. La narración es generada por IA; las imágenes son ilustrativas (estación de Nanjing y planos genéricos de tren). ¿Tú qué eliges: tren o avión? Comenta."
+    },
+    "pt": {
+      "title": "O trem-bala da China: 50.000 km. Trem ou avião? | China Travel Expert",
+      "description": "Há 20 anos você só voava. Hoje a China tem mais de 50.000 km de alta velocidade — a maior rede do mundo, a cerca de 300 km/h. Pequim–Xangai (~1.300 km) leva cerca de 4,5 horas, de centro a centro, sem chegar duas horas antes ao aeroporto. A narração é gerada por IA; as imagens são ilustrativas (estação de Nanquim e planos genéricos de trem). Você escolhe trem ou avião? Comente."
+    },
+    "id": {
+      "title": "Kereta Cepat China: 50.000 km. Naik Kereta, atau Terbang? | China Travel Expert",
+      "description": "20 tahun lalu kamu cuma bisa terbang. Kini China punya lebih dari 50.000 km kereta cepat — jaringan terbesar dunia, sekitar 300 km/jam. Beijing–Shanghai (~1.300 km) sekitar 4,5 jam, pusat kota ke pusat kota, tanpa tiba dua jam lebih awal di bandara. Narasi dibuat AI; cuplikan ilustratif (Stasiun Nanjing dan gambar kereta umum). Kamu pilih kereta atau pesawat? Komentar."
+    },
+    "hi": {
+      "title": "चीन की हाई-स्पीड रेल: 50,000 किमी। ट्रेन लें या उड़ान? | China Travel Expert",
+      "description": "20 साल पहले आप बस उड़ान भरते। आज चीन में 50,000 किमी से ज़्यादा हाई-स्पीड रेल है — दुनिया का सबसे बड़ा नेटवर्क, करीब 300 किमी/घंटा। बीजिंग–शंघाई (~1,300 किमी) लगभग 4.5 घंटे, शहर के बीच से बीच तक, बिना दो घंटे पहले एयरपोर्ट पहुँचे। नैरेशन AI से बना है; फ़ुटेज सांकेतिक है (नानजिंग रेलवे स्टेशन व सामान्य ट्रेन दृश्य)। आप ट्रेन चुनेंगे या प्लेन? कमेंट करें।"
+    },
+    "ar": {
+      "title": "القطار فائق السرعة في الصين: 50,000 كم. القطار أم الطائرة؟ | China Travel Expert",
+      "description": "قبل 20 عامًا كنت تسافر جوًا فقط. اليوم لدى الصين أكثر من 50,000 كم من السكك فائقة السرعة — أكبر شبكة في العالم، بسرعة نحو 300 كم/س. بكين–شنغهاي (نحو 1,300 كم) تستغرق قرابة 4.5 ساعات، من قلب المدينة إلى قلبها، دون الوصول للمطار قبل ساعتين. التعليق الصوتي مُولّد بالذكاء الاصطناعي؛ واللقطات توضيحية (محطة نانجينغ ولقطات قطار عامة). فأيّهما تختار: القطار أم الطائرة؟ علّق."
+    },
+    "fr": {
+      "title": "Le train à grande vitesse chinois : 50 000 km. Le train, ou l'avion ? | China Travel Expert",
+      "description": "Il y a 20 ans, on prenait l'avion, point. Aujourd'hui la Chine compte plus de 50 000 km de lignes à grande vitesse — le plus grand réseau du monde, à environ 300 km/h. Pékin–Shanghai (~1 300 km) prend environ 4,5 heures, de centre-ville à centre-ville, sans arriver deux heures avant à l'aéroport. La narration est générée par IA ; les images sont illustratives (gare de Nankin et plans de train génériques). Vous choisissez le train ou l'avion ? Commentez."
+    }
+  }
+}
