@@ -1,3 +1,34 @@
+## 2026-12-19 post-mortem (baseline = 14d median views of Shorts ≥3d old: 69)
+- 2026-12-18 c ge9XCsmSNLE | 263v 0L 0C @1d | ×3.81 | WINNER — replicate this hook shape today | You Think Century Eggs Are 100 Years Old — They're Ready in a Month | 
+- 2026-12-17 a EiZVgTLNmw8 | 182v 4L 0C @2d | ×2.64 | WINNER — replicate this hook shape today | China's Grandest Roof Gets 10 Beasts — Status, or Secret Engineering? 
+- 2026-12-18 a 5-oIGSOqu1E | 133v 1L 0C @1d | ×1.93 | baseline | China's Oldest Wooden Hall Has Stood 1,244 Years — Genius, or a Mistak
+- 2026-12-17 c NOC5LM_EAjw | 80v 0L 0C @2d | ×1.16 | baseline | That Numbing Buzz in Sichuan Food Isn't Chili Heat — It's a Vibration 
+- 2026-12-18 b ASAeTINy0Hc | 63v 0L 0C @1d | ×0.91 | baseline | From Zero in China to 13,000 — The Deer an English Park Saved | China 
+- 2026-12-17 b jgBN5uiraEM | 57v 0L 0C @2d | ×0.83 | baseline | You Think the Silk Road Was Desert — Its Biggest Route Was the Sea | C
+- 2026-12-17 d 1q0INbfkbro | 30v 0L 0C @2d | ×0.43 | LOSER — avoid this shape today | China Runs on Tea — So Why Does One Chain Have 29,000 Coffee Shops? | 
+- 2026-12-18 d dnpcQwyC77o | 30v 0L 0C @1d | ×0.43 | LOSER — avoid this shape today | China's 4-2-1 Family: One Child, Two Parents, Four Grandparents | Chin
+- 2026-12-18 L eUW8LM-pEqk | 1v 0L 0C @1d | ×0.01 | LONGFORM: no distribution (expected on this channel; search-ranking is slow) | How the Forbidden City Drains 600 Years of Rain | China Travel Expert
+- like-rate (fresh Shorts): 0.60% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 67v (n=106) · 72h 69v (n=102)
+- 2026-12-17 b fmt:F4 jgBN5uiraEM | 48h 57v 0L 0C | 72h — | You Think the Silk Road Was Desert — Its Biggest Route Was t
+- 2026-12-17 a fmt:F4 EiZVgTLNmw8 | 48h 182v 4L 0C | 72h — | China's Grandest Roof Gets 10 Beasts — Status, or Secret Eng
+- 2026-12-16 d fmt:- y4PSe6XJJcs | 48h ~18v 0L 0C | 72h — | A Hot Meal at Your Door in 30 Minutes — So Why Cook? | China
+- 2026-12-16 c fmt:F4 CNhZeOj4-ds | 48h ~1015v 1L 0C | 72h — | You Think 'Chinese Food' Is One Thing — It's Actually Eight 
+- 2026-12-16 b fmt:F4 r9IWkK8vcNY | 48h 8v 0L 0C | 72h 9v 0L 0C | The World's Rarest Ape Isn't African — ~40 Live in One China
+- 2026-12-16 a fmt:F4 JzS-YxLa7u8 | 48h 90v 2L 0C | 72h 92v 2L 0C | No Nails Hold This 2,500-Year-Old Roof Together — Overbuilt,
+- 2026-12-15 d fmt:- K3J-AI7XyaM | 48h ~13v 1L 0C | 72h ~13v 1L 0C | A Table for Ten, or a Pot for One? China's Solo-Dining Boom 
+- 2026-12-15 c fmt:F4 0PSrcHm_kfQ | 48h ~30v 0L 0C | 72h ~31v 0L 0C | Those Slow Park Moves Aren't Stretching — Tai Chi Is a Fight
+- 2026-12-15 b fmt:F4 k4sJzX_iQf4 | 48h 23v 0L 0C | 72h 23v 0L 0C | Teeth in a China Cave Rewound Human History 200,000 Years | 
+- 2026-12-15 a fmt:F4 dvBSdOVHThE | 48h 66v 0L 0C | 72h 66v 0L 0C | This Earth Giant Housed 800 People — No Steel, No Concrete |
+- 2026-12-14 d fmt:- e6TtKbo3_fc | 48h ~73v 3L 1C | 72h ~73v 3L 1C | Beijing to Shanghai in 4h08m — Train or Plane? | China Trave
+- 2026-12-14 c fmt:F4 4BrJqeKEBXY | 48h ~210v 0L 0C | 72h ~210v 0L 0C | Two People From China Who Can't Understand Each Other Speaki
+- 2026-12-14 b fmt:F4 9ToI-bjN1ag | 48h 1003v 14L 0C | 72h 1004v 13L 0C | You Didn't Know China Has Wild Elephants? It Has Its Own Her
+- 2026-12-14 a fmt:F4 4Ci6cN6SNXk | 48h 108v 2L 0C | 72h 111v 2L 0C | The Great Wall You Walk Was Rebuilt — and a Third of the Rea
+- 2026-12-13 d fmt:- DJKfvZwisiY | 48h ~6v 0L 0C | 72h ~6v 0L 0C | A Red Envelope Used to Be Cash. Now a Billion Are a Phone Bu
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-18 post-mortem (baseline = 14d median views of Shorts ≥3d old: 61)
 - 2026-12-16 c CNhZeOj4-ds | 1015v 1L 0C @2d | ×16.64 | WINNER — replicate this hook shape today | You Think 'Chinese Food' Is One Thing — It's Actually Eight | China Tr
 - 2026-12-17 a EiZVgTLNmw8 | 122v 3L 0C @1d | ×2.00 | WINNER — replicate this hook shape today | China's Grandest Roof Gets 10 Beasts — Status, or Secret Engineering? 
