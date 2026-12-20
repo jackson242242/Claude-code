@@ -1,0 +1,47 @@
+{
+  "_note": "Six 16:9 (1920x1080, 30 fps) diagram scenes for M-Long #9 (Leshan Giant Buddha drainage, 2027-03-19). Renderer: scripts/mechanism/render_diagrams_leshan.py is TODO — to be PRE-BUILT >=12 days ahead (by 2027-03-07) by a later manager review, not on the Friday. Pattern = render_diagrams_fcdrain.py (SVG -> cairosvg -> PNG frames -> ffmpeg, multiprocessing Pool, 16:9 title_block/pill/brand helpers) and REUSE its water/arrow primitives imported from render_fc_drain.py (C palette, droplet, arrow, flow_drops, spout, eo/cl easing) plus fcdrain's rain() and partial()/quad() path helpers for channels. Palette: cliff and statue red sandstone (#a5533f-ish) with darker strata lines; repair plaster layer pale grey-beige (#cfc6b8); timber (ear/nose cores, pavilion) warm brown (#8a5a2b-ish), pavilion drawn DASHED/ghosted; water/seepage in the blue of render_fc_drain.py; mineral crust pale cream stipple; labels white on dark. Statue drawn as a schematic silhouette (head, curls grid, robe folds, hands on knees) — no face detail, no devotional imagery, tagged 'schematic · not to scale'. Numbers and wording on screen must match longform-script.md section 2 (L-rows) and appear only in the wording given there ('about', '≈', ranges, 'tradition', 'sources differ'). No AI imagery; real footage only as the slug-named open/close beats (pxv-39217464, pxv-38155097, pxp-38869411), never inside a step. Nothing essential below y=920 (burned subtitles).",
+  "canvas": {"w": 1920, "h": 1080, "fps": 30},
+  "scenes": [
+    {"id": "S1-where-when-why", "durationSec": 22, "view": "map card + timeline", "steps": [
+      {"label": "map card 'Sichuan' → pin 'Leshan'; three river lines labelled 'Min', 'Qingyi', 'Dadu' converge below a cliff pin", "ledger": ["L3"]},
+      {"label": "chip 'Maitreya, seated · ≈71 m · largest stone Buddha (usually described)'", "ledger": ["L1", "L2", "L9"]},
+      {"label": "timeline 'trad. 713 → 803 · ≈90 years · Tang'; marker 'Monk Haitong: calm the river'; small pause-marks for the two stoppages ('funds from governors')", "ledger": ["L4", "L5", "L6"]},
+      {"label": "grey stone chips tumble from the cliff into the river with tag 'tradition — not measured'", "ledger": ["L8"]},
+      {"label": "chip 'UNESCO 1996 · with Mount Emei'", "ledger": ["L10"]}
+    ]},
+    {"id": "S2-scale-and-three-waters", "durationSec": 20, "view": "front silhouette with dimension brackets, then side section through statue + cliff", "steps": [
+      {"label": "brackets: 'head ≈14.7 m tall × 10 m wide' · 'shoulders ≈24 m' · 'instep ≈8.5–9 m (≈100 people)'; human figure for scale at the feet", "ledger": ["L27", "L28", "L29"]},
+      {"label": "rock texture fills in; label 'soft red sandstone'", "ledger": ["L12"]},
+      {"label": "three blue arrows animate in turn: '1 rain on the statue' (from above), '2 run-off down the cliff' (sheeting down the face), '3 seepage from the mountain' (from behind, through the rock)", "ledger": ["L13"]}
+    ]},
+    {"id": "S3-hair-gutters", "durationSec": 26, "view": "schematic head close-up, 18 rows of curls", "steps": [
+      {"label": "curls drawn as a grid of 18 rows; chip '≈1,000 curls (1,021 or 1,051)'", "ledger": ["L14"]},
+      {"label": "one curl block lifts out, shows its square root end, drops back; tag 'fitted stone block, not cut from the cliff'", "ledger": ["L15"]},
+      {"label": "rows 4, 9 and 18 light up blue; label 'gutters in rows 4 · 9 · 18 (plastered over)'", "ledger": ["L16"]},
+      {"label": "rain falls on the head (fcdrain rain()); drops collect in the nearest gutter and run sideways to the back of the ear instead of down the face; label 'water → behind the ears'", "ledger": ["L17"]},
+      {"label": "caption strip '\"springs flow from the old Buddha's hair\" — Qing poet' + small tag 'original or later? sources differ'", "ledger": ["L42", "L31"]}
+    ]},
+    {"id": "S4-ears-and-robe", "durationSec": 22, "view": "front elevation of head + torso", "steps": [
+      {"label": "ear outline turns semi-transparent to show brown timber core under a beige plaster skin; chip 'ears ≈7 m: wooden core + plaster'; nose shows a small 3-timber frame 'wooden frame'; tag 'Tang or later repair? unknown'", "ledger": ["L28", "L30"]},
+      {"label": "collar and robe folds fill with thin blue channel lines following the folds", "ledger": ["L18"]},
+      {"label": "surface water on the chest turns sideways along a channel and links to one behind an arm (no left/right label)", "ledger": ["L19"]},
+      {"label": "rule card 'catch early · move sideways · get it off the body'", "ledger": ["L17", "L18"]}
+    ]},
+    {"id": "S5-galleries-behind", "durationSec": 30, "view": "side cross-section (statue left, mountain right) + plan inset", "steps": [
+      {"label": "three galleries open where the back of the head, shoulders and chest meet the rock; label '3 levels: head · shoulders · chest'", "ledger": ["L20"]},
+      {"label": "human silhouette walks into one gallery; chip 'walk-in: ≈1 m wide · ≈3 m high (range)'", "ledger": ["L22"]},
+      {"label": "blue seepage arrows creep from the mountain (right) toward the statue and are intercepted by the galleries; title 'main job: catch the MOUNTAIN's water'", "ledger": ["L23", "L13"]},
+      {"label": "gallery wall on the mountain side gets a cream mineral-crust stipple + drips; Buddha-side wall stays dry red; labels 'mineral crust' / 'drier'", "ledger": ["L23"]},
+      {"label": "plan inset: the two ear-level passages meet (one tunnel); the two chest-level caves stop short — gap flashes, drips; tag 'never joined (joining recommended 1991)'", "ledger": ["L21", "L32"]},
+      {"label": "footnote 'cut with the statue — site researchers'", "ledger": ["L24"]}
+    ]},
+    {"id": "S6-roof-and-repairs", "durationSec": 30, "view": "front elevation with ghosted pavilion, then timeline strip + recap", "steps": [
+      {"label": "dashed wooden pavilion builds around the statue (NO storey count); rain bounces off its roofs; label 'pavilion: rain & sun shield'", "ledger": ["L25"]},
+      {"label": "chips 'Song: rebuilt as Tianning Pavilion' → 'later: destroyed in war'; pavilion fades; small markers flash on knees, legs, feet 'post holes remain'", "ledger": ["L25", "L26"]},
+      {"label": "repair-plaster skin drawn over rock; seepage arrows push behind it; it bulges, cracks, flakes; label 'water behind plaster → bulge, crack, fall'", "ledger": ["L43", "L32"]},
+      {"label": "timeline: '1914: nose missing' → 'Oct 2018–Mar 2019: survey & repair · chest/abdomen cracks · sensors' → '18 Aug 2020: water over the toes (first since 1949)' → '2022: black nose again · fix the water first'", "ledger": ["L31", "L34", "L35", "L39", "L40", "L37", "L33"]},
+      {"label": "small chart icon (no numbers) 'chest seepage follows the rain' ", "ledger": ["L38"]},
+      {"label": "recap strip: hair gutters → robe channels → sideways, behind the ears → 3-level tunnels catch the mountain → once: wooden roof → today: repairs + sensors; end tag 'slows the water — doesn't stop it'", "ledger": ["L16", "L18", "L17", "L20", "L23", "L25", "L41", "L33"]}
+    ]}
+  ]
+}

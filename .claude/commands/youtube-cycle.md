@@ -283,6 +283,11 @@ slot a only** (the next `arch-M-*` seed whose hold date has passed: 11-28 `arch-
 `render_fc_drain_child.py` ready). Mon/Tue/Fri X slots that used to be M now run **F4**; 4 Shorts/day
 unchanged; M-Long Fridays unchanged. No eligible seed on a Saturday → F4, log `M: none eligible`.
 The rules below still govern HOW the weekly M is made.
+**M-SHORT HOOK = MISCONCEPTION (weekly manager 2026-12-20; config roadTo1m.mShortHook20261220):** from
+Sat 2026-12-26 the weekly M-Short always ships hookType MISCONCEPTION — a common belief on the hook card,
+then the mechanism that overturns it, one ledger number inside the hook. Use the seed's (re-hooked) `hook`;
+never STAKES/INSIDER/DEBATE for M. Log `hook:MISCONCEPTION (M rule 12-20)`. Judged 2027-01-24 after 4 samples.
+12-26 = `arch-M-14` (Dujiangyan, released early; renderer `render_dujiangyan_split.py` DONE).
 **M lane rules:** (before 2026-11-22: took the X slot on Mon/Tue/Fri/Sat; now Saturday slot a only — see above). Seeds: queue `arch-M-*` (each names its
 renderer or scene JSON; a seed without a renderer yet = write one from `render_pagoda.py`
 primitives, ≤25 agent-min, else run the slot as F4 and log `M: no renderer`). Bed from the
@@ -1028,7 +1033,7 @@ For each slot, work in `automation/youtube/runs/<YYYY-MM-DD>-<slot>/`:
 
 ## 4L. LONGFORM DAY — EVERY Friday from 2026-11-06: search guide (G) and mechanism explainer (M-Long) ALTERNATE (ROAD-TO-1M 2026-10-23)
 **FRIDAY CHECK, FIRST (weekly review 2026-12-13): before deciding "no longform today", read config `longform.mLongFridays`. If today's date is in that list, today IS an M-Long day, whatever the G-Friday list below says. On 12-11 the routine checked only the G list ("not in 10-23/11-06/11-20/12-04") and M-Long #2 was silently skipped. Log `L: M-Long due (mLongFridays)` or `L: not due (not in mLongFridays)`.**
-**M-Long Fridays: 11-13, 12-18 (FC drainage, make-up for the missed 12-11), 12-25, 01-08, 01-22, 02-05, 02-19, 03-05 …** (weekly review 2026-11-29: #2 slipped 11-27 → 12-11; 2026-12-13: missed again → 12-18; config `longform.mLongFridays` is authoritative) — a 10-14 min narrated
+**M-Long Fridays: 11-13, 12-18 (FC drainage, make-up for the missed 12-11), 12-25, 01-08, 01-22, 02-05, 02-19, 03-05, 03-19 (#9 Leshan Giant Buddha) …** (weekly review 2026-11-29: #2 slipped 11-27 → 12-11; 2026-12-13: missed again → 12-18; config `longform.mLongFridays` is authoritative) — a 10-14 min narrated
 "How Ancient China Built It" explainer built from the text assets the Sunday manager
 session committed to `plans/mechanism/<topic>/` (script with ≥20-claim fact ledger,
 scene JSONs / renderer, thumbnail spec, 3 child-Short briefs). The Friday run renders

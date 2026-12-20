@@ -4901,15 +4901,15 @@
    "whyNow": "child Short of M-Long #4",
    "addedAt": "2026-11-15",
    "addedBy": "weekly manager 2026-11-15",
-   "status": "hold-until-2027-01-08",
+   "status": "hold-until-2026-12-26",
    "id": "arch-M-14",
    "title": "No Dam Across This River — for 2,000 Years",
    "hookType": "MISCONCEPTION",
    "hook": "No dam across this river — for 2,000 years.",
    "angle": "Child #1 of M-Long #4 (Dujiangyan, 2026-12-25 + 7 days). Brief #1 in plans/mechanism/dujiangyan/child-shorts.md; ledger D1,D2,D6-D8 ('roughly 60/40').",
-   "renderer": "TODO (scene parts of plans/mechanism/dujiangyan/scenes.json; copy render_fc_slope.py water helpers)",
+   "renderer": "DONE 2026-12-20: python3 -I scripts/mechanism/render_dujiangyan_split.py <outdir> -> dujiangyan_split_1080x1920.mp4 (30 s; ~25 s render; content faded by 27 s for the real close; nothing below y=1260, numpy-checked every 5th frame; CJK font auto-picks Noto CJK or WenQuanYi). Steps (plan view): hook card -> Min River, ghost dam crossed out 'no dam across the river' (D2) -> Fish Mouth levee splits it (D6) -> inner narrow/deep -> irrigation, outer wide/shallow -> floods & sand (D7) -> share bar 'roughly' dry inner ≈60% / flood inner ≈40% (D8) -> date card Li Bing, Qin governor of Shu, around 256 BC, still watering the Chengdu Plain (D1,D3,D4,D5) -> sources card. D9 'four-six split' name and D11 distances NOT used.",
    "sources": [],
-   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08)"
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08) | weekly review 2026-12-20: released for the Sat 2026-12-26 M slot (no other eligible M seed; renderer DONE). Close on a slug-named Dujiangyan photo/clip only, else map-format card. CTA to M-Long #4 only after it publishes 2027-01-08; before that the channel CTA."
   },
   {
    "pillar": "china-architecture",
@@ -4929,13 +4929,13 @@
    "addedBy": "weekly manager 2026-11-15",
    "status": "hold-until-2027-01-08",
    "id": "arch-M-15",
-   "title": "This Low Wall Is a 2,000-Year-Old Flood Valve",
-   "hookType": "INSIDER",
-   "hook": "This low wall is a 2,000-year-old flood valve.",
+   "title": "You'd Think a Flood Wall Should Be Tall — This One Is Kept Low",
+   "hookType": "MISCONCEPTION",
+   "hook": "You'd think a flood wall should be tall. This one is kept low on purpose — for 2,000 years.",
    "angle": "Child #2 of M-Long #4. Brief #2 in child-shorts.md; ledger D10,D17,D18,D24 (say 'now concrete').",
    "renderer": "TODO (scene parts of plans/mechanism/dujiangyan/scenes.json; copy render_fc_slope.py water helpers)",
    "sources": [],
-   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08)"
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08) | weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was INSIDER 'This Low Wall Is a 2,000-Year-Old Flood Valve'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
   },
   {
    "pillar": "china-architecture",
@@ -4955,13 +4955,13 @@
    "addedBy": "weekly manager 2026-11-15",
    "status": "hold-until-2027-01-08",
    "id": "arch-M-16",
-   "title": "A 20 m Gap Cut Through a Mountain — With Fire and Water?",
-   "hookType": "STAKES",
-   "hook": "They cut a 20 m gap through a mountain — by fire and water, says tradition.",
+   "title": "No Explosives: How a 20 m Gap Was Cut Through a Mountain",
+   "hookType": "MISCONCEPTION",
+   "hook": "No explosives, no steel drills — tradition says fire and cold water cut this 20 m gap.",
    "angle": "Child #3 of M-Long #4. Brief #3 in child-shorts.md; ledger D12-D14 ('according to tradition', 'reportedly about eight years').",
    "renderer": "TODO (scene parts of plans/mechanism/dujiangyan/scenes.json; copy render_fc_slope.py water helpers)",
    "sources": [],
-   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08)"
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08) | weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was STAKES 'A 20 m Gap Cut Through a Mountain — With Fire and Water?'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
   },
   {
    "pillar": "china-architecture",
@@ -5007,13 +5007,13 @@
    "addedBy": "weekly manager 2026-11-22",
    "status": "hold-until-2027-01-22",
    "id": "arch-M-18",
-   "title": "Half Circle or a Slice? One Makes a Hill",
-   "hookType": "CHOICE",
-   "hook": "Half circle or a slice? One makes a hill, one makes a road.",
+   "title": "You'd Think a Stone Arch Is a Half Circle — Not This One",
+   "hookType": "MISCONCEPTION",
+   "hook": "You'd think a stone arch has to be a half circle. This 1,400-year-old one is a flat slice.",
    "angle": "Child #2 of M-Long #5; weekly M slot Sat 2027-01-16. Brief #2; ledger Z3,Z6-Z8 (½ × 37 m is arithmetic, shown as such).",
    "renderer": "TODO (scene parts S2/S3/S4 of plans/mechanism/zhaozhou-bridge/scenes.json; copy render_fc_slope.py layout)",
    "sources": [],
-   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-22)"
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-22) | weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was CHOICE 'Half Circle or a Slice? One Makes a Hill'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
   },
   {
    "pillar": "china-architecture",
@@ -5033,13 +5033,13 @@
    "addedBy": "weekly manager 2026-11-22",
    "status": "hold-until-2027-01-22",
    "id": "arch-M-19",
-   "title": "This Looks Like One Arch. It's 28.",
-   "hookType": "INSIDER",
-   "hook": "This looks like one arch. It's 28.",
+   "title": "It Looks Like One Arch — It's Actually 28",
+   "hookType": "MISCONCEPTION",
+   "hook": "It looks like one stone arch. It's actually 28, side by side.",
    "angle": "Child #3 of M-Long #5; weekly M slot Sat 2027-01-23. Brief #3; ledger Z13-Z15 + Z18 caveat card (surface largely replaced in the 1950s).",
    "renderer": "TODO (scene parts S2/S3/S4 of plans/mechanism/zhaozhou-bridge/scenes.json; copy render_fc_slope.py layout)",
    "sources": [],
-   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-22)"
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-22) | weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was INSIDER 'This Looks Like One Arch. It's 28.'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
   },
   {
    "pillar": "china-architecture",
@@ -5059,15 +5059,16 @@
    "addedBy": "weekly manager 2026-11-29",
    "status": "hold-until-2027-02-05",
    "id": "arch-M-20",
-   "title": "Up to 800 People, One Door: How Tulou Kept Fire Out",
-   "hookType": "STAKES",
-   "hook": "Up to 800 people, one door. Here's how they kept fire out.",
+   "title": "A Fortress Made of Mud? Up to 800 People Lived Behind One Door",
+   "hookType": "MISCONCEPTION",
+   "hook": "You'd think a mud house burns or crumbles. Up to 800 people lived behind this one door.",
    "angle": "Child #1 of M-Long #6 (Fujian tulou, 2027-02-05); weekly M slot Sat 2027-02-13. Brief #1 in plans/mechanism/tulou-rammed-earth/child-shorts.md; ledger T16-T18 (+T21 'up to 800'). No door thickness number; not arch-M-06's wall-thickness angle.",
    "renderer": "TODO (scene parts S2/S4/S5 of plans/mechanism/tulou-rammed-earth/scenes.json; copy render_fc_slope.py layout + render_rammed_earth.py helpers)",
    "sources": [
     "https://whc.unesco.org/archive/advisory_body_evaluation/1113.pdf",
     "https://en.wikipedia.org/wiki/Fujian_tulou"
-   ]
+   ],
+   "note": "weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was STAKES 'Up to 800 People, One Door: How Tulou Kept Fire Out'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
   },
   {
    "pillar": "china-architecture",
@@ -5087,15 +5088,16 @@
    "addedBy": "weekly manager 2026-11-29",
    "status": "hold-until-2027-02-05",
    "id": "arch-M-21",
-   "title": "No Penthouse for the Boss: Inside a Tulou",
-   "hookType": "INSIDER",
-   "hook": "In this building, the clan leader got the same room as the pig farmer.",
+   "title": "You'd Think the Boss Got the Top Floor — Not in a Tulou",
+   "hookType": "MISCONCEPTION",
+   "hook": "You'd think the clan leader got the best room. In a tulou, he got the same room as everyone.",
    "angle": "Child #2 of M-Long #6; weekly M slot Sat 2027-02-20. Brief #2; ledger T20, T23-T25 (vertical family slices, same-size rooms, Hakka vs Minnan, ancestral hall).",
    "renderer": "TODO (scene parts S2/S4/S5 of plans/mechanism/tulou-rammed-earth/scenes.json; copy render_fc_slope.py layout + render_rammed_earth.py helpers)",
    "sources": [
     "https://www.nationalgeographic.com/history/article/150102-hakka-china-tulou-fujian-world-heritage-culture-housing",
     "https://whc.unesco.org/archive/advisory_body_evaluation/1113.pdf"
-   ]
+   ],
+   "note": "weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was INSIDER 'No Penthouse for the Boss: Inside a Tulou'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
   },
   {
    "pillar": "china-architecture",
@@ -5143,13 +5145,13 @@
    "addedBy": "weekly manager 2026-12-06",
    "status": "hold-until-2027-02-19",
    "id": "arch-M-23",
-   "title": "One Drop of Iodine Finds Rice in a 600-Year-Old Wall",
-   "hookType": "INSIDER",
-   "hook": "One drop of iodine finds rice inside a 600-year-old wall.",
+   "title": "You Can't See Rice in a 600-Year-Old Wall — Iodine Can",
+   "hookType": "MISCONCEPTION",
+   "hook": "You'd think the rice-mortar story is a legend. One drop of iodine finds it in a 600-year-old wall.",
    "angle": "Child of M-Long #7 (rice mortar, 2027-02-19); weekly M slot Sat 2027-03-06. Brief #1 in plans/mechanism/city-wall-rice-mortar/child-shorts.md; say 'colour change' on screen, not 'purple' (R15 medium).",
    "renderer": "TODO (scene parts of plans/mechanism/city-wall-rice-mortar/scenes.json; arch-M-25 can reuse render_rice_mortar.py helpers)",
    "sources": [],
-   "note": ""
+   "note": "weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was INSIDER 'One Drop of Iodine Finds Rice in a 600-Year-Old Wall'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
   },
   {
    "pillar": "china-architecture",
@@ -5169,13 +5171,13 @@
    "addedBy": "weekly manager 2026-12-06",
    "status": "hold-until-2027-02-19",
    "id": "arch-M-24",
-   "title": "Every Brick in This Wall Is Signed",
-   "hookType": "STAKES",
-   "hook": "Every brick in this wall carries a name.",
+   "title": "You'd Think Old Bricks Are Anonymous — These Are Signed",
+   "hookType": "MISCONCEPTION",
+   "hook": "You'd think old bricks are anonymous. Every brick in this wall carries a name.",
    "angle": "Child of M-Long #7 (rice mortar, 2027-02-19); weekly M slot Sat 2027-03-13. Brief #2; ledger R21-R25. Never 'bad brickmakers were executed'; '≈25 km survive (most sources)' optional.",
    "renderer": "TODO (scene parts of plans/mechanism/city-wall-rice-mortar/scenes.json; arch-M-25 can reuse render_rice_mortar.py helpers)",
    "sources": [],
-   "note": ""
+   "note": "weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was STAKES 'Every Brick in This Wall Is Signed'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
   },
   {
    "pillar": "china-architecture",
@@ -5205,14 +5207,14 @@
   },
   {
    "id": "arch-M-26",
-   "title": "The Wedge That Locks a Temple to a Cliff",
+   "title": "No Glue, No Nails: The Wedge That Locks a Temple to a Cliff",
    "pillar": "china-architecture",
    "format": "short",
    "fmt": "M",
    "archType": "mechanism",
    "site": "Hanging Temple (Xuankong Si), Hunyuan, Datong, Shanxi",
-   "hookType": "INSIDER",
-   "hook": "This beam locks itself into the rock.",
+   "hookType": "MISCONCEPTION",
+   "hook": "Those thin poles aren't the trick. A wedge inside the rock locks each beam in.",
    "angle": "Child of M-Long #8 (2027-03-05). Brief #1; ledger H19-H22,H25; no beam diameter/socket depth; tag 'hemlock · tung oil (some sources: oak)'. Never a single height number, never 'oak' as fact, never UNESCO. Real open/close only over slug-named pxp-30326823 / pxp-30326824. Renderer: TODO render_hanging_<topic>.py (scene parts of plans/mechanism/hanging-temple/scenes.json).",
    "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 2.5 s slug-named real city-wall open + 3-4 s close (Nanjing/Xi'an named only if the slug/Commons title names it; else map card); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
    "renderer": "TODO (see angle)",
@@ -5226,18 +5228,19 @@
    "whyNow": "child Short of M-Long #8 (Fri 2027-03-05)",
    "addedAt": "2026-12-13",
    "addedBy": "weekly manager 2026-12-13",
-   "status": "hold-until-2027-03-05"
+   "status": "hold-until-2027-03-05",
+   "note": "weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was INSIDER 'The Wedge That Locks a Temple to a Cliff'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
   },
   {
    "id": "arch-M-27",
-   "title": "A Wooden Temple That Barely Sees the Rain",
+   "title": "You'd Think Wood on a Cliff Rots — This Temple Barely Sees Rain",
    "pillar": "china-architecture",
    "format": "short",
    "fmt": "M",
    "archType": "mechanism",
    "site": "Hanging Temple (Xuankong Si), Hunyuan, Datong, Shanxi",
-   "hookType": "STAKES",
-   "hook": "Wood in the open rots. This temple hides under the cliff.",
+   "hookType": "MISCONCEPTION",
+   "hook": "You'd think a wooden temple on a cliff rots in the rain. This one barely sees it.",
    "angle": "Child of M-Long #8 (2027-03-05). Brief #2; ledger H29-H31 (+H6); no '1,500-year-old wood'. Never a single height number, never 'oak' as fact, never UNESCO. Real open/close only over slug-named pxp-30326823 / pxp-30326824. Renderer: TODO render_hanging_<topic>.py (scene parts of plans/mechanism/hanging-temple/scenes.json).",
    "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 2.5 s slug-named real city-wall open + 3-4 s close (Nanjing/Xi'an named only if the slug/Commons title names it; else map card); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
    "renderer": "TODO (see angle)",
@@ -5251,18 +5254,19 @@
    "whyNow": "child Short of M-Long #8 (Fri 2027-03-05)",
    "addedAt": "2026-12-13",
    "addedBy": "weekly manager 2026-12-13",
-   "status": "hold-until-2027-03-05"
+   "status": "hold-until-2027-03-05",
+   "note": "weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was STAKES 'A Wooden Temple That Barely Sees the Rain'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
   },
   {
    "id": "arch-M-28",
-   "title": "Why Build a Temple Halfway Up a Cliff?",
+   "title": "You'd Think It's on a Cliff for the View — Not Quite",
    "pillar": "china-architecture",
    "format": "short",
    "fmt": "M",
    "archType": "mechanism",
    "site": "Hanging Temple (Xuankong Si), Hunyuan, Datong, Shanxi",
-   "hookType": "DEBATE",
-   "hook": "Floods, raids or faith? Why is this temple up a cliff?",
+   "hookType": "MISCONCEPTION",
+   "hook": "You'd think it's up a cliff for the view. The sources give floods, faith — and no flat ground.",
    "angle": "Child of M-Long #8 (2027-03-05). Brief #3; ledger H8, H9 (only if re-sourced, else skip that step), H5, H10, H4. Never a single height number, never 'oak' as fact, never UNESCO. Real open/close only over slug-named pxp-30326823 / pxp-30326824. Renderer: TODO render_hanging_<topic>.py (scene parts of plans/mechanism/hanging-temple/scenes.json).",
    "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + 2.5 s slug-named real city-wall open + 3-4 s close (Nanjing/Xi'an named only if the slug/Commons title names it; else map card); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
    "renderer": "TODO (see angle)",
@@ -5276,7 +5280,8 @@
    "whyNow": "child Short of M-Long #8 (Fri 2027-03-05)",
    "addedAt": "2026-12-13",
    "addedBy": "weekly manager 2026-12-13",
-   "status": "hold-until-2027-03-05"
+   "status": "hold-until-2027-03-05",
+   "note": "weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was DEBATE 'Why Build a Temple Halfway Up a Cliff?'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
   },
   {
    "id": "fcdrain-child-1",
@@ -5343,6 +5348,81 @@
     "https://www.chinadaily.com.cn/culture/2016-07/26/content_26220950.htm"
    ],
    "parentMLong": "eUW8LM-pEqk"
+  },
+  {
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Leshan Giant Buddha, Sichuan",
+   "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + slug-named real open/close that VISIBLY shows the 71 m statue (Pexels videos 39217464/38155097/39217460/39217462, photo 38869411 — NOT 38869397/38869398/38869381, which show a different smaller Buddha); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "series": "How Ancient China Built It",
+   "priority": 3,
+   "verify": {
+    "verdict": "ledger in plans/mechanism/leshan-giant-buddha/longform-script.md (43 rows, 2 sources each)",
+    "at": "2026-12-20"
+   },
+   "whyNow": "child Short of M-Long #9 (2027-03-19)",
+   "addedAt": "2026-12-20",
+   "addedBy": "weekly manager 2026-12-20",
+   "hookType": "MISCONCEPTION",
+   "renderer": "TODO (scene parts of plans/mechanism/leshan-giant-buddha/scenes.json; reuse render_fc_drain_child.py water/arrow helpers + render_dujiangyan_split.py stream())",
+   "sources": [],
+   "id": "arch-M-29",
+   "title": "His Hair Is a Gutter: 3 of 18 Rows Drain the Giant Buddha",
+   "hook": "You'd think the curls are decoration. Three of the 18 rows are gutters.",
+   "angle": "Brief #1 in plans/mechanism/leshan-giant-buddha/child-shorts.md: channels in curl rows 4, 9 and 18 carry rain behind the ears. Ledger ids in the brief; only rows with 2 sources.",
+   "status": "hold-until-2027-04-17"
+  },
+  {
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Leshan Giant Buddha, Sichuan",
+   "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + slug-named real open/close that VISIBLY shows the 71 m statue (Pexels videos 39217464/38155097/39217460/39217462, photo 38869411 — NOT 38869397/38869398/38869381, which show a different smaller Buddha); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "series": "How Ancient China Built It",
+   "priority": 3,
+   "verify": {
+    "verdict": "ledger in plans/mechanism/leshan-giant-buddha/longform-script.md (43 rows, 2 sources each)",
+    "at": "2026-12-20"
+   },
+   "whyNow": "child Short of M-Long #9 (2027-03-19)",
+   "addedAt": "2026-12-20",
+   "addedBy": "weekly manager 2026-12-20",
+   "hookType": "MISCONCEPTION",
+   "renderer": "TODO (scene parts of plans/mechanism/leshan-giant-buddha/scenes.json; reuse render_fc_drain_child.py water/arrow helpers + render_dujiangyan_split.py stream())",
+   "sources": [],
+   "id": "arch-M-30",
+   "title": "The Giant Buddha's Biggest Drains Aren't for Rain",
+   "hook": "You'd think the drains are for rain. The biggest ones catch water leaking out of the mountain.",
+   "angle": "Brief #2: tunnels at 3 levels behind the statue mainly intercept seepage from the hill. Ledger ids in the brief; only rows with 2 sources.",
+   "status": "hold-until-2027-04-24"
+  },
+  {
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Leshan Giant Buddha, Sichuan",
+   "footage": "M lane: code-drawn SVG animation (scripts/mechanism) + slug-named real open/close that VISIBLY shows the 71 m statue (Pexels videos 39217464/38155097/39217460/39217462, photo 38869411 — NOT 38869397/38869398/38869381, which show a different smaller Buddha); no stock in the steps, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "series": "How Ancient China Built It",
+   "priority": 3,
+   "verify": {
+    "verdict": "ledger in plans/mechanism/leshan-giant-buddha/longform-script.md (43 rows, 2 sources each)",
+    "at": "2026-12-20"
+   },
+   "whyNow": "child Short of M-Long #9 (2027-03-19)",
+   "addedAt": "2026-12-20",
+   "addedBy": "weekly manager 2026-12-20",
+   "hookType": "MISCONCEPTION",
+   "renderer": "TODO (scene parts of plans/mechanism/leshan-giant-buddha/scenes.json; reuse render_fc_drain_child.py water/arrow helpers + render_dujiangyan_split.py stream())",
+   "sources": [],
+   "id": "arch-M-31",
+   "title": "Not All Rock: The Giant Buddha's 7 m Ears Are Wood and Plaster",
+   "hook": "You'd think it's one solid cliff. Its 7 m ears have wooden cores.",
+   "angle": "Brief #3: ears with wooden cores, curls as fitted stone blocks. Ledger ids in the brief; only rows with 2 sources.",
+   "status": "hold-until-2027-05-01"
   }
  ]
 }

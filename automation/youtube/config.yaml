@@ -210,7 +210,7 @@ longform:
   durationMin: [6, 9]       # one 6-9 min search guide; the answer comes in the first 30 s
   language: english-only    # NO Chinese anywhere: title/description/narration/captions
   lanes: [search-guide, mechanism-explainer]   # G: title = exact search query · M-Long: 10-14 min narrated "How Ancient China Built It" from plans/mechanism/<topic>/ text assets (playbook §4L)
-  mLongFridays: ["2026-11-13", "2026-12-18", "2026-12-25", "2027-01-08", "2027-01-22", "2027-02-05", "2027-02-19", "2027-03-05"]   # weekly review 2026-12-13: #2 FC drainage MISSED 12-11 (Friday routine read the old G-Friday list, not this key) -> make-up 2026-12-18 (G lane paused, slot free); #8 hanging-temple 03-05 (plans/mechanism/hanging-temple/). weekly review 2026-11-29: #2 FC drainage slipped 11-27 -> 12-11 (renderer render_diagrams_fcdrain.py now pre-built); #3 Great Wall 12-25, #4 Dujiangyan 01-08, #5 Zhaozhou 01-22, #6 Tulou 02-05 (subjectOrder index unchanged); weekly review 2026-12-06: #7 city-wall rice mortar 02-19 (plans/mechanism/city-wall-rice-mortar/)
+  mLongFridays: ["2026-11-13", "2026-12-18", "2026-12-25", "2027-01-08", "2027-01-22", "2027-02-05", "2027-02-19", "2027-03-05", "2027-03-19"]   # weekly review 2026-12-20: #9 leshan-giant-buddha 03-19. # weekly review 2026-12-13: #2 FC drainage MISSED 12-11 (Friday routine read the old G-Friday list, not this key) -> make-up 2026-12-18 (G lane paused, slot free); #8 hanging-temple 03-05 (plans/mechanism/hanging-temple/). weekly review 2026-11-29: #2 FC drainage slipped 11-27 -> 12-11 (renderer render_diagrams_fcdrain.py now pre-built); #3 Great Wall 12-25, #4 Dujiangyan 01-08, #5 Zhaozhou 01-22, #6 Tulou 02-05 (subjectOrder index unchanged); weekly review 2026-12-06: #7 city-wall rice mortar 02-19 (plans/mechanism/city-wall-rice-mortar/)
   mLongFirst: plans/mechanism/yingxian
   childShorts: 3            # same-place Shorts in the next 7 days, 2-s CTA "Full route: tap the related video above"
   footageAudit: ">=3 min slug-named non-aerial footage passing a 3-frame check, audited 2 days before (Wednesday)"
@@ -234,7 +234,7 @@ roadTo1m:
   stage1Kill: ">=12 M-Long episodes AND >=6 months with none >=10x lane median -> stop M-Long, write the needs-human-voice report"
   budgets: { openaiUsdPerMonth: 8, openaiHardStop: 10, vidiqFloor: 40, vidiqPulseMinBalance: 60, dataApiUnitsPerDay: 8000, pexelsReqPerRun: 60, agentHoursPerWeek: 15, overCapCutFirst: F4 }
   weeklyRules: "one variable per week; rollback a change that coincides with >=30% drop in 72h median two weeks running; pre-registered prediction scored next week; 3-video guardrail audit"
-  subjectOrder: [yingxian-pagoda, forbidden-city-drainage, great-wall-rammed-earth-jiumenkou, dujiangyan, zhaozhou-bridge, tulou-rammed-earth, city-wall-rice-mortar, hanging-temple]
+  subjectOrder: [yingxian-pagoda, forbidden-city-drainage, great-wall-rammed-earth-jiumenkou, dujiangyan, zhaozhou-bridge, tulou-rammed-earth, city-wall-rice-mortar, hanging-temple, leshan-giant-buddha]   # weekly review 2026-12-20: list exhausted -> #9 Leshan Giant Buddha hidden drainage (plans/mechanism/leshan-giant-buddha/, 2027-03-19); pagoda-types series after it
   spendDecision: "owner 2026-10-23: keep $0-9/month. Voice = OpenAI gpt-4o-mini-tts (cap $2/month) once ElevenLabs credits end (owner cancels the subscription); ElevenLabs v4 voice and AI 3D shots (Veo 3.1 Lite, $0.48/8 s, tested 10-23) are NOT used; visuals stay code-drawn. Re-ask only if a stage gate is passed."
   aiAnimation: off
   stage0Extended: "2026-12-07"   # weekly review 2026-11-05: only 1 clean M sample (10-24); every format collapsed to ~6 views from 10-26 (LOW-REACH) -> §4 rule 'one of two -> extend 2 weeks'
@@ -262,6 +262,11 @@ roadTo1m:
     reason: "M-Long #2 slipped 11-27 (no 16:9 renderer). Renderer now committed; every later episode and its child seeds move +2 weeks. arch-M-11 (Great Wall length bars, renderer render_gw_length.py) released for the Sat 12-05 M slot so the weekly M does not fall back to F4."
     rule: "Friday routine: an M-Long whose scripts/mechanism/render_diagrams_<topic>.py is missing must be flagged in RUNLOG by the preceding Sunday manager review; the manager pre-builds the renderer at least 12 days ahead."
     rollback: "n/a (schedule correction); judge 12-13: did M-Long #2 publish on 12-11?"
+  mShortHook20261220:             # weekly review 2026-12-20 = THE one variable this week
+    rule: "from 2026-12-26 every weekly M-Short (Sat slot a) ships hookType MISCONCEPTION: on-screen hook = a common belief + the sourced mechanism that overturns it, with one ledger number inside the hook. Held seeds arch-M-15..28 re-hooked in queue.json (facts/ledger rows unchanged). Slots b/c/d, volume (4/day) and M-Long untouched."
+    evidence: "M-Shorts since reach recovered (11-13..12-19), 72h: MISCONCEPTION 141/1/57/113 (median 85, n=4) vs INSIDER 56/58 (57) vs STAKES 0/20 (+12-19 STAKES 35 @1d vs same-day F4 ~100). Channel hook ledger 30 d: MISCONCEPTION x4.33 (n=16) best, STAKES x0.54 worst. Small n - this is a test, not a finding."
+    judge: "2027-01-24 review: 4 M samples (12-26, 01-02, 01-09, 01-16). Keep if their 72h median >= 85 or the same-day M/F4 paired ratio median >= 1.0; else revert to the seed's original hook types (kept in each seed's note)."
+    rollback: "if the clean all-format 72h median falls >=30% two weeks running vs 12-13..12-17 (~70) - only 1 of 28 weekly Shorts changes, so look for another cause first."
   explore:                        # owner 2026-11-05; playbook section 0f
     enabled: true
     slot: b
