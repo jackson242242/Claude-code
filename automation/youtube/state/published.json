@@ -9340,6 +9340,26 @@
    "narration": "openai-marin (WER 0.0%)",
    "logic": "d=fmt:E 固定敘事(§0h)，CHOICE；高鐵普適無政治數字硬(2025底~5.04萬km/世界最大，本次重核)；marin 披露 AI；剔除可辨識外國列車(KTX/新幹線)，用 slug 南京站書擋+通識車窗。",
    "expectation": "48h 10-40 views：fmt:E 一向最弱，但高鐵普適二選一評論友好；預期 fmt:E 區間下緣。"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "a",
+   "title": "You Think the Pagoda Is Chinese — It Started in India | China Travel Expert",
+   "videoId": "SNetgQQsTqQ",
+   "url": "https://www.youtube.com/watch?v=SNetgQQsTqQ",
+   "pillar": "china-architecture",
+   "lane": "stock",
+   "status": "scheduled",
+   "publishAt": "2026-12-20T13:00:00Z",
+   "format": "F4",
+   "footage": "ground",
+   "povType": "none",
+   "owner": false,
+   "aspect": "9x16",
+   "music": "el-cinema-reveal-02.mp3",
+   "hookType": "MISCONCEPTION",
+   "logic": "古建筑槽今日用 MISCONCEPTION：塔源自印度窣堵坡这一\"反常识\"最契合近期 MISCONCEPTION ×4.33 的最佳表现；用通用中式塔实拍，画面诚实。",
+   "expectation": "48h ~90-160 views（近两周古建筑 F4 中位 ~90；MISCONCEPTION 加成但题材较冷门）。"
   }
  ]
 }

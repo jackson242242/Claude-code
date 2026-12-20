@@ -1,6 +1,37 @@
 ## 2026-12-20 post-mortem (baseline = 14d median views of Shorts ≥3d old: 74)
 - 2026-12-18 c ge9XCsmSNLE | 619v 1L 0C @2d | ×8.36 | WINNER — replicate this hook shape today | You Think Century Eggs Are 100 Years Old — They're Ready in a Month | 
 - 2026-12-18 a 5-oIGSOqu1E | 160v 1L 0C @2d | ×2.16 | WINNER — replicate this hook shape today | China's Oldest Wooden Hall Has Stood 1,244 Years — Genius, or a Mistak
+- 2026-12-19 c 13OAS0REA44 | 138v 2L 0C @1d | ×1.86 | baseline | You Call It Peking Duck — But Did Beijing Even Invent It? | China Trav
+- 2026-12-18 d dnpcQwyC77o | 90v 0L 0C @2d | ×1.22 | baseline | China's 4-2-1 Family: One Child, Two Parents, Four Grandparents | Chin
+- 2026-12-19 b 3B50sv5XKzo | 78v 0L 0C @1d | ×1.05 | baseline | The Oldest Flute You Can Still Play Is 9,000 Years Old — and Chinese |
+- 2026-12-18 b ASAeTINy0Hc | 60v 0L 0C @2d | ×0.81 | baseline | From Zero in China to 13,000 — The Deer an English Park Saved | China 
+- 2026-12-19 a 4auiLiEGixI | 35v 1L 0C @1d | ×0.47 | LOSER — avoid this shape today | One Great Wall Section Crosses a River — on Nine Arches | China Travel
+- 2026-12-19 d Iyzft_evkiY | 20v 0L 0C @1d | ×0.27 | LOSER — avoid this shape today | China's High-Speed Rail: 50,000 km. Would You Take the Train, or Fly? 
+- 2026-12-18 L eUW8LM-pEqk | 0v 0L 0C @2d | ×0.00 | LONGFORM: no distribution (expected on this channel; search-ranking is slow) | How the Forbidden City Drains 600 Years of Rain | China Travel Expert
+- like-rate (fresh Shorts): 0.42% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 64v (n=106) · 72h 64v (n=102)
+- 2026-12-18 b fmt:F4 ASAeTINy0Hc | 48h 60v 0L 0C | 72h — | From Zero in China to 13,000 — The Deer an English Park Save
+- 2026-12-18 L fmt:L eUW8LM-pEqk | 48h 0v 0L 0C | 72h — | How the Forbidden City Drains 600 Years of Rain | China Trav
+- 2026-12-18 a fmt:F4 5-oIGSOqu1E | 48h 160v 1L 0C | 72h — | China's Oldest Wooden Hall Has Stood 1,244 Years — Genius, o
+- 2026-12-17 d fmt:- 1q0INbfkbro | 48h ~31v 0L 0C | 72h — | China Runs on Tea — So Why Does One Chain Have 29,000 Coffee
+- 2026-12-17 c fmt:F4 NOC5LM_EAjw | 48h ~80v 0L 0C | 72h — | That Numbing Buzz in Sichuan Food Isn't Chili Heat — It's a 
+- 2026-12-17 b fmt:F4 jgBN5uiraEM | 48h 57v 0L 0C | 72h 61v 0L 0C | You Think the Silk Road Was Desert — Its Biggest Route Was t
+- 2026-12-17 a fmt:F4 EiZVgTLNmw8 | 48h 182v 4L 0C | 72h 186v 4L 0C | China's Grandest Roof Gets 10 Beasts — Status, or Secret Eng
+- 2026-12-16 d fmt:- y4PSe6XJJcs | 48h ~18v 0L 0C | 72h ~19v 0L 0C | A Hot Meal at Your Door in 30 Minutes — So Why Cook? | China
+- 2026-12-16 c fmt:F4 CNhZeOj4-ds | 48h ~1015v 1L 0C | 72h ~1015v 1L 0C | You Think 'Chinese Food' Is One Thing — It's Actually Eight 
+- 2026-12-16 b fmt:F4 r9IWkK8vcNY | 48h 8v 0L 0C | 72h 9v 0L 0C | The World's Rarest Ape Isn't African — ~40 Live in One China
+- 2026-12-16 a fmt:F4 JzS-YxLa7u8 | 48h 90v 2L 0C | 72h 92v 2L 0C | No Nails Hold This 2,500-Year-Old Roof Together — Overbuilt,
+- 2026-12-15 d fmt:- K3J-AI7XyaM | 48h ~13v 1L 0C | 72h ~13v 1L 0C | A Table for Ten, or a Pot for One? China's Solo-Dining Boom 
+- 2026-12-15 c fmt:F4 0PSrcHm_kfQ | 48h ~30v 0L 0C | 72h ~31v 0L 0C | Those Slow Park Moves Aren't Stretching — Tai Chi Is a Fight
+- 2026-12-15 b fmt:F4 k4sJzX_iQf4 | 48h 23v 0L 0C | 72h 23v 0L 0C | Teeth in a China Cave Rewound Human History 200,000 Years | 
+- 2026-12-15 a fmt:F4 dvBSdOVHThE | 48h 66v 0L 0C | 72h 66v 0L 0C | This Earth Giant Housed 800 People — No Steel, No Concrete |
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
+## 2026-12-20 post-mortem (baseline = 14d median views of Shorts ≥3d old: 74)
+- 2026-12-18 c ge9XCsmSNLE | 619v 1L 0C @2d | ×8.36 | WINNER — replicate this hook shape today | You Think Century Eggs Are 100 Years Old — They're Ready in a Month | 
+- 2026-12-18 a 5-oIGSOqu1E | 160v 1L 0C @2d | ×2.16 | WINNER — replicate this hook shape today | China's Oldest Wooden Hall Has Stood 1,244 Years — Genius, or a Mistak
 - 2026-12-19 c 13OAS0REA44 | 127v 2L 0C @1d | ×1.72 | baseline | You Call It Peking Duck — But Did Beijing Even Invent It? | China Trav
 - 2026-12-18 d dnpcQwyC77o | 85v 0L 0C @2d | ×1.15 | baseline | China's 4-2-1 Family: One Child, Two Parents, Four Grandparents | Chin
 - 2026-12-19 b 3B50sv5XKzo | 78v 0L 0C @1d | ×1.05 | baseline | The Oldest Flute You Can Still Play Is 9,000 Years Old — and Chinese |
