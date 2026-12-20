@@ -9,7 +9,7 @@
 - Genshin Impact: the Chinese game the whole world plays
 - Black Myth: Wukong, and what its studio announced next
 - Game for Peace: why China has its own version of PUBG
-- Fantasy Westward Journey: a 2003 game that still earns billions
+- Fantasy Westward Journey: a 2003 game that still earns billions [used 2026-12-20 slot d — fmt:E INSIDER rZK_zE9Y9w4; CORRECTION: launched 2001 (not 2003) per Wikipedia; NetEase MMORPG loosely based on Journey to the West; ~25M registered users by Apr 2005; set Guinness World Record "most users simultaneously online in an MMORPG" = ~1.66M on 2 Mar 2008 (NOT the 3.1M I'd mis-remembered — unsupported); still a top NetEase earner in 2026. Sources: Guinness https://www.guinnessworldrecords.com/world-records/98871-most-users-simultaneously-online-in-an-mmorpg + Wikipedia https://en.wikipedia.org/wiki/Fantasy_Westward_Journey. Type-level people-gaming footage (NOT game capture, which is copyright-banned), "illustrative" disclosed; OpenAI marin narration WER 1.8% disclosed; either-or close.]
 - Happy Farm: when all of China stole vegetables at midnight
 - Legend of Mir and the internet-cafe years
 - "Sheep a Sheep": the mini-game almost nobody could beat

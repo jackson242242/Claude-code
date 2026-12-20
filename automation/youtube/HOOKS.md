@@ -134,11 +134,11 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 | 2026-12-19d | 20 | ×0.28 | 0 | 0 | SPECTACLE-FACT | A choice that barely existed 20 years ago. |
 | 2026-12-19c | 138 | ×1.92 | 2 | 0 | PLAIN-FACT | You order "Peking duck" in Beijing — but Beijing may not have in |
 | 2026-12-19b | 78 | ×1.08 | 0 | 0 | PLAIN-FACT | You'd guess the oldest flutes were crude bone whistles — barely  |
-| 2026-12-19a | 35 | ×0.49 | 1 | 0 | STAKES | You picture the Great Wall climbing dry mountains — one stretch  |
-| 2026-12-18d | 90 | ×1.25 | 0 | 0 | PLAIN-FACT | The quiet math reshaping China: one child, two parents, four gra |
-| 2026-12-18c | 619 | ×8.60 | 1 | 0 | MISCONCEPTION | You think a "century egg" is a hundred years old. It's ready in  |
+| 2026-12-19a | 36 | ×0.50 | 1 | 0 | STAKES | You picture the Great Wall climbing dry mountains — one stretch  |
+| 2026-12-18d | 96 | ×1.33 | 0 | 0 | PLAIN-FACT | The quiet math reshaping China: one child, two parents, four gra |
+| 2026-12-18c | 644 | ×8.94 | 1 | 0 | MISCONCEPTION | You think a "century egg" is a hundred years old. It's ready in  |
 | 2026-12-18b | 60 | ×0.83 | 0 | 0 | MISCONCEPTION | You think China's animals all survived in China. This deer went  |
-| 2026-12-18a | 160 | ×2.22 | 1 | 0 | SPECTACLE-FACT | The West built to last in stone. China's greatest halls are wood |
+| 2026-12-18a | 161 | ×2.24 | 1 | 0 | SPECTACLE-FACT | The West built to last in stone. China's greatest halls are wood |
 | 2026-12-17d | 33 | ×0.46 | 0 | 0 | CHOICE | A question absurd in China 20 years ago: Coffee, or tea? |
 | 2026-12-17c | 80 | ×1.11 | 0 | 0 | PLAIN-FACT | You call Sichuan food "spicy" and brace for chili heat. Half of  |
 | 2026-12-17b | 61 | ×0.85 | 0 | 0 | PLAIN-FACT | You picture the Silk Road as camels in the desert. Its biggest h |
