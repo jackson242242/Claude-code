@@ -9400,6 +9400,26 @@
    "hookType": "CHOICE",
    "logic": "c 槽今日分配 CHOICE（×2.18 已验证）。美食近期是最强题材（蛋/八大菜系破千），用\"面宽二选一\"做可讨论的选择题，type-level 面条实拍。",
    "expectation": "48h ~120-400 views（CHOICE+美食；近两周美食 c 槽 31-1015，中位偏高）。"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "d",
+   "title": "A Chinese Game Set a Guinness Record: 1.66 Million Online at Once | China Travel Expert",
+   "videoId": "rZK_zE9Y9w4",
+   "url": "https://www.youtube.com/watch?v=rZK_zE9Y9w4",
+   "pillar": "china-explained",
+   "lane": "daily-shorts-bank",
+   "status": "scheduled",
+   "publishAt": "2026-12-20T23:00:00Z",
+   "format": "E",
+   "footage": "ground",
+   "povType": "none",
+   "owner": false,
+   "aspect": "9x16",
+   "music": "el-acoustic-journey-01.mp3",
+   "hookType": "INSIDER",
+   "logic": "d 槽=China Explained，分配 INSIDER（内幕数字）。取库 §1 游戏《梦幻西游》：1.66M 同时在线吉尼斯纪录是真\"内幕\"数字，type-level 游戏实拍（非游戏画面）。OpenAI marin 旁白，WER 1.8%。",
+   "expectation": "48h ~20-90 views（INSIDER ×1.12 偏弱、游戏题材对本频道较冷；HSR\"would you\"上条仅20，故避开 would-you 式、改 either-or）。"
   }
  ]
 }
