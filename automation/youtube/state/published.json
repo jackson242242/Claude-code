@@ -9380,6 +9380,26 @@
    "hookType": "MISCONCEPTION",
    "logic": "探索槽周日=china-wildlife 核心系列（已 KEPT）。选魅力物种南虎，故事性强（野外功能性灭绝），用通用老虎实拍（type-level，已注明示意）。",
    "expectation": "72h ~150-300 views（wildlife 核心中位 ~59-210；老虎题材+灭绝悬念或偏高，但非\"萌\"系）。"
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "c",
+   "title": "China's Lanzhou Beef Noodles Come in 8 Widths — Thread-Thin or Belt-Wide? | China Travel Expert",
+   "videoId": "RQa4bxGesck",
+   "url": "https://www.youtube.com/watch?v=RQa4bxGesck",
+   "pillar": "china-food",
+   "lane": "stock",
+   "status": "scheduled",
+   "publishAt": "2026-12-20T20:00:00Z",
+   "format": "F4",
+   "footage": "ground",
+   "povType": "none",
+   "owner": false,
+   "aspect": "9x16",
+   "music": "lofi-upbeat-01.mp3",
+   "hookType": "CHOICE",
+   "logic": "c 槽今日分配 CHOICE（×2.18 已验证）。美食近期是最强题材（蛋/八大菜系破千），用\"面宽二选一\"做可讨论的选择题，type-level 面条实拍。",
+   "expectation": "48h ~120-400 views（CHOICE+美食；近两周美食 c 槽 31-1015，中位偏高）。"
   }
  ]
 }
