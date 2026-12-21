@@ -22,7 +22,7 @@
 
 ## 2. 共同回忆
 - The summer rerun every Chinese kid watched: My Fair Princess
-- Journey to the West (1986): the most replayed show in the country
+- Journey to the West (1986): the most replayed show in the country [used 2026-12-21 slot d — fmt:E INSIDER 0CO42VMPcqA; 1986 CCTV 《西游记》 premiered 1 Oct 1986; first 25 episodes shot over ~4 years (filming began 3 Jul 1982) on a SINGLE Sony tube camera; no CGI (wires/trampolines for flying); rebroadcast "over 2,000 times" (Wikipedia; China Daily says 3,000+) — most-replayed mainland series. Sources: Wikipedia https://en.wikipedia.org/wiki/Journey_to_the_West_(1986_TV_series) + China Daily https://covid-19.chinadaily.com.cn/usa/opinion/2014-11/19/content_18938780.htm. Type-level retro-TV/family-watching footage (illustrative, NOT the series); OpenAI marin narration WER 5.4% disclosed; either-or close. CHOSE non-game INSIDER to avoid 12-20d game-superlative shape (×0.04 LOSER).]
 - Eye exercises and radio gymnastics: every school, every day
 - The red scarf
 - Spicy strips (latiao): the 5-mao snack of a generation
