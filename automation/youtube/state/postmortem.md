@@ -1,3 +1,33 @@
+## 2026-12-22 post-mortem (baseline = 14d median views of Shorts ≥3d old: 73)
+- 2026-12-20 b kje6kzjUNdc | 492v 3L 0C @2d | ×6.74 | WINNER — replicate this hook shape today | China Has Its Own Tiger — and It May Already Be Gone From the Wild | C
+- 2026-12-20 a SNetgQQsTqQ | 128v 1L 0C @2d | ×1.75 | baseline | You Think the Pagoda Is Chinese — It Started in India | China Travel E
+- 2026-12-21 a d3oiBFO93Fw | 83v 0L 0C @1d | ×1.14 | baseline | You Think the Great Wall Is One Wall — It's 21,196 km of Them | China 
+- 2026-12-21 b LWaUfme-PVk | 58v 0L 0C @1d | ×0.79 | baseline | You Think Alligators Are American — China Has One of Just Two Kinds | 
+- 2026-12-21 c kaHmBJS8tfc | 55v 0L 0C @1d | ×0.75 | baseline | Shanghai Soup Dumplings: 18 Folds, Hidden Hot Soup — Spoon, or Bite? |
+- 2026-12-20 c RQa4bxGesck | 44v 0L 0C @2d | ×0.60 | baseline | China's Lanzhou Beef Noodles Come in 8 Widths — Thread-Thin or Belt-Wi
+- 2026-12-21 d 0CO42VMPcqA | 10v 0L 0C @1d | ×0.14 | LOSER — avoid this shape today | China's Most-Rerun Show Was Shot on a Single Camera | China Travel Exp
+- 2026-12-20 d rZK_zE9Y9w4 | 6v 0L 0C @2d | ×0.08 | LOSER — avoid this shape today | A Chinese Game Set a Guinness Record: 1.66 Million Online at Once | Ch
+- like-rate (fresh Shorts): 0.46% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 60v (n=106) · 72h 61v (n=102)
+- 2026-12-20 b fmt:F4 kje6kzjUNdc | 48h 492v 3L 0C | 72h — | China Has Its Own Tiger — and It May Already Be Gone From th
+- 2026-12-20 a fmt:F4 SNetgQQsTqQ | 48h 128v 1L 0C | 72h — | You Think the Pagoda Is Chinese — It Started in India | Chin
+- 2026-12-19 d fmt:- Iyzft_evkiY | 48h ~29v 0L 0C | 72h — | China's High-Speed Rail: 50,000 km. Would You Take the Train
+- 2026-12-19 c fmt:F4 13OAS0REA44 | 48h ~305v 3L 0C | 72h — | You Call It Peking Duck — But Did Beijing Even Invent It? | 
+- 2026-12-19 b fmt:F4 3B50sv5XKzo | 48h 77v 0L 0C | 72h 78v 0L 0C | The Oldest Flute You Can Still Play Is 9,000 Years Old — and
+- 2026-12-19 a fmt:- 4auiLiEGixI | 48h 42v 1L 0C | 72h 43v 1L 0C | One Great Wall Section Crosses a River — on Nine Arches | Ch
+- 2026-12-18 d fmt:- dnpcQwyC77o | 48h ~116v 0L 0C | 72h ~150v 0L 0C | China's 4-2-1 Family: One Child, Two Parents, Four Grandpare
+- 2026-12-18 c fmt:F4 ge9XCsmSNLE | 48h ~661v 1L 0C | 72h ~757v 1L 0C | You Think Century Eggs Are 100 Years Old — They're Ready in 
+- 2026-12-18 b fmt:F4 ASAeTINy0Hc | 48h 60v 0L 0C | 72h 69v 0L 0C | From Zero in China to 13,000 — The Deer an English Park Save
+- 2026-12-18 L fmt:L eUW8LM-pEqk | 48h 0v 0L 0C | 72h 0v 0L 0C | How the Forbidden City Drains 600 Years of Rain | China Trav
+- 2026-12-18 a fmt:F4 5-oIGSOqu1E | 48h 160v 1L 0C | 72h 170v 1L 0C | China's Oldest Wooden Hall Has Stood 1,244 Years — Genius, o
+- 2026-12-17 d fmt:- 1q0INbfkbro | 48h ~31v 0L 0C | 72h ~33v 0L 0C | China Runs on Tea — So Why Does One Chain Have 29,000 Coffee
+- 2026-12-17 c fmt:F4 NOC5LM_EAjw | 48h ~80v 0L 0C | 72h ~80v 0L 0C | That Numbing Buzz in Sichuan Food Isn't Chili Heat — It's a 
+- 2026-12-17 b fmt:F4 jgBN5uiraEM | 48h 57v 0L 0C | 72h 61v 0L 0C | You Think the Silk Road Was Desert — Its Biggest Route Was t
+- 2026-12-17 a fmt:F4 EiZVgTLNmw8 | 48h 182v 4L 0C | 72h 186v 4L 0C | China's Grandest Roof Gets 10 Beasts — Status, or Secret Eng
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-21 post-mortem (baseline = 14d median views of Shorts ≥3d old: 77)
 - 2026-12-19 c 13OAS0REA44 | 298v 3L 0C @2d | ×3.87 | WINNER — replicate this hook shape today | You Call It Peking Duck — But Did Beijing Even Invent It? | China Trav
 - 2026-12-20 b kje6kzjUNdc | 275v 3L 0C @1d | ×3.57 | WINNER — replicate this hook shape today | China Has Its Own Tiger — and It May Already Be Gone From the Wild | C
