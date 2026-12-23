@@ -108,39 +108,43 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 
 
 <!-- AUTO:BEGIN — rewritten by scripts/hook-ledger.mjs, do not hand-edit below -->
-## 📊 实测排行（2026-12-22，近 30 天、满 3 天的 112 条；baseline 中位数 69 播放）
+## 📊 实测排行（2026-12-23，近 30 天、满 3 天的 112 条；baseline 中位数 69 播放）
 
 | 钩子类型 | 讨论型? | 条数 | 均播放 | 相对基准 | 点赞率 | 评论 | 评/千播 |
 |---|---|---|---|---|---|---|---|
-| MISCONCEPTION | ✅ | 16 | 351 | ×5.08 | 0.43% | 1 | 0.18 |
-| CHOICE | ✅ | 23 | 158 | ×2.29 | 0.72% | 0 | 0 |
+| MISCONCEPTION | ✅ | 15 | 365 | ×5.29 | 0.44% | 1 | 0.18 |
 | DEBATE | ✅ | 1 ⚠️样本不足 | 149 | ×2.16 | 0% | 0 | 0 |
-| PLAIN-FACT | ❌ 数字锚而已 | 52 | 124 | ×1.79 | 1.03% | 0 | 0 |
+| PLAIN-FACT | ❌ 数字锚而已 | 54 | 132 | ×1.91 | 0.98% | 0 | 0 |
+| CHOICE | ✅ | 22 | 118 | ×1.7 | 0.97% | 0 | 0 |
 | INSIDER | ✅ | 4 | 81 | ×1.17 | 3.11% | 0 | 0 |
-| SPECTACLE-FACT | ❌ 数字锚而已 | 10 | 73 | ×1.06 | 0.27% | 0 | 0 |
-| STAKES | ✅ | 5 | 40 | ×0.57 | 0.51% | 0 | 0 |
+| SPECTACLE-FACT | ❌ 数字锚而已 | 9 | 78 | ×1.14 | 0.28% | 0 | 0 |
+| STAKES | ✅ | 6 | 34 | ×0.5 | 0.49% | 0 | 0 |
 | PRICE-SHOCK | ✅ | 1 ⚠️样本不足 | 9 | ×0.13 | 0% | 0 | 0 |
 
 **今日三槽依次用（a / c / d）**：MISCONCEPTION / CHOICE / INSIDER
 **已验证（≥3 条且 ≥×1.0）**：MISCONCEPTION / CHOICE / INSIDER
 **补样本（<3 条，必须排进去才学得到）**：DEBATE(1) / PRICE-SHOCK(1)
 **避免**：SPECTACLE-FACT / PLAIN-FACT 永远不是钩子类型（数字只能放进讨论型钩子里）；讨论型里已证实偏弱：STAKES
-**非讨论型配额**：近 7 天已用 19/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 9/28 — **超额，本周剩余全部讨论型**
+**非讨论型配额**：近 7 天已用 20/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 8/28 — **超额，本周剩余全部讨论型**
 
 ## 📒 近期逐条账本（新→旧）
 
 | 日期 | 播放 | ×基准 | 赞 | 评 | 类型 | 钩子原文 |
 |---|---|---|---|---|---|---|
-| 2026-12-21d | 10 | ×0.14 | 0 | 0 | PLAIN-FACT | A show almost every Chinese family has watched on loop. |
-| 2026-12-21c | 55 | ×0.80 | 0 | 0 | SPECTACLE-FACT | These little dumplings hide hot soup inside. The famous ones are |
+| 2026-12-22d | 32 | ×0.46 | 1 | 0 | PLAIN-FACT | Here's a number few outside China can even picture. |
+| 2026-12-22c | 44 | ×0.64 | 0 | 0 | PLAIN-FACT | Gen Z online is "becoming Chinese" — swapping iced drinks for ho |
+| 2026-12-22b | 5 | ×0.07 | 0 | 0 | PLAIN-FACT | You picture the Terracotta Army in that famous stony grey. |
+| 2026-12-22a | 64 | ×0.93 | 0 | 0 | PLAIN-FACT | You call it China's "Iron Pagoda." There's no iron in it at all. |
+| 2026-12-21d | 12 | ×0.17 | 0 | 0 | PLAIN-FACT | A show almost every Chinese family has watched on loop. |
+| 2026-12-21c | 56 | ×0.81 | 0 | 0 | SPECTACLE-FACT | These little dumplings hide hot soup inside. The famous ones are |
 | 2026-12-21b | 58 | ×0.84 | 0 | 0 | MISCONCEPTION | You think alligators are an American animal. There are only two  |
-| 2026-12-21a | 83 | ×1.20 | 0 | 0 | PLAIN-FACT | You picture the Great Wall as one wall. It isn't — it's thousand |
-| 2026-12-20d | 6 | ×0.09 | 0 | 0 | STAKES | A Chinese game you've probably never played — yet it holds a wor |
+| 2026-12-21a | 90 | ×1.30 | 0 | 0 | PLAIN-FACT | You picture the Great Wall as one wall. It isn't — it's thousand |
+| 2026-12-20d | 7 | ×0.10 | 0 | 0 | STAKES | A Chinese game you've probably never played — yet it holds a wor |
 | 2026-12-20c | 44 | ×0.64 | 0 | 0 | CHOICE | Thread-thin, or belt-wide? One Lanzhou beef-noodle bowl — eight  |
-| 2026-12-20b | 492 | ×7.13 | 3 | 0 | PLAIN-FACT | Picture China and you picture wild tigers. Its own tiger may alr |
+| 2026-12-20b | 552 | ×8.00 | 3 | 0 | PLAIN-FACT | Picture China and you picture wild tigers. Its own tiger may alr |
 | 2026-12-20a | 128 | ×1.86 | 1 | 0 | PLAIN-FACT | You picture a pagoda — you picture China. But this shape isn't o |
 | 2026-12-19d | 31 | ×0.45 | 0 | 0 | SPECTACLE-FACT | A choice that barely existed 20 years ago. |
-| 2026-12-19c | 320 | ×4.64 | 3 | 0 | PLAIN-FACT | You order "Peking duck" in Beijing — but Beijing may not have in |
+| 2026-12-19c | 321 | ×4.65 | 3 | 0 | PLAIN-FACT | You order "Peking duck" in Beijing — but Beijing may not have in |
 | 2026-12-19b | 78 | ×1.13 | 0 | 0 | PLAIN-FACT | You'd guess the oldest flutes were crude bone whistles — barely  |
 | 2026-12-19a | 43 | ×0.62 | 1 | 0 | STAKES | You picture the Great Wall climbing dry mountains — one stretch  |
 | 2026-12-18d | 149 | ×2.16 | 0 | 0 | PLAIN-FACT | The quiet math reshaping China: one child, two parents, four gra |
@@ -159,7 +163,7 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 | 2026-12-15c | 31 | ×0.45 | 0 | 0 | MISCONCEPTION | Those slow-motion moves in the park look like gentle stretching. |
 | 2026-12-15b | 23 | ×0.33 | 0 | 0 | PLAIN-FACT | You picture the first humans on Africa's open plains. New teeth  |
 | 2026-12-15a | 71 | ×1.03 | 0 | 0 | PLAIN-FACT | This round giant isn't a stadium. It's a village packed into one |
-| 2026-12-14d | 73 | ×1.06 | 3 | 1 | MISCONCEPTION | Here's a number that breaks most people's brains. |
+| 2026-12-14d | 74 | ×1.07 | 3 | 1 | MISCONCEPTION | Here's a number that breaks most people's brains. |
 | 2026-12-14c | 210 | ×3.04 | 0 | 0 | MISCONCEPTION | You think everyone in China speaks the same "Chinese." Put a Bei |
 | 2026-12-14b | 1005 | ×14.57 | 14 | 0 | MISCONCEPTION | You think wild elephants mean Africa, India or Thailand. China h |
 | 2026-12-14a | 113 | ×1.64 | 2 | 0 | PLAIN-FACT | You picture the Great Wall as one endless stone dragon. Most of  |
@@ -167,8 +171,4 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 | 2026-12-13c | 378 | ×5.48 | 1 | 0 | PLAIN-FACT | That fortune cookie after your Chinese takeout? It isn't from Ch |
 | 2026-12-13b | 31 | ×0.45 | 0 | 0 | STAKES | You've seen "wild" horses before. You've almost certainly never  |
 | 2026-12-13a | 90 | ×1.30 | 0 | 0 | PLAIN-FACT | This looks like a thousand-year-old Chinese pagoda. It's barely  |
-| 2026-12-12d | 33 | ×0.48 | 1 | 0 | PLAIN-FACT | In China, one invisible line decides whether your winter is warm |
-| 2026-12-12c | 56 | ×0.81 | 0 | 0 | PLAIN-FACT | This looks like any pretty Chinese water town. But Nanxun, betwe |
-| 2026-12-12b | 81 | ×1.17 | 0 | 0 | PLAIN-FACT | You picture monkeys in a steamy jungle. This one is built for th |
-| 2026-12-12a | 60 | ×0.87 | 0 | 0 | PLAIN-FACT | You know the Great Wall as brick and stone — but one desert stre |
 <!-- AUTO:END -->
