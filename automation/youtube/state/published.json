@@ -9648,6 +9648,27 @@
    "music": "el-docu-underscore-04.mp3",
    "logic": "slot d 固定fmt:E(§0h)旁白(OpenAI marin);AUTO d=INSIDER。中國快遞2024約1,745億件=全球約2/3、超他國總和、人均逾百件——大數字INSIDER+真實快遞/包裹實景,避開12-20/21/22 fmt:E的TV螢幕/遊戲LOSER形。either-or收尾(非would you,遵铁律6)。WER14%但whisper逐字轉錄全對=純數字歸一化雜訊,音訊清晰。",
    "expectation": "48h約20–45：fmt:E歷來最弱(近期中位~27,12-22春運32×0.43);但大數字+真實人物實景強於螢幕類,估33。"
+  },
+  {
+   "pillar": "how-china-works",
+   "owner": false,
+   "aspect": "9x16",
+   "povType": "none",
+   "footage": "ground",
+   "status": "scheduled",
+   "date": "2026-12-24",
+   "slot": "x",
+   "title": "China vs America: Two Trains Leave at 9 A.M. Who Gets Further? | China Travel Expert",
+   "videoId": "JBFMCiRmnwA",
+   "url": "https://www.youtube.com/watch?v=JBFMCiRmnwA",
+   "lane": "shorts-studio+pexels+tts-openai+youtube-data-api",
+   "publishAt": "2026-12-24T15:00:00Z",
+   "format": "HCW",
+   "hookType": "CHOICE",
+   "music": "el-docu-underscore-05.mp3",
+   "narration": "openai-marin",
+   "logic": "用自己寫嘅軟件 shorts-studio 做嘅第一條。12-28 京滬首開一站直達（4小時08分），四日後開行，夠新鮮；用同比例尺地圖同時賽跑，俾美國觀眾用自己熟悉嘅紐約—波士頓做尺。12-14 講過京滬 4h08m（火車定飛機），今次換咗比較角度同結尾問題。",
+   "expectation": "48h 30-150：第一條，冇同款基準；參考 E 近14日中位 21、F4 82。"
   }
  ]
 }

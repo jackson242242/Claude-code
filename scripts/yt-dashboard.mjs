@@ -65,7 +65,7 @@ const at48 = (v) => {
   return near ? near.views : null;
 };
 const latest = (v) => live[v.videoId] || (() => { const l = (byVid.get(v.videoId) || []).slice(-1)[0]; return l ? { views: l.views, likes: l.likes, comments: l.comments } : null; })();
-const FORMAT_NAME = { F1: 'F1 自拍素材重剪', F2: 'F2 授權第一人稱', F3: 'F3 價錢比較', F4: 'F4 地面實拍', M: 'M 結構圖解', E: 'E 四十秒講中國', explore: '探索題', L: '長片' };
+const FORMAT_NAME = { WWM: 'Walk With Me: China', HCW: 'How China Works', EIW: 'Earth Is Weird', F1: 'F1 自拍素材重剪', F2: 'F2 授權第一人稱', F3: 'F3 價錢比較', F4: 'F4 地面實拍', M: 'M 結構圖解', E: 'E 四十秒講中國', explore: '探索題', L: '長片' };
 const fmt = (v) => v.format || (/fmt:([A-Za-z0-9]+)/.exec(v.lane || '') || [])[1] || 'other';
 const isShort = (v) => fmt(v) !== 'L' && v.slot !== 'L';
 

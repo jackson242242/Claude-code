@@ -1,0 +1,327 @@
+{
+ "id": "two-trains",
+ "series": "HOW CHINA WORKS",
+ "voice": {
+  "voice": "marin",
+  "instructions": "lively, curious storyteller talking to one friend, fast energetic pace about 185 words per minute, short pauses, playful on questions, never announcer-like",
+  "pauseMs": 140,
+  "tempo": 1.12
+ },
+ "music": {
+  "file": "el-docu-underscore-05.mp3",
+  "volume": 0.15
+ },
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Two trains leave at 9 a.m. One in America, one in China. Who gets further by lunch?",
+   "zh": "两列火车，早上九点同时出发"
+  },
+  {
+   "id": "us",
+   "say": "America's fastest, the Acela, is running New York to Boston. China's is running Beijing to Shanghai. Same scale, same clock.",
+   "zh": "美国 Acela 对中国复兴号：同比例、同时钟"
+  },
+  {
+   "id": "boston",
+   "say": "12:40. The Acela reaches Boston. 231 miles. China's train? Already past 700. That's three times further.",
+   "zh": "Acela 到站时，中国列车已跑出三倍距离"
+  },
+  {
+   "id": "shanghai",
+   "say": "28 minutes later: Shanghai. 4 hours 8, no stops. And it's brand new. It starts December 28.",
+   "zh": "一站直达，4小时08分，12月28日开行"
+  },
+  {
+   "id": "why",
+   "say": "The secret isn't only the train. It's the track. The Acela bends around old curves, and shares them with commuter trains.",
+   "zh": "秘密不只是车，是轨道"
+  },
+  {
+   "id": "bridge",
+   "say": "China laid a new line just for fast trains. One bridge on it is 102 miles long.",
+   "zh": "专为高铁新修的线，一座桥就长 164.8 公里"
+  },
+  {
+   "id": "tip",
+   "say": "Only 4 trains run nonstop, so check the travel time before you book.",
+   "zh": "只有4列直达，订票前先看时长"
+  },
+  {
+   "id": "ask",
+   "say": "So: nonstop to Shanghai, or a day in Nanjing on the way?",
+   "zh": "一路直达，还是中途玩一天南京？"
+  }
+ ],
+ "scenes": [
+  {
+   "type": "split",
+   "from": 0,
+   "to": "us",
+   "top": {
+    "clip": "17815930",
+    "in": 1.2,
+    "label": "USA",
+    "note": "Amtrak train, not an Acela"
+   },
+   "bottom": {
+    "clip": "34962755",
+    "in": 4.0,
+    "cx": 0.4,
+    "label": "CHINA"
+   }
+  },
+  {
+   "type": "race",
+   "from": "us",
+   "to": "why"
+  },
+  {
+   "type": "footage",
+   "from": "why",
+   "to": "why:Acela-0.15",
+   "clip": "17890926",
+   "in": 0.1,
+   "cx": 0.55,
+   "label": "High-speed train, China"
+  },
+  {
+   "type": "footage",
+   "from": "why:Acela-0.15",
+   "to": "bridge",
+   "clip": "18948442",
+   "in": 1.0,
+   "cx": 0.6,
+   "label": "Amtrak train, USA (not an Acela)"
+  },
+  {
+   "type": "bridge",
+   "from": "bridge",
+   "to": "tip",
+   "km": 164.8,
+   "name": "Danyang–Kunshan Grand Bridge",
+   "revealAt": "bridge:One"
+  },
+  {
+   "type": "footage",
+   "from": "tip",
+   "to": "ask",
+   "clip": "36678768",
+   "in": 2.0,
+   "cx": 0.45,
+   "label": "Guangzhou, China",
+   "card": [
+    "Beijing South to Shanghai Hongqiao",
+    "Nonstop · 4 h 08 min · from Dec 28"
+   ]
+  },
+  {
+   "type": "footage",
+   "from": "ask",
+   "to": "end",
+   "clip": "39429033",
+   "in": 1.0,
+   "cx": 0.55,
+   "label": "The Bund, Shanghai",
+   "vote": [
+    "NONSTOP",
+    "NANJING"
+   ]
+  }
+ ],
+ "race": {
+  "startMin": 540,
+  "clock": [
+   [
+    "us+0.6",
+    0
+   ],
+   [
+    "boston",
+    220
+   ],
+   [
+    "boston.end",
+    224
+   ],
+   [
+    "shanghai:Shanghai",
+    248
+   ]
+  ],
+  "tracks": [
+   {
+    "id": "us",
+    "color": "#57c7ff",
+    "title": "NEW YORK TO BOSTON",
+    "train": "Acela",
+    "km": 372,
+    "min": 220,
+    "center": [
+     -72.35,
+     41.45
+    ],
+    "path": [
+     [
+      -73.993,
+      40.75,
+      0
+     ],
+     [
+      -73.78,
+      40.91
+     ],
+     [
+      -73.542,
+      41.047
+     ],
+     [
+      -73.187,
+      41.177
+     ],
+     [
+      -72.927,
+      41.297
+     ],
+     [
+      -72.377,
+      41.3
+     ],
+     [
+      -72.093,
+      41.354
+     ],
+     [
+      -71.83,
+      41.381
+     ],
+     [
+      -71.56,
+      41.484
+     ],
+     [
+      -71.413,
+      41.829
+     ],
+     [
+      -71.147,
+      42.21
+     ],
+     [
+      -71.055,
+      42.352
+     ]
+    ],
+    "cities": [
+     {
+      "name": "New York",
+      "at": 0,
+      "side": "left"
+     },
+     {
+      "name": "Boston",
+      "at": 372,
+      "side": "right"
+     }
+    ]
+   },
+   {
+    "id": "cn",
+    "color": "#ff5a45",
+    "title": "BEIJING TO SHANGHAI",
+    "train": "Fuxing, nonstop",
+    "km": 1318,
+    "min": 248,
+    "center": [
+     118.6,
+     35.5
+    ],
+    "path": [
+     [
+      116.379,
+      39.865,
+      0
+     ],
+     [
+      117.06,
+      39.06,
+      122
+     ],
+     [
+      116.89,
+      36.67,
+      406
+     ],
+     [
+      116.98,
+      35.56,
+      533
+     ],
+     [
+      117.29,
+      34.22,
+      692
+     ],
+     [
+      117.44,
+      32.96,
+      848
+     ],
+     [
+      118.8,
+      31.97,
+      1023
+     ],
+     [
+      119.97,
+      31.85,
+      1153
+     ],
+     [
+      120.3,
+      31.59,
+      1210
+     ],
+     [
+      120.64,
+      31.42,
+      1237
+     ],
+     [
+      121.32,
+      31.194,
+      1318
+     ]
+    ],
+    "cities": [
+     {
+      "name": "Beijing",
+      "at": 0,
+      "side": "left"
+     },
+     {
+      "name": "Jinan",
+      "at": 406,
+      "side": "left"
+     },
+     {
+      "name": "Xuzhou",
+      "at": 692,
+      "side": "left"
+     },
+     {
+      "name": "Nanjing",
+      "at": 1023,
+      "side": "left"
+     },
+     {
+      "name": "Shanghai",
+      "at": 1318,
+      "side": "below"
+     }
+    ]
+   }
+  ],
+  "note": "Assumes a steady average speed"
+ }
+}

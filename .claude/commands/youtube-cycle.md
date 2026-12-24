@@ -79,6 +79,8 @@ run; put the source links in the video description.
 - **Scope**: anything about China (daily life, money, tech, food, cities, history, how things work) OR about travel (practical, comparisons, "what nobody tells you", travel seen from a China angle). Ancient architecture is one topic among many, no longer the default.
 - **Voice**: every Short that is not pure first-person POV carries narration (`scripts/tts-openai.mjs`, AI narration disclosed as before). Narration must give an insight (a reason, a number, a consequence), not read the on-screen text. Style follows `automation/youtube/plans/audience-insight.md` (who watches Shorts, hook and ending rules, the recurring series). If that file is missing, use §0h's worldwide-easy and humour rules.
 - **Owner decisions**: before picking topics read `automation/youtube/state/owner-decisions.md` (written by the daily manager session from the owner's choices on the dashboard). A decision recorded there overrides the format rotation in §0c/§0d. Do not change the format mix on your own beyond what that file says.
+- **Series test in force from 2026-12-24** (owner-decisions.md §1): slots a/b/c/d = Walk With Me: China / How China Works / Earth Is Weird / China, Explained in 40 Seconds, all narrated.
+- **Our own video tool: `tools/shorts-studio`** (README there). Write one episode JSON; it makes narration, word-timed captions (English + Chinese line), licensed footage scenes, a same-scale map race, a counter scene and an end vote, checks timing and mixes to -14 LUFS. Setup once per container: `cd tools/shorts-studio && npm install`. Use it for slot b by default and for any slot that benefits; `scripts/assemble-video.mjs` stays available. Always look at `--stills auto` before the full render. Vary scenes and opening between episodes: the same template every day is what YouTube calls repetitive content.
 - **Leave the reasoning**: for every upload write `logic` (why this topic and format today, in Traditional Chinese, 1-2 sentences) and `expectation` (your pre-publish estimate of 48 h views with the basis) into its `published.json` entry. The manager session shows them to the owner.
 - All red lines stay: no reposted or clipped third-party video, no real people's faces/voices via AI, no fabricated interviews/quotes/prices, no politics, two sources per number.
 
@@ -552,7 +554,7 @@ Sat: OWNER STUDIO checklist (§8). Sun: F3 + the format table (§8).
 `automation/youtube/state/queue.json` (topic backlog), `state/published.json`,
 `state/RUNLOG.md` (yesterday's outcomes), `config.yaml` (pillars, rules, budgets).
 **Idempotency guard:** if `published.json` already has an entry for every slot
-scheduled TODAY (UTC) — a slot claimed in `state/owner-slots.json` with a non-null
+scheduled TODAY (UTC; the daily slots are a-d, slot `x` is an owner extra and never counts) — a slot claimed in `state/owner-slots.json` with a non-null
 `videoId` counts (a claim without a videoId means "in progress": produce it), and on a
 ship-2 day a slot that RUNLOG logs as `dropped:` counts — and this fire carries no
 explicit override instructions, today's batch is done — log `skipped: batch already
