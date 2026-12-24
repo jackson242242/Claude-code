@@ -1,3 +1,34 @@
+## 2026-12-24 post-mortem (baseline = 14d median views of Shorts ≥3d old: 71)
+- 2026-12-22 d TS5LkDfdTJk | 85v 1L 0C @2d | ×1.20 | baseline | China's Spring Festival Rush: 9.4 Billion Trips to Get Home | China Tr
+- 2026-12-22 c TRwAQzoypAc | 80v 0L 0C @2d | ×1.13 | baseline | Gen Z Is 'Becoming Chinese': Iced Latte, or Goji Hot Water? | China Tr
+- 2026-12-22 a BsKThbq28Fg | 69v 0L 0C @2d | ×0.97 | baseline | You Call It the Iron Pagoda — It Has No Iron | China Travel Expert
+- 2026-12-23 a z6cqbDzvVM0 | 60v 1L 0C @1d | ×0.85 | baseline | You Count a Pagoda's 15 Tiers — They're Roofs, Not Floors | China Trav
+- 2026-12-23 c 4Nqc_vVPT90 | 45v 0L 0C @1d | ×0.63 | baseline | 'City, or Not City?' Zhangjiajie's 3,000+ Stone Pillars Are Real | Chi
+- 2026-12-23 d -XXPfzpqB9U | 29v 0L 0C @1d | ×0.41 | LOSER — avoid this shape today | China Delivers 174 Billion Parcels a Year — Two-Thirds of Earth's | Ch
+- 2026-12-23 b rCB7gDSnWiE | 15v 0L 0C @1d | ×0.21 | LOSER — avoid this shape today | Yangtze Lost Its Dolphin — a 'Smiling' Cousin Is Back to 1,249 | China
+- 2026-12-22 b diwIrC8wfvo | 5v 0L 0C @2d | ×0.07 | LOSER — avoid this shape today | The Terracotta Army Wasn't Grey — It Was Painted | China Travel Expert
+- 2026-12-24 x JBFMCiRmnwA | 0v 0L 0C @0d | ×0.00 | LOSER — avoid this shape today | China vs America: Two Trains Leave at 9 A.M. Who Gets Further? | China
+- like-rate (fresh Shorts): 0.52% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 57v (n=106) · 72h 60v (n=102)
+- 2026-12-22 b fmt:F4 diwIrC8wfvo | 48h 5v 0L 0C | 72h — | The Terracotta Army Wasn't Grey — It Was Painted | China Tra
+- 2026-12-22 a fmt:F4 BsKThbq28Fg | 48h 69v 0L 0C | 72h — | You Call It the Iron Pagoda — It Has No Iron | China Travel 
+- 2026-12-21 d fmt:- 0CO42VMPcqA | 48h ~14v 0L 0C | 72h — | China's Most-Rerun Show Was Shot on a Single Camera | China 
+- 2026-12-21 c fmt:F4 kaHmBJS8tfc | 48h ~56v 0L 0C | 72h — | Shanghai Soup Dumplings: 18 Folds, Hidden Hot Soup — Spoon, 
+- 2026-12-21 b fmt:F4 LWaUfme-PVk | 48h 58v 0L 0C | 72h 60v 0L 0C | You Think Alligators Are American — China Has One of Just Tw
+- 2026-12-21 a fmt:F4 d3oiBFO93Fw | 48h 90v 0L 0C | 72h 95v 0L 0C | You Think the Great Wall Is One Wall — It's 21,196 km of The
+- 2026-12-20 d fmt:- rZK_zE9Y9w4 | 48h ~6v 0L 0C | 72h ~7v 0L 0C | A Chinese Game Set a Guinness Record: 1.66 Million Online at
+- 2026-12-20 c fmt:F4 RQa4bxGesck | 48h ~44v 0L 0C | 72h ~45v 0L 0C | China's Lanzhou Beef Noodles Come in 8 Widths — Thread-Thin 
+- 2026-12-20 b fmt:F4 kje6kzjUNdc | 48h 492v 3L 0C | 72h 552v 3L 0C | China Has Its Own Tiger — and It May Already Be Gone From th
+- 2026-12-20 a fmt:F4 SNetgQQsTqQ | 48h 128v 1L 0C | 72h 128v 1L 0C | You Think the Pagoda Is Chinese — It Started in India | Chin
+- 2026-12-19 d fmt:- Iyzft_evkiY | 48h ~29v 0L 0C | 72h ~31v 0L 0C | China's High-Speed Rail: 50,000 km. Would You Take the Train
+- 2026-12-19 c fmt:F4 13OAS0REA44 | 48h ~305v 3L 0C | 72h ~320v 3L 0C | You Call It Peking Duck — But Did Beijing Even Invent It? | 
+- 2026-12-19 b fmt:F4 3B50sv5XKzo | 48h 77v 0L 0C | 72h 78v 0L 0C | The Oldest Flute You Can Still Play Is 9,000 Years Old — and
+- 2026-12-19 a fmt:- 4auiLiEGixI | 48h 42v 1L 0C | 72h 43v 1L 0C | One Great Wall Section Crosses a River — on Nine Arches | Ch
+- 2026-12-18 d fmt:- dnpcQwyC77o | 48h ~116v 0L 0C | 72h ~150v 0L 0C | China's 4-2-1 Family: One Child, Two Parents, Four Grandpare
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-23 post-mortem (baseline = 14d median views of Shorts ≥3d old: 74)
 - 2026-12-21 a d3oiBFO93Fw | 90v 0L 0C @2d | ×1.22 | baseline | You Think the Great Wall Is One Wall — It's 21,196 km of Them | China 
 - 2026-12-22 a BsKThbq28Fg | 63v 0L 0C @1d | ×0.85 | baseline | You Call It the Iron Pagoda — It Has No Iron | China Travel Expert
