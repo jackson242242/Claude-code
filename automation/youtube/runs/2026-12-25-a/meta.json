@@ -1,0 +1,55 @@
+{
+ "title": "You're on the World's Last All-Double-Decker Tram | China Travel Expert",
+ "description": "You're riding a tram through Hong Kong. Climb to the top deck and the whole street opens up — and you're on the only fleet of all double-decker trams left on Earth.\n\nHong Kong's trams have clattered along the island's north shore since 1904. The streets were narrow and packed, so the cars grew a second floor to carry more people in the same width of road. About 165 still run today — locals call them \"ding ding\" for their bell. They're slow and open-air, and still one of the cheapest, best views in the city.\n\n★ Expert Tip: sit at the very front of the top deck, upstairs — it's the best seat in Hong Kong and costs just a few dollars.\n\nTop deck up front, or hop off and walk? Tell me below.\n\n你正坐在香港的叮叮电车上。1904 年起就在港岛北岸行驶，如今是全球唯一的全双层电车车队，约 165 辆，车费全城最便宜。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-25):\n• World's only all-double-decker fleet; running since 1904; ~165 trams: Wikipedia \"Hong Kong Tramways\" https://en.wikipedia.org/wiki/Hong_Kong_Tramways\n• Iconic double-decker trams, fleet and heritage: SCMP https://www.scmp.com/native/news/hong-kong/transport/topics/holiday-home/article/3092435/hong-kong-trams-re-energised\n🎙 Narration: AI-generated voice (OpenAI).\n🎥 Footage (Pexels License): David Lomax, Nirjhar Basak, Mike Hongkong — all filmed on Hong Kong's tram streets.\n🎵 Music: Acoustic Journey 01 (AI-generated, ElevenLabs)\n\n#ChinaTravel #ChinaTravelExpert #HongKong",
+ "tags": [
+  "hong kong",
+  "hong kong tram",
+  "ding ding tram",
+  "double decker tram",
+  "walk with me china",
+  "hong kong travel",
+  "china city walk",
+  "hong kong trams",
+  "china travel",
+  "china travel expert"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "publishAt": "2026-12-25T13:00:00Z",
+ "music": "el-acoustic-journey-01.mp3",
+ "aiFootage": false,
+ "format": "WWM",
+ "footage": "licensed-pov",
+ "povType": "ride",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 day 2 slot a（Walk With Me: China）。用未使用过的 slug 点名香港叮叮电车车头视角（第一人称 ride），第二人称旁白解释街道为何如此；奇趣钩子：全球唯一全双层电车车队、1904 年至今。素材四条 slug 均点名 Hong Kong，主题一致不拼贴。",
+ "expectation": "48h 约 60–110：WWM 第一人称画面历来偏强（近期 a 槽 55–128），香港辨识度高且是 ride 变化；按 §0i 需达到 82 才算好（对照 slot d）。",
+ "localizations": {
+  "es": {
+   "title": "Vas en el último tranvía de dos pisos del mundo | Hong Kong",
+   "description": "Viajas en tranvía por Hong Kong. Sube al piso de arriba: es la única flota de tranvías de dos pisos que queda en la Tierra. Circulan desde 1904; quedan unos 165. Narración con voz de IA."
+  },
+  "pt": {
+   "title": "Você está no último bonde de dois andares do mundo | Hong Kong",
+   "description": "Você anda de bonde por Hong Kong. Suba ao andar de cima: é a única frota de bondes de dois andares que resta na Terra. Circulam desde 1904; restam cerca de 165. Narração com voz de IA."
+  },
+  "id": {
+   "title": "Kamu naik trem tingkat terakhir di dunia | Hong Kong",
+   "description": "Kamu naik trem menyusuri Hong Kong. Naik ke lantai atas: ini satu-satunya armada trem dua tingkat yang tersisa di Bumi. Beroperasi sejak 1904; tersisa sekitar 165. Narasi memakai suara AI."
+  },
+  "hi": {
+   "title": "आप दुनिया की आखिरी डबल-डेकर ट्राम में हैं | हांगकांग",
+   "description": "आप हांगकांग में ट्राम की सवारी कर रहे हैं। ऊपरी मंज़िल पर चढ़िए — यह धरती पर बची इकलौती पूरी डबल-डेकर ट्राम बेड़ा है। 1904 से चल रही हैं; करीब 165 बची हैं। आवाज़ AI से बनी है।"
+  },
+  "ar": {
+   "title": "أنت في آخر ترام ذي طابقين في العالم | هونغ كونغ",
+   "description": "تركب الترام في هونغ كونغ. اصعد إلى الطابق العلوي: هذا الأسطول الوحيد المتبقي من الترام ذي الطابقين على الأرض. يعمل منذ 1904؛ بقي نحو 165. التعليق بصوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Vous êtes dans le dernier tramway à impériale du monde | Hong Kong",
+   "description": "Vous roulez en tramway à Hong Kong. Montez à l'étage : c'est la seule flotte de tramways entièrement à impériale qui subsiste sur Terre. En service depuis 1904 ; il en reste environ 165. Narration par voix d'IA."
+  }
+ }
+}

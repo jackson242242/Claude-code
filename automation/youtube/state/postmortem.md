@@ -1,3 +1,34 @@
+## 2026-12-25 post-mortem (baseline = 14d median views of Shorts ≥3d old: 70)
+- 2026-12-24 d fq0XH-hd24E | 362v 3L 0C @1d | ×5.17 | WINNER — replicate this hook shape today | 125 Million Chinese Live Alone — So Hotpot Now Comes With a Seat for O
+- 2026-12-24 b JsGghF58PXQ | 87v 1L 0C @1d | ×1.24 | baseline | China Runs 7.45 Million Delivery Riders — One Trip Feeds a Whole Floor
+- 2026-12-23 a z6cqbDzvVM0 | 62v 1L 0C @2d | ×0.89 | baseline | You Count a Pagoda's 15 Tiers — They're Roofs, Not Floors | China Trav
+- 2026-12-23 c 4Nqc_vVPT90 | 61v 0L 0C @2d | ×0.87 | baseline | 'City, or Not City?' Zhangjiajie's 3,000+ Stone Pillars Are Real | Chi
+- 2026-12-24 a qFOIQ8cmiwE | 55v 0L 0C @1d | ×0.79 | baseline | Nanjing's Green Tunnels Weren't Planted for Beauty — but a Funeral | C
+- 2026-12-23 d -XXPfzpqB9U | 33v 0L 0C @2d | ×0.47 | LOSER — avoid this shape today | China Delivers 174 Billion Parcels a Year — Two-Thirds of Earth's | Ch
+- 2026-12-23 b rCB7gDSnWiE | 28v 0L 0C @2d | ×0.40 | LOSER — avoid this shape today | Yangtze Lost Its Dolphin — a 'Smiling' Cousin Is Back to 1,249 | China
+- 2026-12-24 x JBFMCiRmnwA | 24v 0L 0C @1d | ×0.34 | LOSER — avoid this shape today | China vs America: Two Trains Leave at 9 A.M. Who Gets Further? | China
+- 2026-12-24 c WF2KgHwjkxU | 17v 0L 0C @1d | ×0.24 | LOSER — avoid this shape today | This Is Not CGI: Bolivia's Salt Flat Becomes the World's Largest Mirro
+- like-rate (fresh Shorts): 0.69% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 58v (n=106) · 72h 59v (n=102)
+- 2026-12-23 b fmt:F4 rCB7gDSnWiE | 48h 28v 0L 0C | 72h — | Yangtze Lost Its Dolphin — a 'Smiling' Cousin Is Back to 1,2
+- 2026-12-23 a fmt:F4 z6cqbDzvVM0 | 48h 62v 1L 0C | 72h — | You Count a Pagoda's 15 Tiers — They're Roofs, Not Floors | 
+- 2026-12-22 d fmt:- TS5LkDfdTJk | 48h ~106v 1L 0C | 72h — | China's Spring Festival Rush: 9.4 Billion Trips to Get Home 
+- 2026-12-22 c fmt:F4 TRwAQzoypAc | 48h ~82v 0L 0C | 72h — | Gen Z Is 'Becoming Chinese': Iced Latte, or Goji Hot Water? 
+- 2026-12-22 b fmt:F4 diwIrC8wfvo | 48h 5v 0L 0C | 72h 6v 0L 0C | The Terracotta Army Wasn't Grey — It Was Painted | China Tra
+- 2026-12-22 a fmt:F4 BsKThbq28Fg | 48h 69v 0L 0C | 72h 70v 0L 0C | You Call It the Iron Pagoda — It Has No Iron | China Travel 
+- 2026-12-21 d fmt:- 0CO42VMPcqA | 48h ~14v 0L 0C | 72h ~16v 0L 0C | China's Most-Rerun Show Was Shot on a Single Camera | China 
+- 2026-12-21 c fmt:F4 kaHmBJS8tfc | 48h ~56v 0L 0C | 72h ~56v 0L 0C | Shanghai Soup Dumplings: 18 Folds, Hidden Hot Soup — Spoon, 
+- 2026-12-21 b fmt:F4 LWaUfme-PVk | 48h 58v 0L 0C | 72h 60v 0L 0C | You Think Alligators Are American — China Has One of Just Tw
+- 2026-12-21 a fmt:F4 d3oiBFO93Fw | 48h 90v 0L 0C | 72h 95v 0L 0C | You Think the Great Wall Is One Wall — It's 21,196 km of The
+- 2026-12-20 d fmt:- rZK_zE9Y9w4 | 48h ~6v 0L 0C | 72h ~7v 0L 0C | A Chinese Game Set a Guinness Record: 1.66 Million Online at
+- 2026-12-20 c fmt:F4 RQa4bxGesck | 48h ~44v 0L 0C | 72h ~45v 0L 0C | China's Lanzhou Beef Noodles Come in 8 Widths — Thread-Thin 
+- 2026-12-20 b fmt:F4 kje6kzjUNdc | 48h 492v 3L 0C | 72h 552v 3L 0C | China Has Its Own Tiger — and It May Already Be Gone From th
+- 2026-12-20 a fmt:F4 SNetgQQsTqQ | 48h 128v 1L 0C | 72h 128v 1L 0C | You Think the Pagoda Is Chinese — It Started in India | Chin
+- 2026-12-19 d fmt:- Iyzft_evkiY | 48h ~29v 0L 0C | 72h ~31v 0L 0C | China's High-Speed Rail: 50,000 km. Would You Take the Train
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-24 post-mortem (baseline = 14d median views of Shorts ≥3d old: 71)
 - 2026-12-22 d TS5LkDfdTJk | 85v 1L 0C @2d | ×1.20 | baseline | China's Spring Festival Rush: 9.4 Billion Trips to Get Home | China Tr
 - 2026-12-22 c TRwAQzoypAc | 80v 0L 0C @2d | ×1.13 | baseline | Gen Z Is 'Becoming Chinese': Iced Latte, or Goji Hot Water? | China Tr

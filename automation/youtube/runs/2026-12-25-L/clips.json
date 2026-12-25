@@ -1,0 +1,405 @@
+[
+ {
+  "id": "px-32904874",
+  "in": 0.5,
+  "out": 9.5,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881967",
+  "in": 3.4,
+  "out": 11.4,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881972",
+  "in": 5.1,
+  "out": 13.1,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881976",
+  "in": 6.8,
+  "out": 14.8,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-1193306",
+  "in": 8.5,
+  "out": 16.5,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-18983878",
+  "in": 10.2,
+  "out": 18.2,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-30806149",
+  "in": 11.9,
+  "out": 19.9,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-36620856",
+  "in": 13.6,
+  "out": 14.6,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "file:/home/user/Claude-code/automation/youtube/runs/2026-12-25-L/S1-length-blocks.mp4",
+  "in": 0,
+  "out": 12
+ },
+ {
+  "id": "px-2881966",
+  "in": 5.5,
+  "out": 13.5,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2882797",
+  "in": 1.4,
+  "out": 9.4,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-32904874",
+  "in": 4.9,
+  "out": 12.9,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881967",
+  "in": 1.4,
+  "out": 9.4,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881972",
+  "in": 4.5,
+  "out": 12.5,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881976",
+  "in": 4.2,
+  "out": 12.2,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-1193306",
+  "in": 7.7,
+  "out": 15.7,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-18983878",
+  "in": 0.4,
+  "out": 1.4,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "file:/home/user/Claude-code/automation/youtube/runs/2026-12-25-L/S2-rammed-earth.mp4",
+  "in": 0,
+  "out": 18
+ },
+ {
+  "id": "px-30806149",
+  "in": 9.1,
+  "out": 17.1,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-36620856",
+  "in": 8.8,
+  "out": 16.8,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881966",
+  "in": 2.9,
+  "out": 10.9,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2882797",
+  "in": 2.8,
+  "out": 10.8,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-32904874",
+  "in": 8.1,
+  "out": 16.1,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881967",
+  "in": 3.2,
+  "out": 11.2,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881972",
+  "in": 6.7,
+  "out": 12.7,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "file:/home/user/Claude-code/automation/youtube/runs/2026-12-25-L/S3-desert-reed-layers.mp4",
+  "in": 0,
+  "out": 16
+ },
+ {
+  "id": "px-2881976",
+  "in": 1.6,
+  "out": 9.6,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-1193306",
+  "in": 6.9,
+  "out": 14.9,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-18983878",
+  "in": 4.6,
+  "out": 12.6,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-30806149",
+  "in": 6.3,
+  "out": 14.3,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-36620856",
+  "in": 4.0,
+  "out": 12.0,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881966",
+  "in": 0.3,
+  "out": 8.3,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2882797",
+  "in": 4.2,
+  "out": 12.2,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-32904874",
+  "in": 11.3,
+  "out": 19.3,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881967",
+  "in": 0.4,
+  "out": 1.4,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "file:/home/user/Claude-code/automation/youtube/runs/2026-12-25-L/S4-ming-shell.mp4",
+  "in": 0,
+  "out": 14
+ },
+ {
+  "id": "px-2881972",
+  "in": 3.3,
+  "out": 11.3,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881976",
+  "in": 8.8,
+  "out": 16.8,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-1193306",
+  "in": 6.1,
+  "out": 14.1,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-18983878",
+  "in": 1.8,
+  "out": 9.8,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-30806149",
+  "in": 3.5,
+  "out": 11.5,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-36620856",
+  "in": 21.0,
+  "out": 29.0,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881966",
+  "in": 7.5,
+  "out": 15.5,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2882797",
+  "in": 5.6,
+  "out": 13.6,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-32904874",
+  "in": 0.7,
+  "out": 8.7,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881967",
+  "in": 3.0,
+  "out": 11.0,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881972",
+  "in": 2.7,
+  "out": 10.7,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881976",
+  "in": 4.0,
+  "out": 10.0,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "file:/home/user/Claude-code/automation/youtube/runs/2026-12-25-L/S5-jiumenkou.mp4",
+  "in": 0,
+  "out": 18
+ },
+ {
+  "id": "px-1193306",
+  "in": 5.3,
+  "out": 13.3,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-18983878",
+  "in": 18.8,
+  "out": 26.8,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-30806149",
+  "in": 0.7,
+  "out": 8.7,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-36620856",
+  "in": 16.2,
+  "out": 24.2,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881966",
+  "in": 4.9,
+  "out": 12.9,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2882797",
+  "in": 7.0,
+  "out": 15.0,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-32904874",
+  "in": 3.9,
+  "out": 11.9,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881967",
+  "in": 1.0,
+  "out": 9.0,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881972",
+  "in": 2.1,
+  "out": 10.1,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881976",
+  "in": 3.6,
+  "out": 11.6,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-1193306",
+  "in": 4.5,
+  "out": 12.5,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-18983878",
+  "in": 16.0,
+  "out": 24.0,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-30806149",
+  "in": 17.7,
+  "out": 25.7,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-36620856",
+  "in": 11.4,
+  "out": 19.4,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881966",
+  "in": 2.3,
+  "out": 10.3,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2882797",
+  "in": 0.6,
+  "out": 8.6,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-32904874",
+  "in": 7.1,
+  "out": 15.1,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881967",
+  "in": 2.8,
+  "out": 10.8,
+  "label": "Great Wall of China"
+ },
+ {
+  "id": "px-2881972",
+  "in": 4.7,
+  "out": 8.7,
+  "label": "Great Wall of China"
+ }
+]
