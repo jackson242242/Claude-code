@@ -1,0 +1,56 @@
+{
+  "title": "China Runs on Tea — So Why Does One Chain Have 29,000 Coffee Shops? | China Travel Expert",
+  "description": "Twenty years ago this question would have sounded absurd in China: coffee, or tea?\n\nChina is the homeland of tea — it basically invented the drink. But a coffee boom is rewriting the morning cup. The home-grown chain Luckin Coffee passed 29,000 stores in China (by Q3 2025), more than three times Starbucks' roughly 8,000 there, and the market is growing fast — led by people in their 20s in cities where \"going for a drink\" used to mean a teahouse. Tea isn't going anywhere; it's woven into daily life. But for the first time, the everyday cup is genuinely up for grabs.\n\n🎙️ This video uses an AI-generated voice (disclosed).\n\n★ Expert Tip: In China, Luckin and Cotti sell app-only, pick-up coffee for around ¥9–15 (about $1.50–$2) — order in the mini-program, skip the line, and it's a fraction of a Western cafe price.\n\nSo if you were there tomorrow: the leaf, or the bean? Tell me below.\n\n20 年前在中国问这个问题近乎荒诞：咖啡，还是茶？中国是茶的故乡，但本土连锁店瓦尔啤已在全国超过 2.9 万家（截至 2025 Q3），是星巴克在华门店的 3 倍多；咖啡在年轻人里最火。茶不会消失，但“每日那一杯”第一次有了悬念。是叶，还是豆？评论区告诉我。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nContext (verified 2026-12-17):\n• Luckin Coffee had over 29,000 stores in China by Q3 2025, versus roughly 8,011 for Starbucks (fiscal 2025) — more than 3× Starbucks' China count — CKGSB Knowledge https://english.ckgsb.edu.cn/knowledge/article/chinas-coffee-wars-luckin-vs-starbucks/ + Fortune https://fortune.com/2025/07/01/starbucks-biggest-threat-luckin-coffee-us-locations/\n• China is historically a tea culture, but its coffee market is booming (double-digit annual growth), fastest among younger urban consumers — CKGSB Knowledge (as above) + Fortune (as above)\n🎥 Footage (Pexels License): cafés & Chinese tea ceremony — Airam Dato-on, Mizuno K, Smitha Nittur, 夕云 简 · illustrative, type-level (not captioned as a specific place)\n🎵 Music: Docu Underscore 05 (AI-generated, ElevenLabs)\n\n#ChinaTravel #ChinaTravelExpert #ChinaCoffee",
+  "tags": [
+    "china coffee",
+    "luckin coffee",
+    "china tea",
+    "coffee boom china",
+    "starbucks china",
+    "chinese tea culture",
+    "china travel",
+    "china travel expert",
+    "travel china",
+    "china daily life"
+  ],
+  "categoryId": "19",
+  "defaultLanguage": "en",
+  "privacyStatus": "private",
+  "publishAt": "2026-12-17T23:00:00Z",
+  "music": "el-docu-underscore-05.mp3",
+  "aiFootage": false,
+  "format": "E",
+  "footage": "ground",
+  "povType": "none",
+  "owner": false,
+  "aspect": "9x16",
+  "hookType": "CHOICE",
+  "logic": "周四 slot d = fmt:E（§0h 每日 'China, Explained in 40s'，30-45s 旁白）；AUTO d=CHOICE。选咖啡 vs 茶：瓦尔啤 2.9万店>星巴克3倍、年轻人驱动——真 CHOICE（叶 vs 豆）、生活化、零政治。型别层咖啡馆/巴殔+slug 实名中式茶道实拍，描述声明画面示意、不点名地；OpenAI marin 旁白（worst WER 6.1%, 40.2s）已披露 AI。数字两来源重核。",
+  "expectation": "48h ~10-40 views：fmt:E 近期持续最弱（12-16 d 14v、12-15 d 13v、12-13 d 6v），旁白槽未突破；但“咖啡 vs 茶”是普适生活 CHOICE、数字强，谨慎估计略高于近期 fmt:E 但仍可能低于 Shorts 中位（72h~74），待验证。",
+  "localizations": {
+    "es": {
+      "title": "China vive del té — ¿por qué una cadena tiene 29.000 cafeterías? | China Travel Expert",
+      "description": "Hace 20 años esta pregunta era absurda en China: ¿café o té? China es la cuna del té, pero la cadena local Luckin ya supera las 29.000 tiendas (Q3 2025), más del triple que Starbucks allí, impulsada por jóvenes. El té sigue, pero la taza diaria está en disputa. ¿La hoja o el grano? Comenta. (Voz generada por IA.)"
+    },
+    "pt": {
+      "title": "A China vive do chá — por que uma rede tem 29.000 cafeterias? | China Travel Expert",
+      "description": "Há 20 anos esta pergunta era absurda na China: café ou chá? A China é o berço do chá, mas a rede local Luckin já passou de 29.000 lojas (Q3 2025), mais do triplo da Starbucks por lá, puxada por jovens. O chá continua, mas a xícara diária está em disputa. A folha ou o grão? Comente. (Voz gerada por IA.)"
+    },
+    "id": {
+      "title": "China hidup dari teh — kenapa satu jaringan punya 29.000 kedai kopi? | China Travel Expert",
+      "description": "20 tahun lalu pertanyaan ini terdengar absurd di China: kopi atau teh? China adalah tanah air teh, tapi jaringan lokal Luckin kini lebih dari 29.000 gerai (Q3 2025), lebih dari 3x Starbucks di sana, didorong anak muda. Teh tetap ada, tapi cangkir harian jadi rebutan. Daun, atau biji? Komentar. (Suara AI.)"
+    },
+    "hi": {
+      "title": "चीन चाय पर चलता है — तो एक चेन के 29,000 कॉफी शॉप क्यों? | China Travel Expert",
+      "description": "20 साल पहले यह सवाल चीन में बेतुका लगता: कॉफी या चाय? चीन चाय का घर है, पर स्थानीय चेन Luckin के अब 29,000+ स्टोर (Q3 2025) — वहां Starbucks से 3 गुना से ज़्यादा, युवाओं से बढ़ता। चाय रहेगी, पर रोज़़ की प्याली दांव पर। पत्ती, या बीन? कमेंट करें। (AI आवाज़।)"
+    },
+    "ar": {
+      "title": "الصين تعيش على الشاي — فلماذا لسلسلة واحدة 29 ألف مقهى؟ | China Travel Expert",
+      "description": "قبل 20 عامًا كان هذا السؤال سخيفًا في الصين: قهوة أم شاي؟ الصين موطن الشاي، لكن سلسلة لوكن المحلية تجاوزت 29 ألف متجر (الربع 3 2025)، أكثر من 3 أضعاف ستاربكس هناك، بدفع الشباب. الشاي باقٍ، لكن كوب اليوم صار محل تنافس. الورقة أم الحبة؟ علّق. (صوت بالذكاء الاصطناعي.)"
+    },
+    "fr": {
+      "title": "La Chine carbure au thé — pourquoi une chaîne a-t-elle 29 000 cafés ? | China Travel Expert",
+      "description": "Il y a 20 ans, cette question aurait semblé absurde en Chine : café ou thé ? La Chine est le berceau du thé, mais la chaîne locale Luckin dépasse désormais 29 000 boutiques (T3 2025), plus du triple de Starbucks là-bas, portée par les jeunes. Le thé reste, mais la tasse quotidienne se joue. La feuille, ou le grain ? Commentez. (Voix générée par IA.)"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:04,200
+Here's one that trips people up: the US is this wide and runs on four time zones. China is just as wide — and keeps one.
+
+2
+00:00:04,200 --> 00:00:08,600
+The whole country runs on a single clock: China Standard Time, UTC+8 — "Beijing Time," everywhere.
+
+3
+00:00:08,600 --> 00:00:13,000
+It spans about five geographic time zones, but dropped them all for one back in 1949.
+
+4
+00:00:13,000 --> 00:00:17,400
+So noon on the east coast is noon in the far west too — where the sun won't sit overhead until mid-afternoon.
+
+5
+00:00:17,400 --> 00:00:21,000
+No daylight saving, either — China hasn't changed its clocks since 1991.
+
+6
+00:00:21,000 --> 00:00:24,500
+One clock for a country the size of a continent — clever, or confusing? Tell me below.

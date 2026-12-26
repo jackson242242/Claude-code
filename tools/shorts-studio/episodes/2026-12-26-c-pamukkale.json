@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-26-c-pamukkale",
+ "series": "EARTH IS WEIRD",
+ "voice": {
+  "voice": "marin",
+  "instructions": "quiet awed narrator, first line flat and factual then opening into wonder, about 170 words per minute, small pauses, never announcer-like",
+  "pauseMs": 150,
+  "tempo": 1.05
+ },
+ "music": { "file": "el-cinema-reveal-02.mp3", "volume": 0.15 },
+ "lines": [
+  { "id": "hook", "say": "This is not CGI. It's Pamukkale, Turkey.", "zh": "这不是特效，这是土耳其的棉花堡" },
+  { "id": "what", "say": "A whole hillside of white stone terraces.", "zh": "整面山坡，都是白色石梯田" },
+  { "id": "water", "say": "Warm spring water spills down, pool after pool.", "zh": "温泉水层层漫下，一池接一池" },
+  { "id": "why", "say": "The water is full of dissolved limestone.", "zh": "泉水里，溶满了石灰石" },
+  { "id": "harden", "say": "At the surface it hardens into white travertine.", "zh": "一到地表，就凝成白色石灰华" },
+  { "id": "time", "say": "It has built these steps for thousands of years.", "zh": "这些台阶，积了千百年" },
+  { "id": "protect", "say": "It's so fragile that UNESCO now limits who wades in.", "zh": "太脆弱，世界遗产如今限制下水" },
+  { "id": "ask", "say": "Wade in, or just look? Tell me.", "zh": "下水踩一踩，还是只远观？" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "water", "clip": "30682359", "in": 0.3, "label": "Pamukkale, Turkey" },
+  { "type": "footage", "from": "water", "to": "harden", "clip": "6047897", "in": 0.3, "label": "Pamukkale, Turkey" },
+  { "type": "footage", "from": "harden", "to": "protect", "clip": "6047896", "in": 0.3, "label": "Pamukkale, Turkey" },
+  { "type": "footage", "from": "protect", "to": "end", "clip": "6047895", "in": 0.3, "label": "Pamukkale, Turkey", "card": ["Travertine: limestone left by hot springs", "UNESCO World Heritage, 1988"], "vote": ["WADE IN", "JUST LOOK"] }
+ ]
+}

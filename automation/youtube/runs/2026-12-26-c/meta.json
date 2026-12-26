@@ -1,0 +1,55 @@
+{
+ "title": "This Is Not CGI — Pamukkale, Turkey's White Stone Terraces | China Travel Expert",
+ "description": "This is not CGI. It's Pamukkale, Turkey — a whole hillside of white stone terraces filled with warm spring water, pool after pool.\n\nHere's why it looks like that. The hot spring water is full of dissolved calcium carbonate — limestone. When it reaches the open air it releases carbon dioxide, and the mineral settles out and hardens into bright white travertine, building these steps layer by layer over thousands of years. It's so fragile that it's a UNESCO World Heritage Site (with ancient Hierapolis), and authorities now limit the water flow and where you can wade.\n\n★ Expert Tip: you can only walk Pamukkale barefoot to protect the surface — bring socks for the warm limestone and a bag for your shoes.\n\nWade in, or just look? Tell me below.\n\n这不是特效，而是土耳其的棉花堡：温泉水溶满石灰石，到地表释放二氧化碳，凝成白色石灰华，层层累积千百年。太脆弱，已是世界遗产，如今限制下水。\n—\nEarth Is Weird — one place that doesn't look like Earth, and why.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-26):\n• Travertine forms as hot-spring water releases CO2 and deposits calcium carbonate; 17 springs, 35–100°C: Wikipedia \"Pamukkale\" https://en.wikipedia.org/wiki/Pamukkale\n• Mechanism and UNESCO World Heritage status (1988, with Hierapolis), access restricted to protect it: Geology In https://www.geologyin.com/2019/11/pamukkale-amazing-geological-wonder.html\n🎙 Narration: AI-generated voice (OpenAI).\n🎥 Footage (Pexels License): Rose TheGuide, Anna Shvets — Pamukkale travertine terraces and thermal pools.\n🎵 Music: Cinema Reveal 02 (AI-generated, ElevenLabs)\n\n#EarthIsWeird #Pamukkale #Turkey",
+ "tags": [
+  "pamukkale",
+  "pamukkale turkey",
+  "travertine terraces",
+  "cotton castle",
+  "hot springs turkey",
+  "earth is weird",
+  "natural wonders",
+  "hierapolis",
+  "unesco world heritage",
+  "travel"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "publishAt": "2026-12-26T20:00:00Z",
+ "music": "el-cinema-reveal-02.mp3",
+ "aiFootage": false,
+ "format": "EIW",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot c（Earth Is Weird）。owner 决定 d-2026-12-21-wildlife：EIW 隔日全球奇景、隔日中国动物/自然奇观（12-24 全球 Uyuni → 12-25 中国 丹霞 → 今日=全球）。选棉花堡：Pexels slug 点名 pamukkale 的非航拍地面素材充足（0 帧地面观景、非航拍），成因清楚可两源核实。诚实护栏：说清是世界遗产（1988，与希拉波利斯），不夸大年代（用「千百年」）。",
+ "expectation": "48h 约 30–80：EIW 近两天偏弱（Uyuni ×0.45 / 丹霞 ×0.43）；棉花堡画面极强、'this is not CGI' 模板有效，但 EIW 槽本身弱，谨慎估计。",
+ "localizations": {
+  "es": {
+   "title": "Esto no es CGI: Pamukkale, las terrazas blancas de Turquía | China Travel Expert",
+   "description": "No es CGI: es Pamukkale, Turquía. El agua termal lleva carbonato de calcio disuelto; al aire libre libera CO2 y se endurece en travertino blanco, formando terrazas durante miles de años. Es Patrimonio de la Humanidad y tan frágil que limitan el acceso. Narración con voz de IA."
+  },
+  "pt": {
+   "title": "Isto não é CGI: Pamukkale, os terraços brancos da Turquia | China Travel Expert",
+   "description": "Não é CGI: é Pamukkale, Turquia. A água termal carrega carbonato de cálcio; ao ar livre libera CO2 e endurece em travertino branco, formando terraços por milhares de anos. É Patrimônio Mundial e tão frágil que limitam o acesso. Narração com voz de IA."
+  },
+  "id": {
+   "title": "Ini bukan CGI: Pamukkale, teras batu putih Turki | China Travel Expert",
+   "description": "Ini bukan CGI: ini Pamukkale, Turki. Air panasnya penuh kalsium karbonat; di udara terbuka ia melepas CO2 dan mengeras jadi travertin putih, membentuk teras selama ribuan tahun. Situs Warisan Dunia yang begitu rapuh hingga aksesnya dibatasi. Narasi memakai suara AI."
+  },
+  "hi": {
+   "title": "यह CGI नहीं है — पामुक्कले, तुर्की की सफ़ेद पत्थर की सीढ़ियाँ | China Travel Expert",
+   "description": "यह CGI नहीं, तुर्की का पामुक्कले है। गर्म झरने के पानी में घुला चूना खुली हवा में CO2 छोड़कर सफ़ेद ट्रैवर्टीन में जम जाता है, हज़ारों साल में ये सीढ़ियाँ बनाकर। यह विश्व धरोहर है और इतना नाज़ुक कि पहुँच सीमित है। आवाज़ AI से बनी है।"
+  },
+  "ar": {
+   "title": "هذا ليس خدعة رقمية — باموكالي، مدرجات تركيا البيضاء | China Travel Expert",
+   "description": "ليست خدعة رقمية، إنها باموكالي في تركيا. مياه الينابيع الحارة مليئة بكربونات الكالسيوم؛ في الهواء تطلق ثاني أكسيد الكربون وتتصلّب إلى ترافرتين أبيض، مكوّنة هذه المدرجات عبر آلاف السنين. موقع تراث عالمي هشّ تُقيَّد زيارته. التعليق بصوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Ce n'est pas de la CGI — Pamukkale, les terrasses blanches de Turquie | China Travel Expert",
+   "description": "Pas de CGI : c'est Pamukkale, en Turquie. L'eau thermale, riche en carbonate de calcium, libère du CO2 à l'air libre et durcit en travertin blanc, formant ces terrasses sur des milliers d'années. Site du patrimoine mondial, si fragile que l'accès est limité. Narration par voix d'IA."
+  }
+ }
+}

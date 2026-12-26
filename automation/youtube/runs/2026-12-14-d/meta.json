@@ -1,0 +1,57 @@
+{
+  "title": "Beijing to Shanghai in 4h08m — Train or Plane? | China Travel Expert",
+  "description": "A number that breaks most people's brains: China's high-speed rail network is now over 50,000 km long — longer than every other country's high-speed line combined.\n\nThe trains cruise at 350 km/h. Beijing to Shanghai (about 1,318 km — roughly New York to Chicago) takes as little as 4 hours 8 minutes, city center to city center, with no security line and no runway wait. And from 28 December 2026, every train on that line switches to the 350 km/h Fuxing standard, trimming the fastest run even further.\n\nSo here's the honest traveler's question: on a route like that, would you take the train or fly?\n\n★ Expert Tip: For trips under about 1,500 km in China, the train usually wins once you count airport transfers and check-in — book 2nd class on a 'G' train and sit on the upper deck if it's a double-decker.\n\nTrain, or plane? Tell me below.\n\n中国高铁总里程已超 5 万公里，比其他所有国家高铁加起来还长；列车时速 350 公里。北京到上海（约 1,318 公里）最快 4 小时 8 分，市中心到市中心，不用安检排长队。从 2026 年 12 月 28 日起，京沪高铁全线提速复兴号 350。这样的路程，你坐高铁还是坐飞机？评论区告诉我。\n—\nAI narration (disclosed). Train footage is illustrative/representative of high-speed rail, not a specific service.\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nContext (verified 2026-12-14):\n• China's high-speed rail network reached about 50,400 km by end-2025, roughly equal to the rest of the world's high-speed networks combined — Dawn/Xinhua https://www.dawn.com/news/1963513\n• From 28 Dec 2026 all Beijing–Shanghai high-speed trains run to the 350 km/h Fuxing standard; the 1,318 km trip's shortest time falls to 4 hours 8 minutes — People's Daily https://en.people.cn/n3/2026/1210/c90000-20527968.html\n🎥 Footage (Pexels License): high-speed rail (illustrative) — Earth Photart, Stephan Leuzinger, Kris Møklebust, Mr Alex Photography\n🎵 Music: Docu Underscore 04 (AI-generated, ElevenLabs), under narration\n\n#ChinaTravel #ChinaTravelExpert #HighSpeedRail #China #BulletTrain #Fuxing",
+  "tags": [
+    "china high speed rail",
+    "bullet train",
+    "fuxing",
+    "beijing shanghai train",
+    "china travel",
+    "train or plane",
+    "high speed rail",
+    "china travel expert",
+    "travel china",
+    "crh"
+  ],
+  "categoryId": "19",
+  "defaultLanguage": "en",
+  "privacyStatus": "private",
+  "publishAt": "2026-12-14T23:00:00Z",
+  "music": "el-docu-underscore-04.mp3",
+  "aiFootage": false,
+  "format": "E",
+  "footage": "ground",
+  "povType": "none",
+  "owner": false,
+  "aspect": "9x16",
+  "hookType": "CHOICE",
+  "narrated": true,
+  "logic": "周一 slot d = fmt:E《China Explained in 40s》叙述。AUTO 指派 d=CHOICE（实测×2.91）。选高铁 vs 飞机（train or plane）——有新鲜时效钩：人民日报 12-10 报道 12-28 京沪全线 350 复兴号、最快 4h08m。普世可比（纽约–苝茶哥），旅行相关。数字（5万km/350/4h08m）两来源重核。OpenAI marin 旁白（已披露）。",
+  "expectation": "48h 10-60 views：fmt:E 近期偏弱（红包 4、供暖线 7、生肖 7），但 CHOICE 钩+新鲜时效+旅行实用性比纯文化 fmt:E 强；与 12-09d 春运迁徙（200v）同为'超大数字+旅行'，有望高于近期 fmt:E 中位。",
+  "localizations": {
+    "es": {
+      "title": "De Pekín a Shanghái en 4h08m, ¿tren o avión? | China Travel Expert",
+      "description": "La red de alta velocidad de China supera los 50.000 km, más que la de todos los demás países juntos. Los trenes van a 350 km/h. Pekín–Shanghái (unos 1.318 km, como Nueva York a Chicago) en apenas 4h08m, de centro a centro, sin colas de seguridad. Desde el 28 de diciembre de 2026 toda esa línea pasa al estándar Fuxing de 350 km/h. ¿Tren o avión? Comenta. (Narración con IA; imágenes de tren ilustrativas.)"
+    },
+    "pt": {
+      "title": "De Pequim a Xangai em 4h08m — trem ou avião? | China Travel Expert",
+      "description": "A malha de alta velocidade da China passa de 50.000 km, mais que a de todos os outros países somados. Os trens vão a 350 km/h. Pequim–Xangai (cerca de 1.318 km, como Nova York a Chicago) em apenas 4h08m, de centro a centro, sem fila de segurança. A partir de 28 de dezembro de 2026 toda a linha migra para o padrão Fuxing de 350 km/h. Trem ou avião? Comente. (Narração por IA; imagens de trem ilustrativas.)"
+    },
+    "id": {
+      "title": "Beijing ke Shanghai 4 jam 8 menit — kereta atau pesawat? | China Travel Expert",
+      "description": "Jaringan kereta cepat China kini lebih dari 50.000 km, lebih panjang dari gabungan semua negara lain. Keretanya melaju 350 km/jam. Beijing–Shanghai (sekitar 1.318 km, mirip New York ke Chicago) cuma 4 jam 8 menit, pusat kota ke pusat kota, tanpa antre keamanan. Mulai 28 Desember 2026 seluruh jalur itu pakai standar Fuxing 350 km/jam. Kereta atau pesawat? Komentar. (Narasi AI; cuplikan kereta ilustratif.)"
+    },
+    "hi": {
+      "title": "बीजिंग से शंघाई 4 घंटे 8 मिनट में — ट्रेन या फ्लाइट? | China Travel Expert",
+      "description": "चीन का हाई-स्पीड रेल नेटवर्क अब 50,000 किमी से ज़्यादा — बाकी सब देशों के मिलाकर से भी लंबा। ट्रेनें 350 किमी/घंटा। बीजिंग–शंघाई (करीब 1,318 किमी, जैसे न्यूयॉर्क से शिकागो) सिर्फ 4 घंटे 8 मिनट, सिटी सेंटर से सिटी सेंटर। ट्रेन या फ्लाइट? कमेंट करें। (AI वॉयसओवर; ट्रेन फुटेज प्रतीकात्मक।)"
+    },
+    "ar": {
+      "title": "من بكين إلى شنغهاي في 4 ساعات و8 دقائق — قطار أم طائرة؟ | China Travel Expert",
+      "description": "شبكة القطارات فائقة السرعة في الصين تتجاوز 50 ألف كم، أطول من كل الدول الأخرى مجتمعة. القطارات تسير بـ350 كم/س. بكين–شنغهاي (نحو 1318 كم، كنيويورك إلى شيكاغو) في 4 ساعات و8 دقائق، من قلب المدينة إلى قلبها، بلا طوابير تفتيش. قطار أم طائرة؟ علّق. (سرد بالذكاء الاصطناعي؛ لقطات القطار توضيحية.)"
+    },
+    "fr": {
+      "title": "Pékin–Shanghai en 4h08 — train ou avion ? | China Travel Expert",
+      "description": "Le réseau à grande vitesse de la Chine dépasse 50 000 km, plus que tous les autres pays réunis. Les trains filent à 350 km/h. Pékin–Shanghai (environ 1 318 km, comme New York–Chicago) en seulement 4h08, de centre-ville à centre-ville, sans file de sécurité. À partir du 28 décembre 2026, toute la ligne passe au standard Fuxing 350 km/h. Train ou avion ? Commentez. (Narration IA ; images de train illustratives.)"
+    }
+  }
+}

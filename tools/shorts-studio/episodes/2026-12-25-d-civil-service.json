@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-25-d-civil-service",
+ "series": "CHINA, EXPLAINED IN 40 SECONDS",
+ "voice": {
+  "voice": "marin",
+  "instructions": "dry deadpan narrator, warm underneath, about 175 words per minute, tiny pauses before the turn, never announcer-like",
+  "pauseMs": 150,
+  "tempo": 1.07
+ },
+ "music": { "file": "lofi-chill-01.mp3", "volume": 0.14 },
+ "lines": [
+  { "id": "hook", "say": "3.4 million people sat one exam last month.", "zh": "上月 340 万人同考一场试" },
+  { "id": "for", "say": "They were chasing about 35,700 government jobs.", "zh": "争约 35,700 个公务员岗位" },
+  { "id": "ratio", "say": "That's roughly 97 applicants for every opening.", "zh": "平均每个职位约 97 人竞争" },
+  { "id": "one", "say": "One single post drew more than 6,000 of them.", "zh": "其中一个岗位，吸引逾 6,000 人" },
+  { "id": "why", "say": "Here's why: a government job means stable pay and security.", "zh": "原因：稳定收入与保障" },
+  { "id": "when", "say": "When private hiring is tight, the iron rice bowl looks safer.", "zh": "私企收缩时，铁饭碗更稳" },
+  { "id": "turn", "say": "So the civil service exam became the new gaokao.", "zh": "于是国考成了新高考" },
+  { "id": "ask", "say": "Chase the stable seat, or bet on yourself? Tell me.", "zh": "追铁饭碗，还是赌自己？" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "ratio", "clip": "6830019", "in": 0.3, "label": "Exam", "card": ["China's national civil service exam", "~3.4M sat it, ~35,700 posts"] },
+  { "type": "footage", "from": "ratio", "to": "why", "clip": "7778451", "in": 0.3, "label": "Students" },
+  { "type": "footage", "from": "why", "to": "turn", "clip": "37451040", "in": 0.3, "label": "Lecture hall" },
+  { "type": "footage", "from": "turn", "to": "end", "clip": "7396438", "in": 0.3, "label": "Student", "vote": ["STABLE SEAT", "BET ON ME"] }
+ ]
+}

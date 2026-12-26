@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-24-c-uyuni",
+ "series": "EARTH IS WEIRD",
+ "voice": {
+  "voice": "marin",
+  "instructions": "calm and quietly awed, like a nature documentary narrator letting the view breathe, unhurried about 160 words per minute, small pauses, warm not grand, never announcer-like",
+  "pauseMs": 180,
+  "tempo": 1.03
+ },
+ "music": { "file": "el-cinema-reveal-02.mp3", "volume": 0.15 },
+ "lines": [
+  { "id": "hook", "say": "This is not CGI. It's Bolivia.", "zh": "这不是特效，是玻利维亚" },
+  { "id": "largest", "say": "You're looking at the world's largest salt flat.", "zh": "这是世界最大的盐沼" },
+  { "id": "rain", "say": "When the rains come, a thin sheet of water covers it.", "zh": "雨季来时，薄薄一层水盖住它" },
+  { "id": "mirror", "say": "The ground is so level that the water turns into a mirror.", "zh": "地面极平，水面变成一面镜子" },
+  { "id": "horizon", "say": "Sky above, sky below, and the horizon simply disappears.", "zh": "天在上，天在下，地平线消失了" },
+  { "id": "old", "say": "It's about ten thousand square kilometres of old lakebed, left when ancient lakes dried up.", "zh": "约一万平方公里古湖床，远古湖泊干涸后留下" },
+  { "id": "when", "say": "The mirror only appears in the wet season, roughly December to April.", "zh": "镜面只在雨季出现，约12月到4月" },
+  { "id": "ask", "say": "Walk out into the sky, or keep your feet on dry land — where would you stand?", "zh": "走进天空，还是留在旱地？你选" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "rain", "clip": "20466816", "in": 0.3, "cx": 0.5, "label": "Salar de Uyuni, Bolivia" },
+  { "type": "footage", "from": "rain", "to": "horizon", "clip": "20663902", "in": 0.3, "cx": 0.5, "label": "Salt flat" },
+  { "type": "footage", "from": "horizon", "to": "when", "clip": "19025370", "in": 0.3, "cx": 0.5, "label": "Salt flat" },
+  { "type": "footage", "from": "when", "to": "end", "clip": "20701418", "in": 0.3, "cx": 0.5, "label": "Salt flat",
+    "vote": ["WALK IN", "STAY DRY"] }
+ ]
+}
