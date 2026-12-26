@@ -1,0 +1,55 @@
+{
+ "title": "Drifting Through Nanxun — China's 800-Year-Old Silk Water Town | China Travel Expert",
+ "description": "You're drifting through Nanxun by boat — a canal town south of the Yangtze, in Huzhou, Zhejiang, laced with water.\n\nPeople have lived and traded here for about 800 years, back to the Southern Song. Its fortune came from one thing: silk. Local silk merchants grew wealthy in the Ming and Qing and built grand halls right along the water. And the canals link all the way to the Beijing–Hangzhou Grand Canal, the old highway that carried that silk to market.\n\n★ Expert Tip: skip the crowds and ride the canal boat first — then walk the Hundred-Room Riverside Houses (百间楼), Nanxun's long row of double-eaved merchant homes, on foot.\n\nTake the boat, or walk the stone lanes? Tell me below.\n\n你正乘船穿过南浔——江南水乡，水道纵横。约 800 年的生活与买卖，财富来自丝绸；河道一路连着京杭大运河。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-26):\n• Silk-merchant wealth, Ming/Qing prosperity: China Discovery https://www.chinadiscovery.com/zhejiang/huzhou/nanxun-old-town.html + Top China Travel https://www.topchinatravel.com/china-attractions/nanxun-water-town.htm\n• On the Beijing–Hangzhou Grand Canal; Southern Song origins (~800 years): Wikivoyage https://en.wikivoyage.org/wiki/Nanxun + Into Travel China https://intotravelchina.com/attractions/zhejiang-attraction/nanxun-ancient-town.html\n🎙 Narration: AI-generated voice (OpenAI).\n🎥 Footage (Pexels License): Cheng Shi Song — Nanxun canal boat rides and riverside architecture.\n🎵 Music: Guzheng Calm 01 (AI-generated, vidIQ)\n\n#ChinaTravel #ChinaTravelExpert #Nanxun",
+ "tags": [
+  "nanxun",
+  "nanxun ancient town",
+  "china water town",
+  "jiangnan water town",
+  "huzhou",
+  "zhejiang travel",
+  "grand canal china",
+  "walk with me china",
+  "china travel",
+  "china travel expert"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "publishAt": "2026-12-26T13:00:00Z",
+ "music": "guzheng-calm-01.mp3",
+ "aiFootage": false,
+ "format": "WWM",
+ "footage": "licensed-pov",
+ "povType": "ride",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot a（Walk With Me: China）。选南浔——江南水乡，Pexels 有同一作者 Cheng Shi Song 多条 slug 点名 nanxun 的船上第一人称素材（0 帧前进、非航拍），正好配第二人称旁白讲这条河。冬季题材、画面安静，和昨天香港叮叮车做出区隔；地名只在 slug 点名南浔的镜头上说，码头/咖啡镜头用泛称。",
+ "expectation": "48h 约 60–110：WWM 第一人称水乡素材观感强（历史最佳格式≈795），丝绸+大运河有信息点；风险是水乡题材比香港电车小众，船景静。",
+ "localizations": {
+  "es": {
+   "title": "Nanxun: el pueblo de agua de la seda, 800 años | China Travel Expert",
+   "description": "Navegas por Nanxun, un pueblo de canales al sur del Yangtsé. Vivido y comerciado durante unos 800 años; su fortuna vino de la seda, y sus canales conectan con el Gran Canal. Narración con voz de IA."
+  },
+  "pt": {
+   "title": "Nanxun: a cidade de água da seda, 800 anos | China Travel Expert",
+   "description": "Você navega por Nanxun, uma cidade de canais ao sul do Yangtzé. Habitada e comerciada há cerca de 800 anos; sua fortuna veio da seda, e seus canais ligam ao Grande Canal. Narração com voz de IA."
+  },
+  "id": {
+   "title": "Nanxun: kota air sutra berusia 800 tahun | China Travel Expert",
+   "description": "Kamu menyusuri Nanxun, kota kanal di selatan Sungai Yangtze. Dihuni dan jadi tempat dagang selama sekitar 800 tahun; kekayaannya dari sutra, dan kanalnya terhubung ke Kanal Besar. Narasi memakai suara AI."
+  },
+  "hi": {
+   "title": "नानश्युन — 800 साल पुराना रेशम का जल-नगर | China Travel Expert",
+   "description": "आप नाव से नानश्युन से गुज़र रहे हैं, यांग्त्ज़े के दक्षिण का एक नहर-नगर। यहाँ लगभग 800 साल से बसावट और व्यापार है; इसकी समृद्धि रेशम से आई, और नहरें ग्रैंड कैनाल से जुड़ती हैं। आवाज़ AI से बनी है।"
+  },
+  "ar": {
+   "title": "نانشون: مدينة الحرير المائية منذ 800 عام | China Travel Expert",
+   "description": "تنساب بالقارب عبر نانشون، مدينة قنوات جنوب نهر اليانغتسي. سُكنت وتاجرت نحو 800 عام؛ جاء ثراؤها من الحرير، وقنواتها تصل إلى القناة الكبرى. التعليق بصوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Nanxun : la cité d'eau de la soie, 800 ans | China Travel Expert",
+   "description": "Vous glissez en barque dans Nanxun, une cité de canaux au sud du Yangtsé. Habitée et commerçante depuis environ 800 ans ; sa fortune vient de la soie, et ses canaux rejoignent le Grand Canal. Narration par voix d'IA."
+  }
+ }
+}

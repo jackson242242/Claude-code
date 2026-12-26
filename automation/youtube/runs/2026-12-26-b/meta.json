@@ -1,0 +1,55 @@
+{
+ "title": "How a Paper QR Code Replaced the Wallet in China | China Travel Expert",
+ "description": "In China, a paper QR code taped to a cart can take your money — and over 90% of mobile payments there run through one.\n\nHere's how it works. A QR code costs almost nothing to print, so even a tiny street vendor can accept digital money with no card machine and no fees to a bank network. So China skipped plastic cards almost entirely and jumped straight to phones. Which means two apps now dominate: Alipay and WeChat Pay together handle well over nine in ten mobile payments, and in a big city, cash can feel strange.\n\n★ Expert Tip: visiting China? You can now link many foreign Visa/Mastercards inside Alipay or WeChat and pay by QR like a local — set it up before you land.\n\nScan to pay, or keep cash? Tell me below.\n\n在中国，一张纸上的二维码就能收钱——超过九成的移动支付都靠它。二维码几乎零成本，连街边小摊都能收；于是中国跳过银行卡，直接用手机。支付宝和微信，占了九成以上。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-26):\n• QR-code payments are over 90% of China's mobile payments; ~92% of the population uses QR-driven wallets: Adyen https://www.adyen.com/payment-methods-guides/asia-pacific/china\n• Alipay and WeChat Pay together dominate over 90% of China's digital-payment activity: ElectroIQ https://electroiq.com/stats/alipay-vs-wechat-pay-statistics/\n🎙 Narration: AI-generated voice (OpenAI).\n🎥 Footage (Pexels License): Kampus Production, Ivan S, Tim Douglas — illustrative QR-scanning and phone payment.\n🎵 Music: Underscore Docu 01 (AI-generated, vidIQ)\n\n#ChinaTravel #ChinaTravelExpert #MobilePayments",
+ "tags": [
+  "china mobile payments",
+  "qr code payment",
+  "alipay",
+  "wechat pay",
+  "cashless china",
+  "how china works",
+  "paying in china",
+  "china travel tips",
+  "china travel",
+  "china travel expert"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "publishAt": "2026-12-26T17:00:00Z",
+ "music": "underscore-docu-01.mp3",
+ "aiFootage": false,
+ "format": "HCW",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot b（How China Works）。owner 决定 d-2026-12-24-food：HCW 隔日一条食物误解、隔日一条系统运转（12-24 外卖系统，12-25 味精误解，今日=系统）。选二维码支付——最能代表「中国日常怎么运转」的系统，用「因为/所以/也就是」三步讲清。Pexels 无干净中国支付实拍，故用类型化扫码/手机近景（不点名地点，泛称标签），与味精那条同一处理方式。",
+ "expectation": "48h 约 50–110：HCW 系统题材对标竞品工程/解释榜；二维码支付普世关心、旅行者实用。风险是实拍类型化、非中国街景，观感不如有实景的那条强。",
+ "localizations": {
+  "es": {
+   "title": "Cómo un código QR de papel reemplazó la cartera en China | China Travel Expert",
+   "description": "En China, un código QR en papel pegado a un puesto cobra tu dinero: más del 90% de los pagos móviles usan uno. Imprimir un QR casi no cuesta, así que hasta un vendedor ambulante lo acepta; China saltó de las tarjetas al móvil. Narración con voz de IA."
+  },
+  "pt": {
+   "title": "Como um QR code de papel substituiu a carteira na China | China Travel Expert",
+   "description": "Na China, um QR code de papel colado numa barraca recebe seu dinheiro: mais de 90% dos pagamentos móveis usam um. Imprimir um QR quase não custa, então até um vendedor de rua aceita; a China pulou do cartão para o celular. Narração com voz de IA."
+  },
+  "id": {
+   "title": "Bagaimana kode QR kertas menggantikan dompet di China | China Travel Expert",
+   "description": "Di China, kode QR kertas yang ditempel di gerobak bisa menerima uangmu: lebih dari 90% pembayaran seluler memakainya. Mencetak QR nyaris gratis, jadi pedagang kaki lima pun menerimanya; China melompat dari kartu ke ponsel. Narasi memakai suara AI."
+  },
+  "hi": {
+   "title": "चीन में कागज़ के QR कोड ने बटुए की जगह कैसे ली | China Travel Expert",
+   "description": "चीन में ठेले पर चिपका कागज़ का QR कोड आपका पैसा ले लेता है: 90% से ज़्यादा मोबाइल भुगतान इसी से होते हैं। QR छापना लगभग मुफ़्त है, इसलिए छोटा रेहड़ीवाला भी स्वीकारता है; चीन कार्ड से सीधे फ़ोन पर आ गया। आवाज़ AI से बनी है।"
+  },
+  "ar": {
+   "title": "كيف حلّ رمز QR ورقي محل المحفظة في الصين | China Travel Expert",
+   "description": "في الصين، رمز QR ورقي ملصق على عربة يستقبل نقودك: أكثر من 90% من المدفوعات عبر الهاتف تمرّ عبره. طباعة الرمز شبه مجانية، فحتى بائع الشارع يقبله؛ قفزت الصين من البطاقات إلى الهاتف مباشرة. التعليق بصوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Comment un QR code en papier a remplacé le portefeuille en Chine | China Travel Expert",
+   "description": "En Chine, un QR code en papier collé sur un étal encaisse votre argent : plus de 90% des paiements mobiles passent par là. Imprimer un QR ne coûte presque rien, donc même un marchand ambulant l'accepte ; la Chine est passée des cartes au téléphone. Narration par voix d'IA."
+  }
+ }
+}

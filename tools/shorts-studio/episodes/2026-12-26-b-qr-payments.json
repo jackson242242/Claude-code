@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-26-b-qr-payments",
+ "series": "HOW CHINA WORKS",
+ "voice": {
+  "voice": "marin",
+  "instructions": "lively curious storyteller talking to one friend, fast energetic pace about 185 words per minute, short pauses, playful on the question, never announcer-like",
+  "pauseMs": 140,
+  "tempo": 1.1
+ },
+ "music": { "file": "underscore-docu-01.mp3", "volume": 0.15 },
+ "lines": [
+  { "id": "hook", "say": "In China, a paper QR code can take your money.", "zh": "在中国，一张纸上的二维码就能收钱" },
+  { "id": "share", "say": "Over 90% of mobile payments there run through one.", "zh": "当地超过九成的移动支付都靠它" },
+  { "id": "because", "say": "Because a QR code costs almost nothing to print.", "zh": "因为二维码几乎零成本，印出来就行" },
+  { "id": "so", "say": "So even a street cart can take digital money.", "zh": "所以连街边小摊都能收数字货币" },
+  { "id": "means", "say": "Which means China skipped cards and went to phones.", "zh": "于是中国跳过银行卡，直接用手机" },
+  { "id": "who", "say": "Alipay and WeChat handle more than nine in ten.", "zh": "支付宝和微信，占了九成以上" },
+  { "id": "cash", "say": "Cash now feels strange in a big city.", "zh": "在大城市，现金反而变得稀奇" },
+  { "id": "ask", "say": "Scan to pay, or keep cash? Tell me.", "zh": "扫码支付，还是留着现金？" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "because", "clip": "7287317", "in": 0.3, "label": "Scanning a code" },
+  { "type": "footage", "from": "because", "to": "means", "clip": "7287315", "in": 0.3, "label": "A QR code" },
+  { "type": "footage", "from": "means", "to": "cash", "clip": "7567650", "in": 0.3, "label": "Phone, not card" },
+  { "type": "footage", "from": "cash", "to": "end", "clip": "6202074", "in": 0.3, "label": "Paying by phone", "card": ["QR >90% of mobile payments", "Alipay + WeChat >90% of the market"], "vote": ["SCAN", "CASH"] }
+ ]
+}
