@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-27-a-forbidden-city",
+ "series": "WALK WITH ME: CHINA",
+ "voice": {
+  "voice": "marin",
+  "instructions": "warm friendly guide walking beside one person, second person present tense, calm unhurried about 165 words per minute, small pauses, a little wonder, never announcer-like",
+  "pauseMs": 160,
+  "tempo": 1.04
+ },
+ "music": { "file": "el-acoustic-journey-01.mp3", "volume": 0.13 },
+ "lines": [
+  { "id": "hook", "say": "You're walking into Beijing's Forbidden City.", "zh": "你正走进北京的紫禁城" },
+  { "id": "color", "say": "Look at the walls. That deep red is imperial red.", "zh": "看这墙，这抹深红是帝王红" },
+  { "id": "why", "say": "The colour of fire, power, and good fortune.", "zh": "象征火、权力与福气" },
+  { "id": "roof", "say": "And yellow was the emperor's colour alone, saved for his roofs.", "zh": "而黄色只属于皇帝，用在他的屋顶" },
+  { "id": "scale", "say": "Behind these gates sat the centre of an empire for 500 years.", "zh": "这些门背后，曾是帝国中心，五百年" },
+  { "id": "now", "say": "Today you just walk in, six centuries of red at your shoulder.", "zh": "如今你能直接走进去，红墙就在肩旁" },
+  { "id": "ask", "say": "Hug the red walls, or head for the halls? You tell me.", "zh": "沿红墙走，还是直奔宫殿？你来定" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "why", "clip": "34811439", "in": 1.0, "cx": 0.5, "label": "Forbidden City, Beijing" },
+  { "type": "footage", "from": "why", "to": "scale", "clip": "34811267", "in": 0.3, "cx": 0.5, "label": "Forbidden City" },
+  { "type": "footage", "from": "scale", "to": "now", "clip": "34811439", "in": 9.0, "cx": 0.45, "label": "Forbidden City" },
+  { "type": "footage", "from": "now", "to": "end", "clip": "34811439", "in": 15.0, "cx": 0.55, "label": "Forbidden City", "vote": ["THE WALLS", "THE HALLS"] }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-27-d-one-time-zone",
+ "series": "CHINA, EXPLAINED IN 40 SECONDS",
+ "voice": {
+  "voice": "marin",
+  "instructions": "dry deadpan narrator, warm underneath, about 175 words per minute, tiny pauses before the turn, never announcer-like",
+  "pauseMs": 150,
+  "tempo": 1.07
+ },
+ "music": { "file": "lofi-chill-01.mp3", "volume": 0.14 },
+ "lines": [
+  { "id": "hook", "say": "China is one clock wide.", "zh": "整个中国，只用一个时钟" },
+  { "id": "fact", "say": "The whole country runs on a single time zone: Beijing time.", "zh": "全国统一用北京时间，一个时区" },
+  { "id": "size", "say": "Yet it's as wide as five time zones, over four hours of sun.", "zh": "可它横跨五个时区，日照差超过四小时" },
+  { "id": "west", "say": "So out west in Kashgar, the winter sun can rise after 10 a.m.", "zh": "在西部的喀什，冬天太阳十点后才升" },
+  { "id": "since", "say": "It's been one clock since 1949.", "zh": "从一九四九年起，就一个时钟" },
+  { "id": "why", "say": "One time keeps schedules, trains and TV in sync across the whole map.", "zh": "一个时间，让全国作息、火车、电视同步" },
+  { "id": "quirk", "say": "You just learn that morning arrives later the further west you go.", "zh": "越往西，所谓的早晨就来得越晚" },
+  { "id": "ask", "say": "One national clock, or local time? Tell me.", "zh": "全国一个钟，还是各地各时？" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "size", "clip": "7034348", "in": 0.3, "cx": 0.5, "label": "Beijing time", "card": ["One time zone for all of China", "A span of ~5 zones · UTC+8"] },
+  { "type": "footage", "from": "size", "to": "west", "clip": "30931843", "in": 0.5, "cx": 0.5, "label": "Suzhou, morning" },
+  { "type": "footage", "from": "west", "to": "since", "clip": "31253617", "in": 0.3, "cx": 0.5, "label": "A city street" },
+  { "type": "footage", "from": "since", "to": "why", "clip": "30931843", "in": 7.0, "cx": 0.45, "label": "A Chinese city" },
+  { "type": "footage", "from": "why", "to": "end", "clip": "7034335", "in": 0.3, "cx": 0.5, "label": "One clock", "vote": ["ONE CLOCK", "LOCAL TIME"] }
+ ]
+}

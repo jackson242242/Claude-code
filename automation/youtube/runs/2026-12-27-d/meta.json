@@ -1,0 +1,53 @@
+{
+ "title": "China Is One Clock Wide — One Time Zone for a Whole Country | China Travel Expert",
+ "description": "China is one clock wide. The whole country runs on a single time zone — Beijing time, UTC+8.\n\nYet geographically it's as wide as five time zones: more than four hours of real sun between its eastern and western edges. So out west in Kashgar, the winter sun can rise after 10 a.m. by the official clock. China has used one time zone since 1949 — one time keeps schedules, trains and TV in sync across the whole map. You just learn that 'morning' arrives later the further west you travel.\n\n★ Expert Tip: everywhere in China, timetables and your phone show Beijing time. Travelling far west? Plan your day by actual sunrise and sunset, not the number on the clock.\n\n中国全国统一用北京时间（UTC+8），却横跨约五个时区；在西部的喀什，冬天太阳可能十点后才升。自一九四九年起，就一个时钟。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-27):\n• One time zone (Beijing time, UTC+8) since 1949; spans ~5 geographical zones: Wikipedia — Time in China https://en.wikipedia.org/wiki/Time_in_China\n• Far-west solar gap; Kashgar winter sunrise after 10 a.m. by Beijing time: Wikipedia — Xinjiang Time https://en.wikipedia.org/wiki/Xinjiang_Time + Time in China https://en.wikipedia.org/wiki/Time_in_China\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License): Tima Miroshnichenko (clock), Cheng Shi Song (Suzhou morning), Necip Duman (city street).\n🎵 Music: Lofi Chill 01 (AI-generated, vidIQ)\n\n#ChinaTravel #ChinaTravelExpert #ChinaTimeZone",
+ "tags": [
+  "china time zone",
+  "beijing time",
+  "one time zone",
+  "kashgar",
+  "china travel tips",
+  "china explained",
+  "china travel",
+  "china travel expert"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "lofi-chill-01.mp3",
+ "aiFootage": false,
+ "format": "E",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot d（China, Explained in 40s，对照组）。选「全国一个时区」——旅行相关、有硬数字（五个时区宽/喀什十点日出）、无政治。因 OpenAI 额度耗尽，tts-openai 中途不可用，改用 ElevenLabs(Rachel)+assemble-video 补上旁白，以保四条与对照组数据；声音引擎差异对观看量影响微小。",
+ "expectation": "48h 约 30–120：slot d 对照组波动大（12-24 hotpot ~936，12-26 老年大学 21）；时区冷知识+喀什十点日出有钩，风险是画面闹钟重复。",
+ "localizations": {
+  "es": {
+   "title": "China mide un solo reloj — una zona horaria para todo el país | China Travel Expert",
+   "description": "Todo el país usa una sola zona horaria: hora de Pekín (UTC+8), aunque geográficamente abarca unas cinco zonas. En Kashgar, al oeste, el sol de invierno puede salir después de las 10 a.m. Así desde 1949. Voz de IA."
+  },
+  "pt": {
+   "title": "A China tem um só relógio — um fuso horário para todo o país | China Travel Expert",
+   "description": "Todo o país usa um único fuso: hora de Pequim (UTC+8), embora geograficamente abranja cerca de cinco fusos. Em Kashgar, a oeste, o sol de inverno pode nascer depois das 10h. Assim desde 1949. Voz de IA."
+  },
+  "id": {
+   "title": "China selebar satu jam — satu zona waktu untuk seluruh negeri | China Travel Expert",
+   "description": "Seluruh negeri memakai satu zona waktu: waktu Beijing (UTC+8), padahal secara geografis selebar sekitar lima zona. Di Kashgar, barat, matahari musim dingin bisa terbit setelah jam 10 pagi. Begitu sejak 1949. Suara AI."
+  },
+  "hi": {
+   "title": "पूरा चीन एक घड़ी पर — पूरे देश के लिए एक टाइम ज़ोन | China Travel Expert",
+   "description": "पूरा देश एक ही टाइम ज़ोन पर चलता है: बीजिंग टाइम (UTC+8), जबकि भूगोल में यह करीब पांच ज़ोन चौड़ा है। पश्चिम में काशगर में सर्दियों में सूरज 10 बजे के बाद उग सकता है। 1949 से ऐसा। AI आवाज़।"
+  },
+  "ar": {
+   "title": "الصين بعرض ساعة واحدة — منطقة زمنية واحدة لكل البلاد | China Travel Expert",
+   "description": "تستخدم البلاد كلها منطقة زمنية واحدة: توقيت بكين (UTC+8)، رغم أنها جغرافيًا بعرض نحو خمس مناطق. في كاشغر غربًا قد تشرق شمس الشتاء بعد العاشرة. هكذا منذ 1949. صوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "La Chine fait un seul fuseau — une heure unique pour tout le pays | China Travel Expert",
+   "description": "Tout le pays vit à un seul fuseau : l'heure de Pékin (UTC+8), alors qu'il s'étend géographiquement sur environ cinq fuseaux. À Kashgar, à l'ouest, le soleil d'hiver peut se lever après 10 h. Ainsi depuis 1949. Voix d'IA."
+  }
+ },
+ "publishAt": "2026-12-27T23:00:00Z"
+}

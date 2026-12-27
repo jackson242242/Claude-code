@@ -131,15 +131,15 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 
 | 日期 | 播放 | ×基准 | 赞 | 评 | 类型 | 钩子原文 |
 |---|---|---|---|---|---|---|
-| 2026-12-26d | 12 | ×0.20 | 0 | 0 | SPECTACLE-FACT | 310 Million Chinese Are Over 60 — and Fighting to Get Back to Sc |
-| 2026-12-26c | 77 | ×1.26 | 0 | 0 | PLAIN-FACT | This Is Not CGI — Pamukkale, Turkey's White Stone Terraces |
+| 2026-12-26d | 21 | ×0.34 | 0 | 0 | SPECTACLE-FACT | 310 Million Chinese Are Over 60 — and Fighting to Get Back to Sc |
+| 2026-12-26c | 79 | ×1.30 | 0 | 0 | PLAIN-FACT | This Is Not CGI — Pamukkale, Turkey's White Stone Terraces |
 | 2026-12-26b | 5 | ×0.08 | 0 | 0 | PLAIN-FACT | How a Paper QR Code Replaced the Wallet in China |
-| 2026-12-26a | 67 | ×1.10 | 5 | 0 | SPECTACLE-FACT | Drifting Through Nanxun — China's 800-Year-Old Silk Water Town |
+| 2026-12-26a | 69 | ×1.13 | 5 | 0 | SPECTACLE-FACT | Drifting Through Nanxun — China's 800-Year-Old Silk Water Town |
 | 2026-12-25d | 31 | ×0.51 | 0 | 0 | SPECTACLE-FACT | 3.4 Million Chase 35,700 Jobs — China's Toughest Exam |
-| 2026-12-25c | 39 | ×0.64 | 0 | 0 | PLAIN-FACT | This is not CGI. It is Zhangye, in northwest China. 这不是特效，这是中国西北 |
+| 2026-12-25c | 40 | ×0.66 | 0 | 0 | PLAIN-FACT | This is not CGI. It is Zhangye, in northwest China. 这不是特效，这是中国西北 |
 | 2026-12-25b | 118 | ×1.93 | 0 | 0 | SPECTACLE-FACT | MSG Isn't Bad for You — One 1968 Letter Started the Scare |
 | 2026-12-25a | 82 | ×1.34 | 0 | 0 | PLAIN-FACT | You're on the World's Last All-Double-Decker Tram |
-| 2026-12-24d | 943 | ×15.46 | 10 | 1 | SPECTACLE-FACT | 125 Million Chinese Live Alone — So Hotpot Now Comes With a Seat |
+| 2026-12-24d | 944 | ×15.48 | 10 | 1 | SPECTACLE-FACT | 125 Million Chinese Live Alone — So Hotpot Now Comes With a Seat |
 | 2026-12-24c | 38 | ×0.62 | 0 | 0 | PLAIN-FACT | This Is Not CGI: Bolivia's Salt Flat Becomes the World's Largest |
 | 2026-12-24b | 127 | ×2.08 | 1 | 0 | SPECTACLE-FACT | China Runs 7.45 Million Delivery Riders — One Trip Feeds a Whole |
 | 2026-12-24a | 65 | ×1.07 | 0 | 0 | PLAIN-FACT | Nanjing's Green Tunnels Weren't Planted for Beauty — but a Funer |

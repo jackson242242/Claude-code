@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-27-b-mala",
+ "series": "HOW CHINA WORKS",
+ "voice": {
+  "voice": "marin",
+  "instructions": "lively curious storyteller talking to one friend, fast energetic pace about 185 words per minute, short pauses, playful on the question, never announcer-like",
+  "pauseMs": 140,
+  "tempo": 1.1
+ },
+ "music": { "file": "underscore-docu-02.mp3", "volume": 0.15 },
+ "lines": [
+  { "id": "hook", "say": "People blame the chili for the mouth-numbing buzz in Sichuan food.", "zh": "很多人把川菜的发麻怪在辣椒头上" },
+  { "id": "flip", "say": "But that tingling isn't chili at all.", "zh": "但那股酥麻，根本不是辣椒" },
+  { "id": "because", "say": "Because it comes from Sichuan pepper, which is a citrus cousin, not a chili.", "zh": "它来自花椒，是柑橘的亲戚，不是辣椒" },
+  { "id": "so", "say": "So instead of burning you, it fires the touch nerves in your lips.", "zh": "它不烧你，而是刺激嘴唇的触觉神经" },
+  { "id": "means", "say": "Which means your lips feel a faint vibration, measured at about 50 buzzes a second.", "zh": "嘴唇像在微微震动，约每秒五十次" },
+  { "id": "chili", "say": "The chili's heat is a separate thing, from capsaicin.", "zh": "辣椒的辣是另一回事，来自辣椒素" },
+  { "id": "together", "say": "Put them together and you get ma-la: numbing plus spicy.", "zh": "两者合在一起，就是麻辣" },
+  { "id": "ask", "say": "Chase the buzz, or skip the numb? Tell me.", "zh": "爱这股麻，还是受不了？" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "because", "clip": "31948168", "in": 0.2, "cx": 0.5, "label": "Hotpot" },
+  { "type": "footage", "from": "because", "to": "so", "clip": "41506514", "in": 0.5, "cx": 0.5, "label": "Dried chilies" },
+  { "type": "footage", "from": "so", "to": "chili", "clip": "33213564", "in": 0.2, "cx": 0.5, "label": "A pinch of spice" },
+  { "type": "footage", "from": "chili", "to": "end", "clip": "39460390", "in": 0.2, "cx": 0.5, "label": "Hotpot", "card": ["Numbing = Sichuan pepper (sanshool)", "Heat = chili (capsaicin)"], "vote": ["LOVE IT", "SKIP IT"] }
+ ]
+}

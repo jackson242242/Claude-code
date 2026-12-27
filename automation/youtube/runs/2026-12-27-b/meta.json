@@ -1,0 +1,54 @@
+{
+ "title": "Why Sichuan Food Numbs Your Mouth — It's Not the Chili | China Travel Expert",
+ "description": "People blame the chili for the mouth-numbing buzz in Sichuan food. But that tingling isn't chili at all.\n\nBecause it comes from Sichuan pepper — the husk of a Zanthoxylum berry, a citrus cousin, not a chili. So instead of burning you, its compound (hydroxy-α-sanshool) fires the touch nerves in your lips. Which means your lips feel a faint vibration — in lab tests, perceived at about 50 buzzes a second. The chili's heat is a separate thing, from capsaicin. Put them together and you get málà: numbing plus spicy.\n\n★ Expert Tip: if the numbing is too strong, don't reach for water — a spoon of plain rice or a sip of warm, slightly sweet tea calms it far faster.\n\n很多人把川菜的发麻怂在辚椒头上，其实那是花椒（柑橘近亲，非辚椒）；它不烧喭，而是刺激触觉神经，约每秒五十次微振。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-27):\n• Sichuan pepper is Zanthoxylum (a citrus relative), not a chili; tingling from hydroxy-α-sanshool: Wikipedia — Sichuan pepper https://en.wikipedia.org/wiki/Sichuan_pepper\n• Tingling perceived as ~50 Hz vibration on the lips: Hagura et al., Proc. R. Soc. B (ResearchGate) https://www.researchgate.net/publication/256501402_Food_vibrations_Asian_spice_sets_lips_trembling + PMC — 'Touch inhibits touch' https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7893281/\n• Chili heat is capsaicin (TRPV1), a separate pathway: Wikipedia — Capsaicin https://en.wikipedia.org/wiki/Capsaicin\n🎙 Narration: AI-generated voice (OpenAI).\n🎥 Footage (Pexels License): Hoàng Thanh Hòa, Click In Awe, Eric Bernath, Media Dung — hotpot, dried chilies and spices.\n🎵 Music: Underscore Docu 02 (AI-generated, vidIQ)\n\n#ChinaTravel #ChinaTravelExpert #SichuanFood",
+ "tags": [
+  "sichuan food",
+  "mala",
+  "sichuan pepper",
+  "mouth numbing",
+  "chinese food",
+  "hotpot",
+  "how china works",
+  "china travel",
+  "china travel expert"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "underscore-docu-02.mp3",
+ "aiFootage": false,
+ "format": "HCW",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot b（How China Works），今日轮到食物误解（隔日，12-26 b 做的是系统现象 QR）。选麻辣的麻——用 because/so/means 三步讲清 花椒非辚椒、sanshool 刺激触觉神经约50Hz；素材用类型级火锅/辚椒/香料，不点名地点。MSG（12-25）表现 118v，食物误解走势好。",
+ "expectation": "48h 约 80–140：食物误解近期最佳（MSG 118v），麻辣是旅客普遍体验的话题；50Hz 数字有钩。",
+ "localizations": {
+  "es": {
+   "title": "Por qué la comida de Sichuan adormece la boca — no es el chile | China Travel Expert",
+   "description": "El hormigueo de la comida de Sichuan no viene del chile, sino de la pimienta de Sichuan (pariente cítrico). Su compuesto estimula los nervios del tacto: tus labios sienten una vibración de ~50 por segundo. Voz de IA."
+  },
+  "pt": {
+   "title": "Por que a comida de Sichuan amortece a boca — não é a pimenta | China Travel Expert",
+   "description": "O formigamento da comida de Sichuan não vem da pimenta-malagueta, e sim da pimenta de Sichuan (parente cítrico). Seu composto estimula os nervos do tato: os lábios sentem uma vibração de ~50 por segundo. Voz de IA."
+  },
+  "id": {
+   "title": "Kenapa makanan Sichuan bikin mulut kebas — bukan cabainya | China Travel Expert",
+   "description": "Sensasi kebas pada makanan Sichuan bukan dari cabai, tapi dari merica Sichuan (kerabat jeruk). Senyawanya memicu saraf peraba: bibir terasa bergetar sekitar 50 kali per detik. Narasi suara AI."
+  },
+  "hi": {
+   "title": "सिचुआन खाना मुंह क्यों सुन्न करता है — यह मिर्च नहीं | China Travel Expert",
+   "description": "सिचुआन खाने की झनझनाहट मिर्च से नहीं, सिचुआन पेपर (नींबू का रिश्तेदार) से आती है। यह स्पर्श तंत्रिकाओं को छेड़ता है: होंठ लगभग 50/सेकंड कंपते हैं। AI आवाज़।"
+  },
+  "ar": {
+   "title": "لماذا يخدّر طعام ستشوان فمك — ليس بسبب الفلفل | China Travel Expert",
+   "description": "التنميل في طعام ستشوان ليس من الفلفل الحار بل من فلفل ستشوان (قريب الحمضيات). مركّبه يحفز أعصاب اللمس: تشعر الشفاه باهتزاز نحو 50 مرة بالثانية. تعليق بصوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Pourquoi la cuisine du Sichuan engourdit la bouche — ce n'est pas le piment | China Travel Expert",
+   "description": "Le picotement de la cuisine du Sichuan ne vient pas du piment, mais du poivre du Sichuan (cousin des agrumes). Son composé excite les nerfs du toucher : les lèvres ressentent une vibration d'environ 50 fois par seconde. Voix d'IA."
+  }
+ },
+ "publishAt": "2026-12-27T17:00:00Z"
+}
