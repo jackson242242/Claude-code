@@ -1,0 +1,54 @@
+{
+  "_note": "Six 16:9 (1920x1080, 30 fps) diagram scenes for M-Long #10 (brick pagodas, 2027-04-02). Renderer: scripts/mechanism/render_diagrams_brickpagodas.py is TODO - to be PRE-BUILT >=12 days ahead (by 2027-03-21) by a later manager review, not on the Friday. Pattern = render_diagrams_fcdrain.py (SVG -> cairosvg -> PNG frames -> ffmpeg, multiprocessing Pool, title_block/pill/brand helpers); reuse the tower-section and tube primitives of render_diagrams_yingxian.py / render_pagoda.py recoloured for brick. Palette: brick warm buff (#c9a878-ish) with thin mortar lines; cut faces darker brick; Iron Pagoda glaze brown (#6b4a2f-ish); Dingzhou shell off-white with brick cut faces; empty space dark; squeeze arrows green, pull arrows and cracks red; timber warm brown; labels white on dark. All towers are schematic silhouettes, tagged 'schematic - not to scale'. Numbers and wording on screen must match longform-script.md section 2 (B-rows) and appear only in the wording given there ('about', 'traditionally', ranges, 'legend', 'usually listed', 'sources differ'). No AI imagery; real photos (Wikimedia Commons files listed in longform-script.md section 0) only as chapter open/close beats, never inside a step. Nothing essential below y=920 (burned subtitles).",
+  "renderer": "scripts/mechanism/render_diagrams_brickpagodas.py",
+  "rendererStatus": "TODO",
+  "canvas": {"w": 1920, "h": 1080, "fps": 30, "essentialMaxY": 920},
+  "scenes": [
+    {"id": "S1-not-solid", "durationSec": 24, "view": "brick stack that slices open into four sections; reused as recap strip in the close", "steps": [
+      {"label": "plain solid brick stack; stamp 'Solid? Some are. Not these four.'", "ledger": ["B2"]},
+      {"label": "stack slices open into four small sections with labels 'empty tube' / 'tube that split' / 'pillar + stairs' / 'tower in a tower'", "ledger": ["B1", "B10", "B21", "B38", "B26"]},
+      {"label": "single brick: green squeeze arrows 'strong', red pull arrows 'weak'", "ledger": ["B5"]},
+      {"label": "timber tower outline, lightning, fades out: 'Kaifeng, 1044'; brick courses rise in its place; chips '+ fireproof' and '- heavy, brittle'", "ledger": ["B3", "B4", "B5", "B6"]},
+      {"label": "recap (close): four sections side by side, end tag 'Not solid. Shaped.'", "ledger": ["B10", "B16", "B31", "B38", "B26"]}
+    ]},
+    {"id": "S2-empty-tube", "durationSec": 26, "view": "Songyue plan (left) and section (right)", "steps": [
+      {"label": "12-sided ring draws side by side; chip 'Songyue Pagoda · trad. 523 · 12 sides'", "ledger": ["B7", "B9"]},
+      {"label": "ring thickness bracket 'walls ≈2.5 m'; width bracket '≈10.6 m'; centre goes dark: 'empty'", "ledger": ["B10", "B11"]},
+      {"label": "section rises with curved outline; height bracket '≈37–40 m (sources differ)'; human figure", "ledger": ["B12"]},
+      {"label": "inner outline changes from 12 sides (ground) to 8 sides (above); tag 'bricks bedded in clay'", "ledger": ["B13"]},
+      {"label": "green squeeze arrows run down inside the wall ring; tag 'schematic'", "ledger": ["B5"]},
+      {"label": "15 eaves light up; label '15 eaves ≠ 15 floors'", "ledger": ["B14"]}
+    ]},
+    {"id": "S3-corbelled-eaves", "durationSec": 24, "view": "close-up section of one eave", "steps": [
+      {"label": "long brick shelf without support cracks and falls; red pull arrow", "ledger": ["B5"]},
+      {"label": "brick courses slide out one at a time, each a little past the one below; label 'corbelling'; wall weight arrow pins the back", "ledger": ["B16"]},
+      {"label": "courses step back in above; the eave repeats up the tower", "ledger": ["B16"]},
+      {"label": "timber bracket set (long reach) beside a brick copy (short reach); label 'brick copies wood — but stays short'", "ledger": ["B17", "B18"]}
+    ]},
+    {"id": "S4-tube-that-split", "durationSec": 32, "view": "Small Wild Goose front elevation + ground section", "steps": [
+      {"label": "square plan chip '≈11 m a side · one wall · c. 707'; wooden floors slide in", "ledger": ["B15", "B19", "B20"]},
+      {"label": "windows light up in one vertical line; dashed 'weak line'", "ledger": ["B22"]},
+      {"label": "crack runs top to bottom through the windows; label '1487: split'", "ledger": ["B21"]},
+      {"label": "parchment card '1521: closed overnight?' stamped 'LEGEND'; then '1965: repairers still find a crack'", "ledger": ["B23", "B27"]},
+      {"label": "top two tiers fall; chips '15 → 13 tiers' and '≈45 m → ≈43 m'; tag 'usually blamed on 1556'", "ledger": ["B24"]},
+      {"label": "small shake-table model; first cracks at the openings; label 'model test: openings crack early'", "ledger": ["B28"]},
+      {"label": "rammed-earth bowl fades in under the tower; bracket '≈30 m out'; tag 'may help it survive'", "ledger": ["B29", "B30"]}
+    ]},
+    {"id": "S5-square-to-octagon", "durationSec": 22, "view": "two plans side by side", "steps": [
+      {"label": "square plan 'Tang: mostly square'; shaking arrows; four corners glow red", "ledger": ["B31", "B32"]},
+      {"label": "corners open out into an octagon 'Song: 6 and 8 sides'; glow spreads thin; tag 'usual explanation'", "ledger": ["B31", "B32"]},
+      {"label": "view cones: 4 directions → 8 directions", "ledger": ["B33"]}
+    ]},
+    {"id": "S6-pillar-and-double-tower", "durationSec": 46, "view": "part a: Iron Pagoda cutaway; part b: Dingzhou section", "steps": [
+      {"label": "a1: octagonal glazed tower; chips 'dated 1049' · '13 storeys · ≈55 m' · 'glazed brick, not iron'", "ledger": ["B34", "B35", "B36"]},
+      {"label": "a2: tray of brick shapes, counter to 28; label '28 standard shapes'; two bricks click together", "ledger": ["B37"]},
+      {"label": "a3: central pillar appears; stair ribbon winds round it, counter to 168; contact points flash on pillar and outer wall; label 'stairs tie core to shell'", "ledger": ["B38", "B39"]},
+      {"label": "a4: ground line rises over the base; label 'base buried by river silt'", "ledger": ["B40"]},
+      {"label": "b1: outer octagonal shell; chips '1001–1055' · '11 storeys · ≈84 m' · 'usually listed as China's tallest surviving ancient pagoda'", "ledger": ["B25", "B41", "B42"]},
+      {"label": "b2: shell turns transparent; second tower inside; corridor ring on each level; label 'tower in a tower'", "ledger": ["B26", "B44"]},
+      {"label": "b3: stairs cut up through the core; brick brackets on corridor ceilings; brown timber lines inside the wall", "ledger": ["B45", "B46", "B50"]},
+      {"label": "b4: '1884': north-east quarter of the shell falls, core stays drawn; tag 'trigger: sources disagree'", "ledger": ["B47", "B48"]},
+      {"label": "b5: shell rebuilt; label 'repair from 1988 · ≈15 years'", "ledger": ["B49"]}
+    ]}
+  ]
+}

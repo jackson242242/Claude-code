@@ -5423,6 +5423,81 @@
    "hook": "You'd think it's one solid cliff. Its 7 m ears have wooden cores.",
    "angle": "Brief #3: ears with wooden cores, curls as fitted stone blocks. Ledger ids in the brief; only rows with 2 sources.",
    "status": "hold-until-2027-05-01"
+  },
+  {
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Songyue Pagoda, Dengfeng, Henan",
+   "footage": "M lane: code-drawn SVG animation + Wikimedia Commons stills whose title names the site AND that visibly show it (list in child-shorts.md; Pexels has none); no BY-SA, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "series": "How Ancient China Built It",
+   "priority": 3,
+   "verify": {
+    "verdict": "ledger in plans/mechanism/brick-pagodas/longform-script.md (51 rows, 2+ sources each)",
+    "at": "2026-12-27"
+   },
+   "whyNow": "child Short of M-Long #10 (2027-04-02)",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly manager 2026-12-27",
+   "hookType": "MISCONCEPTION",
+   "renderer": "TODO (scene parts of plans/mechanism/brick-pagodas/scenes.json)",
+   "sources": [],
+   "id": "arch-M-32",
+   "title": "This 1,500-Year-Old Brick Tower Is an Empty Tube",
+   "hook": "You'd think it's solid. Its 2.5 m walls wrap an empty tube.",
+   "angle": "Brief #1 in plans/mechanism/brick-pagodas/child-shorts.md: thick ring keeps the brick squeezed (B11, B10, B5, B7, B8, B14).",
+   "status": "hold-until-2027-05-08"
+  },
+  {
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Kaiyuan Temple (Liaodi) Pagoda, Dingzhou, Hebei",
+   "footage": "M lane: code-drawn SVG animation + Wikimedia Commons stills whose title names the site AND that visibly show it (list in child-shorts.md; Pexels has none); no BY-SA, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "series": "How Ancient China Built It",
+   "priority": 3,
+   "verify": {
+    "verdict": "ledger in plans/mechanism/brick-pagodas/longform-script.md (51 rows, 2+ sources each)",
+    "at": "2026-12-27"
+   },
+   "whyNow": "child Short of M-Long #10 (2027-04-02)",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly manager 2026-12-27",
+   "hookType": "MISCONCEPTION",
+   "renderer": "TODO (scene parts of plans/mechanism/brick-pagodas/scenes.json)",
+   "sources": [],
+   "id": "arch-M-33",
+   "title": "China's 84 m Brick Pagoda Is Really Two Towers",
+   "hook": "You'd think it's one tower. This 84 m pagoda is two.",
+   "angle": "Brief #2 in plans/mechanism/brick-pagodas/child-shorts.md: shell, corridor, core stairs (B25, B26, B44, B45, B47, B48).",
+   "status": "hold-until-2027-05-15"
+  },
+  {
+   "pillar": "china-architecture",
+   "format": "short",
+   "fmt": "M",
+   "archType": "mechanism",
+   "site": "Iron Pagoda, Kaifeng, Henan",
+   "footage": "M lane: code-drawn SVG animation + Wikimedia Commons stills whose title names the site AND that visibly show it (list in child-shorts.md; Pexels has none); no BY-SA, no AI imagery; bed from vault (containsSyntheticMedia true)",
+   "series": "How Ancient China Built It",
+   "priority": 3,
+   "verify": {
+    "verdict": "ledger in plans/mechanism/brick-pagodas/longform-script.md (51 rows, 2+ sources each)",
+    "at": "2026-12-27"
+   },
+   "whyNow": "child Short of M-Long #10 (2027-04-02)",
+   "addedAt": "2026-12-27",
+   "addedBy": "weekly manager 2026-12-27",
+   "hookType": "MISCONCEPTION",
+   "renderer": "TODO (scene parts of plans/mechanism/brick-pagodas/scenes.json)",
+   "sources": [],
+   "id": "arch-M-34",
+   "title": "These 168 Steps Help Hold a Pagoda Together",
+   "hook": "You'd think they're just stairs. These 168 steps tie the tower together.",
+   "angle": "Brief #3 in plans/mechanism/brick-pagodas/child-shorts.md: stairs bind pillar to wall (B39, B38, B34, B40); B38 is medium-high, re-check before render.",
+   "status": "hold-until-2027-05-22"
   }
  ]
 }

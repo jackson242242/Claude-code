@@ -789,6 +789,10 @@ published today` and stop. (Protects against manual "Run now" double-posting.)
    the claim in RUNLOG. A claim without a videoId is not taken: produce that slot
    (an F1 recut per §0c.6). 实拍永远优先于库存快剪 (see
    `automation/youtube/REAL-FOOTAGE.md`). Missing file or no entry for today = no claims.
+   **NAMED LANDMARK = LOOK AT IT (weekly review 2026-12-27):** a slug that names a town or site is
+   necessary, not sufficient. When the Short is about ONE landmark, open every clip and confirm the
+   landmark itself is in frame (11-15 and 12-08 Leshan Shorts used "Leshan" slugs that show other,
+   smaller Buddhas, never the 71 m one). Not visible -> swap the clip, or label it generically.
    **FOOTAGE-FIRST GATE (owner 2026-08-14, HARD — after 洪崖洞 takedown: subs
    claimed "this building" over generic city b-roll):** BEFORE committing to any
    site-specific topic, actually search Pexels (+Pixabay if keyed) for the site
@@ -1038,7 +1042,7 @@ For each slot, work in `automation/youtube/runs/<YYYY-MM-DD>-<slot>/`:
 
 ## 4L. LONGFORM DAY — EVERY Friday from 2026-11-06: search guide (G) and mechanism explainer (M-Long) ALTERNATE (ROAD-TO-1M 2026-10-23)
 **FRIDAY CHECK, FIRST (weekly review 2026-12-13): before deciding "no longform today", read config `longform.mLongFridays`. If today's date is in that list, today IS an M-Long day, whatever the G-Friday list below says. On 12-11 the routine checked only the G list ("not in 10-23/11-06/11-20/12-04") and M-Long #2 was silently skipped. Log `L: M-Long due (mLongFridays)` or `L: not due (not in mLongFridays)`.**
-**M-Long Fridays: 11-13, 12-18 (FC drainage, make-up for the missed 12-11), 12-25, 01-08, 01-22, 02-05, 02-19, 03-05, 03-19 (#9 Leshan Giant Buddha) …** (weekly review 2026-11-29: #2 slipped 11-27 → 12-11; 2026-12-13: missed again → 12-18; config `longform.mLongFridays` is authoritative) — a 10-14 min narrated
+**M-Long Fridays: 11-13, 12-18 (FC drainage, make-up for the missed 12-11), 12-25, 01-08, 01-22, 02-05, 02-19, 03-05, 03-19 (#9 Leshan Giant Buddha), 04-02 (#10 brick pagodas) …** (weekly review 2026-11-29: #2 slipped 11-27 → 12-11; 2026-12-13: missed again → 12-18; config `longform.mLongFridays` is authoritative) — a 10-14 min narrated
 "How Ancient China Built It" explainer built from the text assets the Sunday manager
 session committed to `plans/mechanism/<topic>/` (script with ≥20-claim fact ledger,
 scene JSONs / renderer, thumbnail spec, 3 child-Short briefs). The Friday run renders
