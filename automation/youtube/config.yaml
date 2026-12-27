@@ -267,6 +267,10 @@ roadTo1m:
     evidence: "M-Shorts since reach recovered (11-13..12-19), 72h: MISCONCEPTION 141/1/57/113 (median 85, n=4) vs INSIDER 56/58 (57) vs STAKES 0/20 (+12-19 STAKES 35 @1d vs same-day F4 ~100). Channel hook ledger 30 d: MISCONCEPTION x4.33 (n=16) best, STAKES x0.54 worst. Small n - this is a test, not a finding."
     judge: "2027-01-24 review: 4 M samples (12-26, 01-02, 01-09, 01-16). Keep if their 72h median >= 85 or the same-day M/F4 paired ratio median >= 1.0; else revert to the seed's original hook types (kept in each seed's note)."
     rollback: "if the clean all-format 72h median falls >=30% two weeks running vs 12-13..12-17 (~70) - only 1 of 28 weekly Shorts changes, so look for another cause first."
+  mHookShift20261227:             # weekly review 2026-12-27 = schedule correction, NO new variable this week (the owner's series test 12-24..01-06 is the variable)
+    rule: "the owner's series test pauses the Saturday M-Short through 2027-01-06, so arch-M-14 did not ship on 12-26. The MISCONCEPTION-hook test (mShortHook20261220) restarts on the first Saturday after the pause: 01-09 arch-M-14, 01-16 arch-M-15, 01-23 arch-M-16, 01-30 next eligible seed. If owner-decisions.md extends the series test, shift by the same number of weeks; never run M inside the series test."
+    judge: "2027-02-07 review (was 01-24), same keep/revert rule."
+    seriesTest: "judged by owner-decisions.md section 1 on 2027-01-08 (>=10 aged videos per series; a new series must also reach a 48h median of 82). The weekly manager reports it and changes nothing in slots a-d before that."
   explore:                        # owner 2026-11-05; playbook section 0f
     enabled: true
     slot: b

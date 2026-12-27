@@ -1,8 +1,7 @@
 # M-Long #4 — "A River Split by a Fish Mouth: How Dujiangyan Has Worked for 2,000+ Years — With No Dam" (subject 4 of roadTo1m.subjectOrder)
 
-Written by the weekly manager session 2026-11-15. TEXT ONLY — the Friday routine renders, narrates (Rachel if credits → OpenAI marin → captions-only), assembles per `../yingxian/longform-assemble.sh`, uploads 15:00Z. Target 10–11 min (~1,550 narrated words at 150 wpm). Slot: M-Long Friday **2026-12-25** (11-27 = FC drainage, 12-11 = Great Wall; both already in the repo). Title (≤95 chars incl. suffix): "This River Has Been Split in Two for 2,000 Years — Without a Dam | China Travel Expert".
+Written by the weekly manager session 2026-11-15. TEXT ONLY — the Friday routine renders, narrates (Rachel if credits → OpenAI marin → captions-only), assembles per `../yingxian/longform-assemble.sh`, uploads 15:00Z. Target 10–11 min (~1,550 narrated words at 150 wpm). Slot: M-Long Friday **2027-01-08** (config `longform.mLongFridays`; renderer `scripts/mechanism/render_diagrams_dujiangyan.py` DONE 2026-12-27). Title (≤95 chars incl. suffix): "This River Has Been Split in Two for 2,000 Years — Without a Dam | China Travel Expert".
 Voice disclosure "AI narration"; bed from the vault → containsSyntheticMedia=true (never write "no AI label").
-Note 12-25 is Christmas Day: if the Friday routine sees the 14-day G/M-Long views below 30, it may publish 12-24 15:00Z instead — the slot change is a routine call, not a new variable.
 
 ## 0. Honesty notes (read first)
 - **Date:** say "built around 256 BC" / "in the third century BC". Sources give 256–251 BC; never "exactly 2,280 years".
@@ -33,13 +32,13 @@ ON-SCREEN: "Min River → Chengdu Plain" · "Li Bing, Qin governor of Shu". (D3,
 
 ### 2:00 CH2 — PIECE 1: THE FISH MOUTH (2:00–4:10)
 CUE: S2 plan view: levee head splits the flow; inner (narrow, deep) vs outer (wide, shallow); split numbers fade in by season.
-VO: "Piece one sits right in the middle of the river: the Fish Mouth, a levee whose pointed head splits the Min into two channels. The inner river is narrow and deep; it feeds irrigation. The outer river is wide and shallow; it carries floods away. In the dry season, when the water is low, the deep inner channel takes roughly sixty percent. In flood, the wide outer channel takes the bigger share, and the inner river drops to about forty. Locals call it the four-six split. Nobody turns a valve. The shape does it."
-ON-SCREEN: "Inner: narrow & deep · Outer: wide & shallow" · "Dry ≈ 60% inner · Flood ≈ 40% inner". (D6–D9)
+VO: "Piece one sits right in the middle of the river: the Fish Mouth, a levee whose pointed head splits the Min into two channels. The inner river is narrow and deep; it feeds irrigation. The outer river is wide and shallow; it carries floods away. In the dry season, when the water is low, the deep inner channel takes roughly sixty percent. In flood, the wide outer channel takes the bigger share, and the inner river drops to about forty. Nobody turns a valve. The shape does it."
+ON-SCREEN: "Inner: narrow & deep · Outer: wide & shallow" · "Dry ≈ 60% inner · Flood ≈ 40% inner". (D6–D8)
 
 ### 4:10 CH3 — PIECE 2: THE FLYING SAND WEIR (4:10–5:50)
 CUE: S3 plan + side section: inner river overtops a low weir; sand and stones spill sideways into the outer river.
-VO: "Piece two is a safety valve. About seven hundred metres downstream, the inner river runs past a low spillway called Feishayan — the Flying Sand Weir. When the inner river gets too high, the excess pours over it, back into the outer river. And it takes sand and stones with it, so the irrigation channel doesn't choke. It's low on purpose: low enough to spill floods, high enough to keep water in during the dry season."
-ON-SCREEN: "Feishayan ≈ 710 m downstream" · "Spills floods + sediment → outer river". (D10, D11)
+VO: "Piece two is a safety valve. Farther downstream, the inner river runs past a low spillway called Feishayan — the Flying Sand Weir. When the inner river gets too high, the excess pours over it, back into the outer river. And it takes sand and stones with it, so the irrigation channel doesn't choke. It's low on purpose: low enough to spill floods, high enough to keep water in during the dry season."
+ON-SCREEN: "Feishayan — Flying Sand Weir" · "Spills floods + sediment → outer river". (D10)
 
 ### 5:50 CH4 — PIECE 3: THE BOTTLE NECK (5:50–7:30)
 CUE: S4 plan view: channel cut through rock; narrow 20 m throat; flood arrows bounce back.
@@ -75,7 +74,7 @@ Description credits: ledger sources (links); diagrams code-drawn; narration AI; 
 | D8 | Roughly 60% to the inner river in the dry season, ~40% in flood | sixthtone.com/news/1008097 | theworldofchinese.com/2020/07/flood-defense-in-ancient-times/ | medium-high (say "roughly") |
 | D9 | Called the "four-six split" (四六分水) | theworldofchinese.com (same) | buzzsprout.com/1234292/episodes/18131840 (RE-CHECK Friday; else drop the name) | medium |
 | D10 | Feishayan (Flying Sand Weir) spills excess water and sand/stones from inner to outer river | en.wikipedia.org/wiki/Dujiangyan | mdpi.com/2071-1050/12/6/2431 | high |
-| D11 | Feishayan ≈ 710 m downstream of the Fish Mouth | environmentalchina.history.lmu.build/…/dujiangyan-irrigation-system/ | RE-FIND Friday (chinadiscovery.com/sichuan/dujiangyan/dujiangyan-irrigation-system.html) | medium → "about 700 m" or drop |
+| D11 | Feishayan ≈ 710 m downstream of the Fish Mouth | environmentalchina.history.lmu.build/…/dujiangyan-irrigation-system/ | searched 2026-12-27: no second source found | **DROPPED: do not say or show "700 m" / "710 m"** |
 | D12 | Baopingkou cut through Mount Yulei, channel ~20 m wide | en.wikipedia.org/wiki/Dujiangyan | au.trip.com/travel-guide/attraction/dujiangyan/baopingkou-13754207 | high (width only) |
 | D13 | Rock cut by heating with fire and cooling with water; ~8 years of work | news.cgtn.com/news/2025-09-30/…Baopingkou… (fire and water) | en.wikipedia.org/wiki/Dujiangyan (eight years) | medium (say "according to tradition", "reportedly") |
 | D14 | Bottle Neck's narrow entrance works as a check gate on the inflow | en.wikipedia.org/wiki/Dujiangyan | unda.co.uk/news/dujiangyan-irrigation-system/ | high |
@@ -86,7 +85,7 @@ Description credits: ledger sources (links); diagrams code-drawn; narration AI; 
 | D19 | Eastern Han stone statue of Li Bing used as a water gauge; recovered from the river 1974; now at Erwang/Fulong area | en.wikipedia.org/wiki/Dujiangyan | chinadaily.com.cn/a/201812/17/WS5c174d0ba3107d4c3a0013f5.html | high (gauge rule "shoulders/calves" = Wikipedia only → "according to records") |
 | D20 | Irrigates ~668,700 ha (≈680,000 per BJ Review) | en.wikipedia.org/wiki/Dujiangyan | iaeg.info/wp-content/uploads/2021/04/IAEG-Feild-Trip-No.1.pdf | high ("around 670,000 ha") |
 | D21 | UNESCO World Heritage 2000, with Mount Qingcheng (ref 1001) | en.wikipedia.org/wiki/Dujiangyan | whc.unesco.org/document/151499 | high |
-| D22 | ICID World Heritage Irrigation Structure, 2018 | mdpi.com/2071-1050/12/6/2431 | eprints.whiterose.ac.uk/159659/1/sustainability-12-02431.pdf (same paper, author copy) → RE-FIND an ICID page Friday | medium (2nd source is the same paper — Friday MUST add icid-ciid.org or drop) |
+| D22 | ICID World Heritage Irrigation Structure, 2018 | mdpi.com/2071-1050/12/6/2431 | chinadaily.com.cn/a/201808/14/WS5b722d79a310add14f385949.html + xinhuanet.com/english/2018-08/15/c_137392589_2.htm (re-sourced 2026-12-27) | high |
 | D23 | 2008 Wenchuan earthquake cracked the Fish Mouth; system kept working, repaired | en.wikipedia.org/wiki/Dujiangyan | chinadaily.com.cn/video/2009-05/13/content_7774167.htm | high |
 | D24 | Flying Sand Weir now reinforced concrete | en.wikipedia.org/wiki/Dujiangyan | live2makan.com (same) | medium-high |
 

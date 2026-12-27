@@ -4901,7 +4901,7 @@
    "whyNow": "child Short of M-Long #4",
    "addedAt": "2026-11-15",
    "addedBy": "weekly manager 2026-11-15",
-   "status": "hold-until-2026-12-26",
+   "status": "hold-until-2027-01-09",
    "id": "arch-M-14",
    "title": "No Dam Across This River — for 2,000 Years",
    "hookType": "MISCONCEPTION",
@@ -4909,7 +4909,7 @@
    "angle": "Child #1 of M-Long #4 (Dujiangyan, 2026-12-25 + 7 days). Brief #1 in plans/mechanism/dujiangyan/child-shorts.md; ledger D1,D2,D6-D8 ('roughly 60/40').",
    "renderer": "DONE 2026-12-20: python3 -I scripts/mechanism/render_dujiangyan_split.py <outdir> -> dujiangyan_split_1080x1920.mp4 (30 s; ~25 s render; content faded by 27 s for the real close; nothing below y=1260, numpy-checked every 5th frame; CJK font auto-picks Noto CJK or WenQuanYi). Steps (plan view): hook card -> Min River, ghost dam crossed out 'no dam across the river' (D2) -> Fish Mouth levee splits it (D6) -> inner narrow/deep -> irrigation, outer wide/shallow -> floods & sand (D7) -> share bar 'roughly' dry inner ≈60% / flood inner ≈40% (D8) -> date card Li Bing, Qin governor of Shu, around 256 BC, still watering the Chengdu Plain (D1,D3,D4,D5) -> sources card. D9 'four-six split' name and D11 distances NOT used.",
    "sources": [],
-   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08) | weekly review 2026-12-20: released for the Sat 2026-12-26 M slot (no other eligible M seed; renderer DONE). Close on a slug-named Dujiangyan photo/clip only, else map-format card. CTA to M-Long #4 only after it publishes 2027-01-08; before that the channel CTA."
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08) | weekly review 2026-12-20: released for the Sat 2026-12-26 M slot (no other eligible M seed; renderer DONE). Close on a slug-named Dujiangyan photo/clip only, else map-format card. CTA to M-Long #4 only after it publishes 2027-01-08; before that the channel CTA. | weekly review 2026-12-27: not shipped 12-26 (owner's series test pauses M to 01-06) -> Sat 2027-01-09; parent M-Long #4 publishes 01-08, so its CTA may be used."
   },
   {
    "pillar": "china-architecture",
@@ -4927,15 +4927,15 @@
    "whyNow": "child Short of M-Long #4",
    "addedAt": "2026-11-15",
    "addedBy": "weekly manager 2026-11-15",
-   "status": "hold-until-2027-01-08",
+   "status": "hold-until-2027-01-16",
    "id": "arch-M-15",
    "title": "You'd Think a Flood Wall Should Be Tall — This One Is Kept Low",
    "hookType": "MISCONCEPTION",
    "hook": "You'd think a flood wall should be tall. This one is kept low on purpose — for 2,000 years.",
    "angle": "Child #2 of M-Long #4. Brief #2 in child-shorts.md; ledger D10,D17,D18,D24 (say 'now concrete').",
-   "renderer": "TODO (scene parts of plans/mechanism/dujiangyan/scenes.json; copy render_fc_slope.py water helpers)",
+   "renderer": "DONE 2026-12-27: python3 -I scripts/mechanism/render_dujiangyan_weir.py <outdir> -> dujiangyan_weir_1080x1920.mp4 (30 s; ~25 s render; content faded by 27 s for the real close; nothing below y=1260, checked). Steps (side section): tall-wall instinct crossed out -> low crest keeps normal water in -> flood spills water, sand and stones to the outer river (D10) -> yearly dig, 'keep the weir low' (D17,D18) -> around 256 BC, still working, weir now concrete (D1,D4,D24).",
    "sources": [],
-   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08) | weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was INSIDER 'This Low Wall Is a 2,000-Year-Old Flood Valve'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08) | weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was INSIDER 'This Low Wall Is a 2,000-Year-Old Flood Valve'; facts/ledger rows unchanged — re-check the hook against the ledger before render | weekly review 2026-12-27: renderer DONE; Sat 2027-01-16 M slot."
   },
   {
    "pillar": "china-architecture",
@@ -4953,7 +4953,7 @@
    "whyNow": "child Short of M-Long #4",
    "addedAt": "2026-11-15",
    "addedBy": "weekly manager 2026-11-15",
-   "status": "hold-until-2027-01-08",
+   "status": "hold-until-2027-01-23",
    "id": "arch-M-16",
    "title": "No Explosives: How a 20 m Gap Was Cut Through a Mountain",
    "hookType": "MISCONCEPTION",
@@ -4961,7 +4961,7 @@
    "angle": "Child #3 of M-Long #4. Brief #3 in child-shorts.md; ledger D12-D14 ('according to tradition', 'reportedly about eight years').",
    "renderer": "TODO (scene parts of plans/mechanism/dujiangyan/scenes.json; copy render_fc_slope.py water helpers)",
    "sources": [],
-   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08) | weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was STAKES 'A 20 m Gap Cut Through a Mountain — With Fire and Water?'; facts/ledger rows unchanged — re-check the hook against the ledger before render"
+   "note": "weekly review 2026-11-29: M-Long schedule +2 weeks (parent episode now 2027-01-08) | weekly review 2026-12-20: M-Short hook rule = MISCONCEPTION only (config roadTo1m.mShortHook20261220); was STAKES 'A 20 m Gap Cut Through a Mountain — With Fire and Water?'; facts/ledger rows unchanged — re-check the hook against the ledger before render | weekly review 2026-12-27: Sat 2027-01-23 M slot; renderer still TODO (due by the 01-17 review)."
   },
   {
    "pillar": "china-architecture",

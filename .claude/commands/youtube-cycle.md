@@ -289,7 +289,9 @@ The rules below still govern HOW the weekly M is made.
 **M-SHORT HOOK = MISCONCEPTION (weekly manager 2026-12-20; config roadTo1m.mShortHook20261220):** from
 Sat 2026-12-26 the weekly M-Short always ships hookType MISCONCEPTION — a common belief on the hook card,
 then the mechanism that overturns it, one ledger number inside the hook. Use the seed's (re-hooked) `hook`;
-never STAKES/INSIDER/DEBATE for M. Log `hook:MISCONCEPTION (M rule 12-20)`. Judged 2027-01-24 after 4 samples.
+never STAKES/INSIDER/DEBATE for M. Log `hook:MISCONCEPTION (M rule 12-20)`. **2026-12-27: M is paused during the owner's
+series test (to 01-06); first sample = Sat 2027-01-09 (arch-M-14), then 01-16 (arch-M-15), 01-23, 01-30;
+judged 2027-02-07. A series-test extension shifts these dates (config roadTo1m.mHookShift20261227).**
 12-26 = `arch-M-14` (Dujiangyan, released early; renderer `render_dujiangyan_split.py` DONE).
 **M lane rules:** (before 2026-11-22: took the X slot on Mon/Tue/Fri/Sat; now Saturday slot a only — see above). Seeds: queue `arch-M-*` (each names its
 renderer or scene JSON; a seed without a renderer yet = write one from `render_pagoda.py`

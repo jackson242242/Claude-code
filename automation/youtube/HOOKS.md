@@ -108,39 +108,43 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 
 
 <!-- AUTO:BEGIN — rewritten by scripts/hook-ledger.mjs, do not hand-edit below -->
-## 📊 实测排行（2026-12-26，近 30 天、满 3 天的 112 条；baseline 中位数 61 播放）
+## 📊 实测排行（2026-12-27，近 30 天、满 3 天的 113 条；baseline 中位数 61 播放）
 
 | 钩子类型 | 讨论型? | 条数 | 均播放 | 相对基准 | 点赞率 | 评论 | 评/千播 |
 |---|---|---|---|---|---|---|---|
-| MISCONCEPTION | ✅ | 14 | 338 | ×5.54 | 0.49% | 1 | 0.21 |
+| MISCONCEPTION | ✅ | 13 | 361 | ×5.91 | 0.49% | 1 | 0.21 |
 | DEBATE | ✅ | 1 ⚠️样本不足 | 149 | ×2.44 | 0% | 0 | 0 |
-| PLAIN-FACT | ❌ 数字锚而已 | 56 | 121 | ×1.99 | 0.96% | 0 | 0 |
-| CHOICE | ✅ | 20 | 106 | ×1.74 | 0.94% | 0 | 0 |
-| INSIDER | ✅ | 4 | 81 | ×1.32 | 3.11% | 0 | 0 |
-| SPECTACLE-FACT | ❌ 数字锚而已 | 10 | 74 | ×1.21 | 0.41% | 0 | 0 |
-| STAKES | ✅ | 6 | 34 | ×0.56 | 0.49% | 0 | 0 |
+| SPECTACLE-FACT | ❌ 数字锚而已 | 13 | 143 | ×2.35 | 0.75% | 1 | 0.54 |
+| PLAIN-FACT | ❌ 数字锚而已 | 57 | 111 | ×1.82 | 0.99% | 0 | 0 |
+| CHOICE | ✅ | 19 | 107 | ×1.75 | 0.99% | 0 | 0 |
+| INSIDER | ✅ | 3 | 90 | ×1.48 | 3.33% | 0 | 0 |
+| STAKES | ✅ | 6 | 35 | ×0.57 | 0.48% | 0 | 0 |
 | PRICE-SHOCK | ✅ | 1 ⚠️样本不足 | 9 | ×0.15 | 0% | 0 | 0 |
 
 **今日三槽依次用（a / c / d）**：MISCONCEPTION / CHOICE / INSIDER
 **已验证（≥3 条且 ≥×1.0）**：MISCONCEPTION / CHOICE / INSIDER
 **补样本（<3 条，必须排进去才学得到）**：DEBATE(1) / PRICE-SHOCK(1)
 **避免**：SPECTACLE-FACT / PLAIN-FACT 永远不是钩子类型（数字只能放进讨论型钩子里）；讨论型里已证实偏弱：STAKES
-**非讨论型配额**：近 7 天已用 24/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 5/29 — **超额，本周剩余全部讨论型**
+**非讨论型配额**：近 7 天已用 25/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 4/29 — **超额，本周剩余全部讨论型**
 
 ## 📒 近期逐条账本（新→旧）
 
 | 日期 | 播放 | ×基准 | 赞 | 评 | 类型 | 钩子原文 |
 |---|---|---|---|---|---|---|
-| 2026-12-25d | 21 | ×0.34 | 0 | 0 | SPECTACLE-FACT | 3.4 Million Chase 35,700 Jobs — China's Toughest Exam |
-| 2026-12-25c | 30 | ×0.49 | 0 | 0 | PLAIN-FACT | This is not CGI. It is Zhangye, in northwest China. 这不是特效，这是中国西北 |
-| 2026-12-25b | 71 | ×1.16 | 0 | 0 | SPECTACLE-FACT | MSG Isn't Bad for You — One 1968 Letter Started the Scare |
-| 2026-12-25a | 83 | ×1.36 | 0 | 0 | PLAIN-FACT | You're on the World's Last All-Double-Decker Tram |
-| 2026-12-24d | 929 | ×15.23 | 9 | 0 | SPECTACLE-FACT | 125 Million Chinese Live Alone — So Hotpot Now Comes With a Seat |
-| 2026-12-24c | 31 | ×0.51 | 0 | 0 | PLAIN-FACT | This Is Not CGI: Bolivia's Salt Flat Becomes the World's Largest |
-| 2026-12-24b | 109 | ×1.79 | 1 | 0 | SPECTACLE-FACT | China Runs 7.45 Million Delivery Riders — One Trip Feeds a Whole |
-| 2026-12-24a | 61 | ×1.00 | 0 | 0 | PLAIN-FACT | Nanjing's Green Tunnels Weren't Planted for Beauty — but a Funer |
-| 2026-12-24x | 46 | ×0.75 | 0 | 0 | SPECTACLE-FACT | China vs America: Two Trains Leave at 9 A.M. Who Gets Further? |
-| 2026-12-23d | 34 | ×0.56 | 0 | 0 | PLAIN-FACT | Here's a number that's hard to picture. |
+| 2026-12-26d | 12 | ×0.20 | 0 | 0 | SPECTACLE-FACT | 310 Million Chinese Are Over 60 — and Fighting to Get Back to Sc |
+| 2026-12-26c | 77 | ×1.26 | 0 | 0 | PLAIN-FACT | This Is Not CGI — Pamukkale, Turkey's White Stone Terraces |
+| 2026-12-26b | 5 | ×0.08 | 0 | 0 | PLAIN-FACT | How a Paper QR Code Replaced the Wallet in China |
+| 2026-12-26a | 67 | ×1.10 | 5 | 0 | SPECTACLE-FACT | Drifting Through Nanxun — China's 800-Year-Old Silk Water Town |
+| 2026-12-25d | 31 | ×0.51 | 0 | 0 | SPECTACLE-FACT | 3.4 Million Chase 35,700 Jobs — China's Toughest Exam |
+| 2026-12-25c | 39 | ×0.64 | 0 | 0 | PLAIN-FACT | This is not CGI. It is Zhangye, in northwest China. 这不是特效，这是中国西北 |
+| 2026-12-25b | 118 | ×1.93 | 0 | 0 | SPECTACLE-FACT | MSG Isn't Bad for You — One 1968 Letter Started the Scare |
+| 2026-12-25a | 82 | ×1.34 | 0 | 0 | PLAIN-FACT | You're on the World's Last All-Double-Decker Tram |
+| 2026-12-24d | 943 | ×15.46 | 10 | 1 | SPECTACLE-FACT | 125 Million Chinese Live Alone — So Hotpot Now Comes With a Seat |
+| 2026-12-24c | 38 | ×0.62 | 0 | 0 | PLAIN-FACT | This Is Not CGI: Bolivia's Salt Flat Becomes the World's Largest |
+| 2026-12-24b | 127 | ×2.08 | 1 | 0 | SPECTACLE-FACT | China Runs 7.45 Million Delivery Riders — One Trip Feeds a Whole |
+| 2026-12-24a | 65 | ×1.07 | 0 | 0 | PLAIN-FACT | Nanjing's Green Tunnels Weren't Planted for Beauty — but a Funer |
+| 2026-12-24x | 52 | ×0.85 | 0 | 0 | SPECTACLE-FACT | China vs America: Two Trains Leave at 9 A.M. Who Gets Further? |
+| 2026-12-23d | 33 | ×0.54 | 0 | 0 | PLAIN-FACT | Here's a number that's hard to picture. |
 | 2026-12-23c | 71 | ×1.16 | 0 | 0 | CHOICE | China travel's big question: "city, or not city?" These stone to |
 | 2026-12-23b | 35 | ×0.57 | 0 | 0 | SPECTACLE-FACT | You heard the Yangtze lost its river dolphin. True — but one cet |
 | 2026-12-23a | 63 | ×1.03 | 1 | 0 | SPECTACLE-FACT | You read a pagoda's size off its roofs. This one stacks 15 — tha |
@@ -152,11 +156,11 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 | 2026-12-21c | 55 | ×0.90 | 0 | 0 | SPECTACLE-FACT | These little dumplings hide hot soup inside. The famous ones are |
 | 2026-12-21b | 60 | ×0.98 | 0 | 0 | MISCONCEPTION | You think alligators are an American animal. There are only two  |
 | 2026-12-21a | 95 | ×1.56 | 0 | 0 | PLAIN-FACT | You picture the Great Wall as one wall. It isn't — it's thousand |
-| 2026-12-20d | 7 | ×0.11 | 0 | 0 | STAKES | A Chinese game you've probably never played — yet it holds a wor |
+| 2026-12-20d | 8 | ×0.13 | 0 | 0 | STAKES | A Chinese game you've probably never played — yet it holds a wor |
 | 2026-12-20c | 48 | ×0.79 | 0 | 0 | CHOICE | Thread-thin, or belt-wide? One Lanzhou beef-noodle bowl — eight  |
-| 2026-12-20b | 551 | ×9.03 | 3 | 0 | PLAIN-FACT | Picture China and you picture wild tigers. Its own tiger may alr |
+| 2026-12-20b | 553 | ×9.07 | 3 | 0 | PLAIN-FACT | Picture China and you picture wild tigers. Its own tiger may alr |
 | 2026-12-20a | 128 | ×2.10 | 1 | 0 | PLAIN-FACT | You picture a pagoda — you picture China. But this shape isn't o |
-| 2026-12-19d | 31 | ×0.51 | 0 | 0 | SPECTACLE-FACT | A choice that barely existed 20 years ago. |
+| 2026-12-19d | 32 | ×0.52 | 0 | 0 | SPECTACLE-FACT | A choice that barely existed 20 years ago. |
 | 2026-12-19c | 320 | ×5.25 | 3 | 0 | PLAIN-FACT | You order "Peking duck" in Beijing — but Beijing may not have in |
 | 2026-12-19b | 78 | ×1.28 | 0 | 0 | PLAIN-FACT | You'd guess the oldest flutes were crude bone whistles — barely  |
 | 2026-12-19a | 43 | ×0.70 | 1 | 0 | STAKES | You picture the Great Wall climbing dry mountains — one stretch  |
@@ -164,11 +168,7 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 | 2026-12-18c | 756 | ×12.39 | 1 | 0 | MISCONCEPTION | You think a "century egg" is a hundred years old. It's ready in  |
 | 2026-12-18b | 69 | ×1.13 | 0 | 0 | MISCONCEPTION | You think China's animals all survived in China. This deer went  |
 | 2026-12-18a | 171 | ×2.80 | 1 | 0 | SPECTACLE-FACT | The West built to last in stone. China's greatest halls are wood |
-| 2026-12-17d | 35 | ×0.57 | 0 | 0 | CHOICE | A question absurd in China 20 years ago: Coffee, or tea? |
+| 2026-12-17d | 36 | ×0.59 | 0 | 0 | CHOICE | A question absurd in China 20 years ago: Coffee, or tea? |
 | 2026-12-17c | 80 | ×1.31 | 0 | 0 | PLAIN-FACT | You call Sichuan food "spicy" and brace for chili heat. Half of  |
 | 2026-12-17b | 61 | ×1.00 | 0 | 0 | PLAIN-FACT | You picture the Silk Road as camels in the desert. Its biggest h |
-| 2026-12-17a | 186 | ×3.05 | 4 | 0 | PLAIN-FACT | Count the little beasts on a Chinese palace roof. Only one hall  |
-| 2026-12-16d | 19 | ×0.31 | 0 | 0 | PLAIN-FACT | Order a hot meal in China — it can reach your door in about half |
-| 2026-12-16c | 1014 | ×16.62 | 1 | 0 | MISCONCEPTION | You think "Chinese food" is one thing. It's actually eight. |
-| 2026-12-16b | 9 | ×0.15 | 0 | 0 | PLAIN-FACT | The world's rarest ape isn't in Africa. It swings through one fo |
 <!-- AUTO:END -->
