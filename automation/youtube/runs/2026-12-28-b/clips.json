@@ -1,0 +1,6 @@
+[
+ { "id": "px-9788591", "in": 0, "out": 7, "label": "A solar panel" },
+ { "id": "px-8853484", "in": 0, "out": 6, "label": "Installing solar" },
+ { "id": "px-33038967", "in": 3, "out": 15, "label": "A solar farm" },
+ { "id": "px-36906690", "in": 0, "out": 6, "label": "Rooftop solar" }
+]

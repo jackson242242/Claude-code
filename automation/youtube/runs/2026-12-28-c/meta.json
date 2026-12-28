@@ -1,0 +1,54 @@
+{
+ "title": "This Isn't CGI — The Giant's Causeway and Its 40,000 Stone Columns | China Travel Expert",
+ "description": "This is not CGI. It's the Giant's Causeway on the coast of Northern Ireland.\n\nAbout 40,000 interlocking stone columns, most of them with six sides. No one carved them — cooling lava did. Around 60 million years ago, thick lava flows cooled slowly and contracted, cracking into tall, regular pillars, the same way drying mud splits into polygons. Nature was drawing near-perfect hexagons long before we were.\n\n★ Expert Tip: if you love these, China has its own columnar-basalt coasts too — search 'columnar basalt China' before you plan a trip, and go at low tide.\n\n这不是特效：北爱尔兰巨人堤道，约四万根多为六边形的石柱，是约六千万年前熔岩缓慢冷却开裂而成，不是人工雕刻。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-28):\n• ~40,000 basalt columns, mostly hexagonal, from lava that cooled and contracted ~50–60 million years ago: National Trust — History of the Giant's Causeway https://www.nationaltrust.org.uk/visit/northern-ireland/giants-causeway/history-of-giants-causeway + Smithsonian Magazine https://www.smithsonianmag.com/smart-news/researchers-reveal-how-giants-causeway-was-formed-180968806/\n• Columnar jointing forms as thick lava cools slowly and cracks into regular columns: British Geological Survey https://www.bgs.ac.uk/news/scientists-make-new-discovery-in-the-history-of-the-giants-causeway/ + Smithsonian Magazine https://www.smithsonianmag.com/smart-news/researchers-reveal-how-giants-causeway-was-formed-180968806/\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License): Sutha Hasan (Giant's Causeway).\n🎵 Music: Silk Road Drums 01 (AI-generated, ElevenLabs)\n\n#EarthIsWeird #GiantsCauseway #NorthernIreland",
+ "tags": [
+  "giants causeway",
+  "northern ireland",
+  "basalt columns",
+  "earth is weird",
+  "hexagonal rocks",
+  "geology",
+  "not cgi",
+  "china travel expert",
+  "natural wonder"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "el-silk-road-drums-01.mp3",
+ "aiFootage": false,
+ "format": "EIW",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot c（Earth Is Weird）。按 owner-decisions §3 的隔日交替：12-24 Uyuni(世界)→25 丹霞(中国)→26 Pamukkale(世界)→27 锦鸡(中国)→今日=世界日。避开土耳其(26)与玻利维亚(24)，选北爱尔兰巨人堤道：Pexels 有 slug 点名的六边形石柱实拍，0 秒即见地标柱；成因清晰(熔岩冷却开裂)，两源核实。",
+ "expectation": "48h 约 60–110：EIW 结构偏弱(12-24 Uyuni 33/12-27 锦鸡 34)，但 Pamukkale(84)证明强奇观+‘不是特效’钩能破；六边形石柱视觉独特。",
+ "localizations": {
+  "es": {
+   "title": "Esto no es CGI — la Calzada del Gigante y sus 40.000 columnas de piedra | China Travel Expert",
+   "description": "La Calzada del Gigante, en Irlanda del Norte: unas 40.000 columnas de basalto, casi todas hexagonales. No las talló nadie: hace ~60 millones de años, lava espesa se enfrió despacio y se agrietó en pilares. Voz de IA."
+  },
+  "pt": {
+   "title": "Isto não é CGI — a Calçada do Gigante e suas 40.000 colunas de pedra | China Travel Expert",
+   "description": "A Calçada do Gigante, na Irlanda do Norte: cerca de 40.000 colunas de basalto, quase todas hexagonais. Ninguém as esculpiu: há ~60 milhões de anos, lava espessa esfriou devagar e rachou em pilares. Voz de IA."
+  },
+  "id": {
+   "title": "Ini bukan CGI — Giant's Causeway dan 40.000 kolom batunya | China Travel Expert",
+   "description": "Giant's Causeway di Irlandia Utara: sekitar 40.000 kolom basal, hampir semua segi enam. Tak ada yang memahatnya: ~60 juta tahun lalu, lava tebal mendingin perlahan dan retak jadi pilar. Suara AI."
+  },
+  "hi": {
+   "title": "यह CGI नहीं है — जायंट्स कॉज़वे और इसके 40,000 पत्थर के खंभे | China Travel Expert",
+   "description": "उत्तरी आयरलैंड का जायंट्स कॉज़वे: करीब 40,000 बेसाल्ट खंभे, ज़्यादातर छह भुजाओं वाले। किसी ने नहीं तराशा — ~6 करोड़ साल पहले गाढ़ा लावा धीरे ठंडा होकर खंभों में टूटा। AI आवाज़।"
+  },
+  "ar": {
+   "title": "هذا ليس خدعة رقمية — جسر العمالقة و40,000 عمود حجري | China Travel Expert",
+   "description": "جسر العمالقة في أيرلندا الشمالية: نحو 40,000 عمود بازلتي أغلبها سداسي. لم ينحتها أحد؛ قبل نحو 60 مليون سنة بردت حمم سميكة ببطء وتشققت إلى أعمدة. صوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Ce n'est pas de la CGI — la Chaussée des Géants et ses 40 000 colonnes de pierre | China Travel Expert",
+   "description": "La Chaussée des Géants, en Irlande du Nord : environ 40 000 colonnes de basalte, presque toutes hexagonales. Personne ne les a taillées : il y a ~60 millions d'années, une lave épaisse a refroidi lentement et s'est fissurée en piliers. Voix d'IA."
+  }
+ },
+ "publishAt": "2026-12-28T20:00:00Z"
+}

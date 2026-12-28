@@ -1,0 +1,54 @@
+{
+ "title": "Walk Hong Kong's Busiest Street — Why the City Grows Straight Up | China Travel Expert",
+ "description": "You're crossing one of Hong Kong's busiest streets — look up and the towers never seem to end.\n\nMost of Hong Kong is steep hills and protected country parks, so only about a quarter of its land is actually built on. With almost nowhere to spread out, the city grew up instead of out, and streets like this became deep canyons of glass. Some blocks here have ranked among the most densely populated places on Earth. That's the real reason Hong Kong looks the way it does.\n\n★ Expert Tip: for the full stacked-city effect, walk Nathan Road in Mong Kok at night — ground-level, not a rooftop bar — and look straight up between the signs.\n\n香港大半是山地和郊野公园，只有约四分之一土地能盖楼，所以城市只能往上长，街道成了玻璃峡谷。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-28):\n• ~24.3% of Hong Kong's land is built-up; country parks and special areas cover ~40%: HK Legislative Council / Development Bureau land-supply paper https://www.legco.gov.hk/yr17-18/english/panels/dev/papers/dev20180529-booklet201804-e.pdf + The Nature Conservancy — About Hong Kong https://www.nature.org/en-us/about-us/where-we-work/asia-pacific/hong-kong\n• Mong Kok once reached ~130,000 people/km², among the most densely populated places on Earth: Wikipedia — Mong Kok https://en.wikipedia.org/wiki/Mong_Kok + Culture Trip https://theculturetrip.com/asia/hong-kong/articles/this-neighbourhood-is-the-most-densely-populated-place-on-earth\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License): LayG Traveller (Hong Kong streets).\n🎵 Music: Pov Walk Groove 01 (AI-generated, ElevenLabs)\n\n#ChinaTravel #ChinaTravelExpert #HongKong",
+ "tags": [
+  "hong kong",
+  "hong kong streets",
+  "mong kok",
+  "hong kong density",
+  "walk with me china",
+  "china travel",
+  "china travel expert",
+  "hong kong travel",
+  "kowloon"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "el-pov-walk-groove-01.mp3",
+ "aiFootage": false,
+ "format": "WWM",
+ "footage": "licensed-pov",
+ "povType": "walk",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot a（Walk With Me: China，第一人称步行+第二人称讲解，频道最强画面格式）。选香港：有 slug 点名香港的实拍过街镜头，且有一个清晰洞察——约四分之一土地可建、城市只能往上长，解释了眼前的高楼峡谷。避开 12-27 的紫禁城、12-26 南浔；HK 电车是 12-25，但这是街面步行、角度不同。",
+ "expectation": "48h 约 90–160：WWM 近期最强（12-26 南浔 154、12-27 紫禁城 78），香港密集街景前 2 秒抓眼；风险是 HK 三天内第二次出现。",
+ "localizations": {
+  "es": {
+   "title": "Cruza la calle más transitada de Hong Kong — por qué la ciudad crece hacia arriba | China Travel Expert",
+   "description": "Casi todo Hong Kong son colinas empinadas y parques protegidos: solo ~una cuarta parte del suelo está edificado. Sin espacio para extenderse, la ciudad creció hacia arriba y las calles se volvieron cañones de cristal. Narración con voz de IA."
+  },
+  "pt": {
+   "title": "Atravesse a rua mais movimentada de Hong Kong — por que a cidade cresce para cima | China Travel Expert",
+   "description": "Quase toda Hong Kong são colinas íngremes e parques protegidos: só ~um quarto do território é construído. Sem espaço para se espalhar, a cidade cresceu para cima e as ruas viraram desfiladeiros de vidro. Narração com voz de IA."
+  },
+  "id": {
+   "title": "Menyeberang jalan tersibuk Hong Kong — kenapa kotanya tumbuh ke atas | China Travel Expert",
+   "description": "Sebagian besar Hong Kong adalah bukit curam dan taman lindung: hanya ~seperempat lahannya terbangun. Tanpa ruang melebar, kota tumbuh ke atas dan jalanan jadi ngarai kaca. Narasi suara AI."
+  },
+  "hi": {
+   "title": "हांगकांग की सबसे व्यस्त सड़क पार करें — शहर ऊपर की ओर क्यों बढ़ता है | China Travel Expert",
+   "description": "हांगकांग का ज़्यादातर हिस्सा खड़ी पहाड़ियाँ और संरक्षित पार्क हैं: सिर्फ़ ~एक-चौथाई ज़मीन पर इमारतें हैं। फैलने की जगह न होने से शहर ऊपर बढ़ा और सड़कें कांच की घाटियाँ बन गईं। AI आवाज़।"
+  },
+  "ar": {
+   "title": "اعبر أكثر شوارع هونغ كونغ ازدحامًا — لماذا تنمو المدينة إلى الأعلى | China Travel Expert",
+   "description": "معظم هونغ كونغ تلال شديدة الانحدار وحدائق محمية: نحو ربع الأرض فقط مبني. بلا مساحة للتوسّع، نمت المدينة إلى الأعلى وصارت الشوارع أخاديد من الزجاج. تعليق بصوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Traversez la rue la plus animée de Hong Kong — pourquoi la ville pousse vers le haut | China Travel Expert",
+   "description": "L'essentiel de Hong Kong, ce sont des collines escarpées et des parcs protégés : seul ~un quart du sol est bâti. Faute d'espace pour s'étendre, la ville a poussé vers le haut et les rues sont devenues des canyons de verre. Voix d'IA."
+  }
+ },
+ "publishAt": "2026-12-28T13:00:00Z"
+}

@@ -1,3 +1,7 @@
+## 2026-12-28 (Mon vidIQ pulse, 7d 11-30..12-28, 5 credits, bal 130; YouTube Analytics API free still 403, vidIQ path works)
+- channel 7d: views 15994 · engagedViews 3738 · watch 1328 min · subs +10 · likes 117 · comments 1 · like-rate ~0.73% of views (~3.1% of engaged) · subs/1k views ~0.63.
+- Read: BIG reach jump — 7d views ~15,994 vs 1,610 on 12-03 (~10x) and net subs +1 -> +10, subs/1k 0.28 (11-29) -> ~0.63. The series test (WWM/HCW/EIW/E from 12-24) overlaps this lift; too early to attribute to any one series (per-series 48h medians judge 2027-01-08). engagedViews 3,738 of 15,994 = ~23% engaged. Comments still ~0 (comment-seed BLOCKED by owner choice, no force-ssl). No queue reorder (topics fixed by series test).
+
 ## 2026-12-03 (Thu vidIQ pulse, 7d 11-26..12-03, 5 credits, bal 145; YouTube Analytics API still 403)
 - channel 7d: views 1610 · engagedViews 388 · watch 146 min · subs +3/-2 (net +1) · likes 18 · comments 0 · like-rate ~1.1% of engaged.
 - Read: reach ~1.6k/wk (slightly below 11-16's 1.8k); net +1 sub (subscribers are the goal — still the bottleneck); comments 0 (comment-seed BLOCKED, no force-ssl). No single pillar breakout at channel grain; per-video winners = trend/pop slot c + strong CHOICE slot a (postmortem). No queue reorder triggered.

@@ -1,0 +1,54 @@
+{
+ "title": "Why Solar Is Now the Cheapest Power on Earth — and China Keeps Building It | China Travel Expert",
+ "description": "Those panels now make the cheapest electricity on Earth — and one country drove it there.\n\nChina mass-produced solar panels for years. Because it did, module prices fell roughly 90% in a decade, so solar became cheaper than new coal or gas. Which means China keeps installing it at a staggering pace: in 2024 alone it added about 277 gigawatts of solar — more new solar than the rest of the world combined. That's the 'how it works': scale drives price, price drives more scale.\n\n★ Expert Tip: when you travel across China — high-speed rail, highways, rooftops — watch the hillsides and factory roofs. You'll spot more solar than almost anywhere else on the planet.\n\n中国多年量产光伏，价格十年跌约九成，于是光伏比新建煤电还便宜；2024 一年新增约 277 吉瓦，比世界其他国家加起来还多。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-28):\n• China added 277.17 GW of new solar in 2024 (record); cumulative 886.66 GW: PV Tech https://www.pv-tech.org/china-hits-another-record-high-with-277-17gw-of-new-pv-in-2024 + PV Magazine https://www.pv-magazine.com/2025/01/21/china-hits-277-17-gw-of-new-pv-installations-in-2024\n• China accounts for the majority of global solar installations — more than the rest of the world combined: SolarPower Europe (via PV Magazine) https://www.pv-magazine.com/2025/01/21/china-hits-277-17-gw-of-new-pv-installations-in-2024 + U.S. EIA — China's solar and wind https://www.eia.gov/todayinenergy/detail.php?id=65064\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License): Kindel Media (solar panel), Los Muertos Crew (installing solar), Jakub Zerdzicki (solar farm), Nothing Ahead (rooftop solar).\n🎵 Music: Docu Underscore 05 (AI-generated, ElevenLabs)\n\n#ChinaTravel #ChinaTravelExpert #SolarPower",
+ "tags": [
+  "china solar",
+  "solar power",
+  "cheapest energy",
+  "renewable energy china",
+  "how china works",
+  "china explained",
+  "china travel",
+  "china travel expert",
+  "solar panels"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "el-docu-underscore-05.mp3",
+ "aiFootage": false,
+ "format": "HCW",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot b（How China Works，今日为 system/运转日，三步因果 because/so/which-means）。原计划高铁高架，但 Pexels 高铁素材几乎全是日本新干线/外国，点中国会造成虚假地点——改做光伏：素材是通用非国别编码的太阳能板（诚实的 type-level，同 QR/麻辣做法），且有两源硬数字（277 吉瓦、价格跌九成、超世界其余总和）。",
+ "expectation": "48h 约 70–140：HCW system 日近期 109（外卖）/7（QR）波动大；光伏话题大、数字强，但画面偏抽象（无中国地标）。",
+ "localizations": {
+  "es": {
+   "title": "Por qué la solar es ya la energía más barata — y China sigue construyéndola | China Travel Expert",
+   "description": "China fabricó paneles solares en masa; por eso los precios cayeron ~90% en una década y la solar se volvió más barata que el carbón. En 2024 instaló ~277 GW, más que el resto del mundo junto. Voz de IA."
+  },
+  "pt": {
+   "title": "Por que a solar já é a energia mais barata — e a China continua a construí-la | China Travel Expert",
+   "description": "A China produziu painéis solares em massa; por isso os preços caíram ~90% numa década e a solar ficou mais barata que o carvão. Em 2024 instalou ~277 GW, mais que o resto do mundo somado. Voz de IA."
+  },
+  "id": {
+   "title": "Kenapa surya kini listrik termurah — dan China terus membangunnya | China Travel Expert",
+   "description": "China memproduksi panel surya secara massal; karena itu harga turun ~90% dalam satu dekade dan surya jadi lebih murah dari batu bara. Pada 2024 saja ~277 GW dipasang, lebih dari seluruh dunia digabung. Suara AI."
+  },
+  "hi": {
+   "title": "सौर अब सबसे सस्ती बिजली क्यों है — और चीन इसे बनाता जा रहा है | China Travel Expert",
+   "description": "चीन ने सौर पैनल बड़े पैमाने पर बनाए; इससे दाम दशक भर में ~90% गिरे और सौर कोयले से सस्ती हो गई। 2024 में ही ~277 GW लगाए, बाकी दुनिया से ज़्यादा। AI आवाज़।"
+  },
+  "ar": {
+   "title": "لماذا صارت الطاقة الشمسية الأرخص — والصين تواصل بناءها | China Travel Expert",
+   "description": "أنتجت الصين الألواح الشمسية بكثافة؛ لذا هبطت الأسعار نحو 90% خلال عقد وصارت الشمسية أرخص من الفحم. في 2024 وحدها ركّبت نحو 277 غيغاواط، أكثر من بقية العالم مجتمعًا. صوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Pourquoi le solaire est désormais l'énergie la moins chère — et la Chine continue d'en construire | China Travel Expert",
+   "description": "La Chine a produit des panneaux solaires en masse ; les prix ont chuté d'environ 90% en dix ans et le solaire est devenu moins cher que le charbon. En 2024, elle a installé ~277 GW, plus que le reste du monde réuni. Voix d'IA."
+  }
+ },
+ "publishAt": "2026-12-28T17:00:00Z"
+}

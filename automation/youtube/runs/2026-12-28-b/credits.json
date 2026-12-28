@@ -1,0 +1,58 @@
+[
+  {
+    "id": "px-9788591",
+    "sourceUrl": "https://www.pexels.com/video/close-up-video-of-a-solar-panel-9788591/",
+    "photographer": "Kindel Media",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "A solar panel",
+    "at": [
+      [
+        0,
+        7
+      ]
+    ]
+  },
+  {
+    "id": "px-8853484",
+    "sourceUrl": "https://www.pexels.com/video/man-with-helmet-installing-solar-panels-8853484/",
+    "photographer": "Los Muertos Crew",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "Installing solar",
+    "at": [
+      [
+        7,
+        13
+      ]
+    ]
+  },
+  {
+    "id": "px-33038967",
+    "sourceUrl": "https://www.pexels.com/video/aerial-view-of-expansive-solar-panel-farm-33038967/",
+    "photographer": "Jakub Zerdzicki",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "A solar farm",
+    "at": [
+      [
+        13,
+        25
+      ]
+    ]
+  },
+  {
+    "id": "px-36906690",
+    "sourceUrl": "https://www.pexels.com/video/sustainable-energy-with-rooftop-solar-panels-36906690/",
+    "photographer": "Nothing Ahead",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "Rooftop solar",
+    "at": [
+      [
+        25,
+        26.88
+      ]
+    ]
+  }
+]
