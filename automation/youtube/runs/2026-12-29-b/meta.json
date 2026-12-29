@@ -1,0 +1,54 @@
+{
+ "title": "Half of China Doesn't Eat Rice — the North Runs on Wheat | China Travel Expert",
+ "description": "You probably picture China as a country that runs on rice. Across much of the north, it barely does.\n\nHere's why, in three steps. Because rainfall splits the country roughly along the Qinling–Huaihe line — near the 800 mm rain line and the 0°C January isotherm — the wet south grows paddy rice while the drier north grows wheat instead. Which means the northern plate is built on wheat: hand-pulled noodles, steamed buns (mantou) and dumplings, not a bowl of rice. One country, two completely different staples.\n\n★ Expert Tip: up north, order hand-pulled noodles (la mian) or a plate of dumplings — it's the local staple, not a tourist choice.\n\n中国并非到处吃米：秦岭—淮河线以北降雨少，改种小麦，所以北方靠面条、馅子和馒头过日子。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-29):\n• The Qinling–Huaihe line is China's main north–south divide, near the 800 mm precipitation line and 0°C January isotherm: Wikipedia — Qinling–Huaihe Line https://en.wikipedia.org/wiki/Qinling%E2%80%93Huaihe_Line + Baidu Baike (EN) — Qinling Mountains–Huaihe River Line https://baike.baidu.com/en/item/Qinling%20Mountains-Huaihe%20River%20Line/1494016\n• North of the line is dryland wheat country (noodles, buns, dumplings); south is paddy rice: Travel of China — North and South China https://www.travelofchina.com/north-and-south-china/ + Windhorse Tour — China Landscapes & Geography https://windhorsetour.com/china-travel-tips/china-landscapes\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License): Dyon Siregar, Mikhail Nilov, 宇航 钱, Ivan S (noodles, dough, buns, rice).\n🎵 Music: Underscore Docu 03 (AI-generated, vidIQ)\n\n#ChinaTravel #ChinaTravelExpert #ChineseFood",
+ "tags": [
+  "chinese food",
+  "chinese noodles",
+  "north china",
+  "wheat",
+  "rice",
+  "qinling huaihe line",
+  "how china works",
+  "china travel",
+  "china travel expert"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "underscore-docu-03.mp3",
+ "aiFootage": false,
+ "format": "HCW",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot b（How China Works），按 owner 决策 d-2026-12-24-food 本日轮到“美食误解”日（12-24 系统→…→12-28 系统→今日误解）。选“北方吃面不吃米”：真实因果（降雨→作物→主食），类型化非国别编码素材，避开已做的 MSG/麻辣。",
+ "expectation": "48h 约 70–130：食物误解是 HCW 最强变体（12-25 MSG 118），远超系统日（QR 7、solar 17）；面条特写开场抓眼。",
+ "localizations": {
+  "es": {
+   "title": "La mitad de China no come arroz: el norte vive del trigo | China Travel Expert",
+   "description": "La línea Qinling–Huai divide China: el sur húmedo cultiva arroz, el norte seco cultiva trigo, así que el norte vive de fideos, panecillos y dumplings. Voz de IA."
+  },
+  "pt": {
+   "title": "Metade da China não come arroz: o norte vive do trigo | China Travel Expert",
+   "description": "A linha Qinling–Huai divide a China: o sul úmido planta arroz, o norte seco planta trigo, então o norte vive de macarrão, pãezinhos e dumplings. Narração por IA."
+  },
+  "id": {
+   "title": "Separuh China tak makan nasi: utara bergantung pada gandum | China Travel Expert",
+   "description": "Garis Qinling–Huai membelah China: selatan yang basah menanam padi, utara yang kering menanam gandum, jadi utara hidup dari mi, bakpao, dan pangsit. Narasi suara AI."
+  },
+  "hi": {
+   "title": "आधा चीन चावल नहीं खाता: उत्तर गेहूँ पर चलता है | China Travel Expert",
+   "description": "किनलिंग–हुआई रेखा चीन को बांटती है: दक्षिण में चावल, उत्तर में गेहूँ। AI आवाज।"
+  },
+  "ar": {
+   "title": "نصف الصين لا يأكل الأرز: الشمال يعتمد على القمح | China Travel Expert",
+   "description": "خط تشينلينغ–هواي يقسم الصين: الجنوب الرطب يزرع الأرز، والشمال الجاف يزرع القمح. تعليق بصوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "La moitié de la Chine ne mange pas de riz : le nord vit du blé | China Travel Expert",
+   "description": "La ligne Qinling–Huai divise la Chine : le sud humide cultive le riz, le nord sec le blé, donc le nord vit de nouilles, pains vapeur et raviolis. Voix d'IA."
+  }
+ },
+ "publishAt": "2026-12-29T17:00:00Z"
+}

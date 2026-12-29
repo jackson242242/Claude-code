@@ -108,16 +108,16 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 
 
 <!-- AUTO:BEGIN — rewritten by scripts/hook-ledger.mjs, do not hand-edit below -->
-## 📊 实测排行（2026-12-28，近 30 天、满 3 天的 113 条；baseline 中位数 63 播放）
+## 📊 实测排行（2026-12-29，近 30 天、满 3 天的 113 条；baseline 中位数 63 播放）
 
 | 钩子类型 | 讨论型? | 条数 | 均播放 | 相对基准 | 点赞率 | 评论 | 评/千播 |
 |---|---|---|---|---|---|---|---|
-| MISCONCEPTION | ✅ | 13 | 361 | ×5.73 | 0.49% | 1 | 0.21 |
+| MISCONCEPTION | ✅ | 12 | 380 | ×6.03 | 0.48% | 1 | 0.22 |
 | DEBATE | ✅ | 1 ⚠️样本不足 | 149 | ×2.37 | 0% | 0 | 0 |
-| SPECTACLE-FACT | ❌ 数字锚而已 | 15 | 134 | ×2.13 | 0.7% | 1 | 0.5 |
+| SPECTACLE-FACT | ❌ 数字锚而已 | 16 | 142 | ×2.26 | 0.88% | 1 | 0.44 |
 | INSIDER | ✅ | 2 ⚠️样本不足 | 134 | ×2.12 | 3.37% | 0 | 0 |
 | CHOICE | ✅ | 17 | 115 | ×1.83 | 1.02% | 0 | 0 |
-| PLAIN-FACT | ❌ 数字锚而已 | 58 | 112 | ×1.77 | 0.97% | 0 | 0 |
+| PLAIN-FACT | ❌ 数字锚而已 | 58 | 109 | ×1.74 | 0.95% | 0 | 0 |
 | STAKES | ✅ | 6 | 35 | ×0.55 | 0.48% | 0 | 0 |
 | PRICE-SHOCK | ✅ | 1 ⚠️样本不足 | 9 | ×0.14 | 0% | 0 | 0 |
 
@@ -125,18 +125,22 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 **已验证（≥3 条且 ≥×1.0）**：MISCONCEPTION / CHOICE
 **补样本（<3 条，必须排进去才学得到）**：DEBATE(1) / PRICE-SHOCK(1) / INSIDER(2)
 **避免**：SPECTACLE-FACT / PLAIN-FACT 永远不是钩子类型（数字只能放进讨论型钩子里）；讨论型里已证实偏弱：STAKES
-**非讨论型配额**：近 7 天已用 27/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 2/29 — **超额，本周剩余全部讨论型**
+**非讨论型配额**：近 7 天已用 28/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 1/29 — **超额，本周剩余全部讨论型**
 
 ## 📒 近期逐条账本（新→旧）
 
 | 日期 | 播放 | ×基准 | 赞 | 评 | 类型 | 钩子原文 |
 |---|---|---|---|---|---|---|
-| 2026-12-27d | 10 | ×0.16 | 0 | 0 | PLAIN-FACT | China is one clock wide. 整个中国，只用一个时钟 |
-| 2026-12-27c | 34 | ×0.54 | 0 | 0 | PLAIN-FACT | This Bird Looks Painted — China's Golden Pheasant Is Real |
-| 2026-12-27b | 15 | ×0.24 | 0 | 0 | PLAIN-FACT | Why Sichuan Food Numbs Your Mouth — It's Not the Chili |
-| 2026-12-27a | 78 | ×1.24 | 2 | 0 | PLAIN-FACT | Walk Into the Forbidden City — Why Its Walls Are That Red |
-| 2026-12-26d | 107 | ×1.70 | 1 | 0 | SPECTACLE-FACT | 310 Million Chinese Are Over 60 — and Fighting to Get Back to Sc |
-| 2026-12-26c | 85 | ×1.35 | 0 | 0 | PLAIN-FACT | This Is Not CGI — Pamukkale, Turkey's White Stone Terraces |
+| 2026-12-28d | 63 | ×1.00 | 1 | 0 | PLAIN-FACT | In China, cold water is the odd choice. 在中国，喝冷水才是异类 |
+| 2026-12-28c | 34 | ×0.54 | 0 | 0 | PLAIN-FACT | This is not CGI. 这不是电脑特效 |
+| 2026-12-28b | 18 | ×0.29 | 0 | 0 | PLAIN-FACT | This is now the cheapest power on Earth. 这已是地球上最便宜的电 |
+| 2026-12-28a | 84 | ×1.33 | 0 | 0 | PLAIN-FACT | You're crossing one of Hong Kong's busiest streets. 你正穿过香港最忙的街道之 |
+| 2026-12-27d | 15 | ×0.24 | 1 | 0 | PLAIN-FACT | China is one clock wide. 整个中国，只用一个时钟 |
+| 2026-12-27c | 37 | ×0.59 | 0 | 0 | PLAIN-FACT | This Bird Looks Painted — China's Golden Pheasant Is Real |
+| 2026-12-27b | 47 | ×0.75 | 0 | 0 | PLAIN-FACT | Why Sichuan Food Numbs Your Mouth — It's Not the Chili |
+| 2026-12-27a | 88 | ×1.40 | 2 | 0 | PLAIN-FACT | Walk Into the Forbidden City — Why Its Walls Are That Red |
+| 2026-12-26d | 127 | ×2.02 | 1 | 0 | SPECTACLE-FACT | 310 Million Chinese Are Over 60 — and Fighting to Get Back to Sc |
+| 2026-12-26c | 86 | ×1.37 | 0 | 0 | PLAIN-FACT | This Is Not CGI — Pamukkale, Turkey's White Stone Terraces |
 | 2026-12-26b | 7 | ×0.11 | 0 | 0 | PLAIN-FACT | How a Paper QR Code Replaced the Wallet in China |
 | 2026-12-26a | 156 | ×2.48 | 5 | 0 | SPECTACLE-FACT | Drifting Through Nanxun — China's 800-Year-Old Silk Water Town |
 | 2026-12-25d | 34 | ×0.54 | 0 | 0 | SPECTACLE-FACT | 3.4 Million Chase 35,700 Jobs — China's Toughest Exam |
@@ -152,23 +156,19 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 | 2026-12-23c | 71 | ×1.13 | 0 | 0 | CHOICE | China travel's big question: "city, or not city?" These stone to |
 | 2026-12-23b | 35 | ×0.56 | 0 | 0 | SPECTACLE-FACT | You heard the Yangtze lost its river dolphin. True — but one cet |
 | 2026-12-23a | 63 | ×1.00 | 1 | 0 | SPECTACLE-FACT | You read a pagoda's size off its roofs. This one stacks 15 — tha |
-| 2026-12-22d | 133 | ×2.11 | 1 | 0 | PLAIN-FACT | Here's a number few outside China can even picture. |
-| 2026-12-22c | 90 | ×1.43 | 0 | 0 | PLAIN-FACT | Gen Z online is "becoming Chinese" — swapping iced drinks for ho |
-| 2026-12-22b | 6 | ×0.10 | 0 | 0 | PLAIN-FACT | You picture the Terracotta Army in that famous stony grey. |
+| 2026-12-22d | 134 | ×2.13 | 1 | 0 | PLAIN-FACT | Here's a number few outside China can even picture. |
+| 2026-12-22c | 91 | ×1.44 | 0 | 0 | PLAIN-FACT | Gen Z online is "becoming Chinese" — swapping iced drinks for ho |
+| 2026-12-22b | 7 | ×0.11 | 0 | 0 | PLAIN-FACT | You picture the Terracotta Army in that famous stony grey. |
 | 2026-12-22a | 70 | ×1.11 | 0 | 0 | PLAIN-FACT | You call it China's "Iron Pagoda." There's no iron in it at all. |
 | 2026-12-21d | 16 | ×0.25 | 0 | 0 | PLAIN-FACT | A show almost every Chinese family has watched on loop. |
 | 2026-12-21c | 55 | ×0.87 | 0 | 0 | SPECTACLE-FACT | These little dumplings hide hot soup inside. The famous ones are |
-| 2026-12-21b | 60 | ×0.95 | 0 | 0 | MISCONCEPTION | You think alligators are an American animal. There are only two  |
+| 2026-12-21b | 61 | ×0.97 | 0 | 0 | MISCONCEPTION | You think alligators are an American animal. There are only two  |
 | 2026-12-21a | 95 | ×1.51 | 0 | 0 | PLAIN-FACT | You picture the Great Wall as one wall. It isn't — it's thousand |
 | 2026-12-20d | 8 | ×0.13 | 0 | 0 | STAKES | A Chinese game you've probably never played — yet it holds a wor |
 | 2026-12-20c | 52 | ×0.83 | 0 | 0 | CHOICE | Thread-thin, or belt-wide? One Lanzhou beef-noodle bowl — eight  |
-| 2026-12-20b | 552 | ×8.76 | 3 | 0 | PLAIN-FACT | Picture China and you picture wild tigers. Its own tiger may alr |
+| 2026-12-20b | 553 | ×8.78 | 3 | 0 | PLAIN-FACT | Picture China and you picture wild tigers. Its own tiger may alr |
 | 2026-12-20a | 128 | ×2.03 | 1 | 0 | PLAIN-FACT | You picture a pagoda — you picture China. But this shape isn't o |
 | 2026-12-19d | 32 | ×0.51 | 0 | 0 | SPECTACLE-FACT | A choice that barely existed 20 years ago. |
 | 2026-12-19c | 321 | ×5.10 | 3 | 0 | PLAIN-FACT | You order "Peking duck" in Beijing — but Beijing may not have in |
 | 2026-12-19b | 78 | ×1.24 | 0 | 0 | PLAIN-FACT | You'd guess the oldest flutes were crude bone whistles — barely  |
-| 2026-12-19a | 43 | ×0.68 | 1 | 0 | STAKES | You picture the Great Wall climbing dry mountains — one stretch  |
-| 2026-12-18d | 150 | ×2.38 | 0 | 0 | PLAIN-FACT | The quiet math reshaping China: one child, two parents, four gra |
-| 2026-12-18c | 756 | ×12.00 | 1 | 0 | MISCONCEPTION | You think a "century egg" is a hundred years old. It's ready in  |
-| 2026-12-18b | 69 | ×1.10 | 0 | 0 | MISCONCEPTION | You think China's animals all survived in China. This deer went  |
 <!-- AUTO:END -->
