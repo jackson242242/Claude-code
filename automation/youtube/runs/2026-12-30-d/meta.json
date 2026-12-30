@@ -1,0 +1,55 @@
+{
+ "title": "100 Million Chinese Dance in Public Squares Every Night | China Travel Expert",
+ "description": "Every evening, a public square fills with music. An estimated 100 million people join in across China.\n\nMost are women in their 50s, 60s and 70s. They call it guangchangwu — square dancing. Why the square? City flats are small and gyms cost money, but the square is free, flat and open to anyone. It's exercise and a social club rolled into one — the place where old friends meet. The one catch is the speakers: some neighbors cheer the music, others file noise complaints. (The 100-million figure is an estimate, not a precise census.)\n\n★ Expert Tip: Want to see it? Pass almost any Chinese public square around 7 p.m. and you'll catch it live.\n\n每到傍晚，中国的广场就响起音乐——据估计约有一亿人跳广场舞，多是五六十、七十岁的阿姨：广场免费平坦，既锻炼又社交，唯一的麻烦是音响有时太吵。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-30):\n• Square dancing (guangchangwu) is estimated at over 100 million practitioners, mostly middle-aged and older women (CCTV estimate): Wikipedia — Square dancing (China) https://en.wikipedia.org/wiki/Square_dancing_(China)\n• Official statistics have cited more than 120 million regular participants (treat as an estimate): China Daily https://covid-19.chinadaily.com.cn/usa/life/2017-12/01/content_35165563.htm\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License, illustrative, type-level — no specific place): Celeste 2305; Vlada Karpovich; SHVETS production; Kindel Media — older adults exercising outdoors.\n🎵 Music: Lofi Upbeat 01 (AI-generated, vidIQ)\n\n#ChinaTravel #ChinaTravelExpert #SquareDancing",
+ "tags": [
+  "square dancing",
+  "guangchangwu",
+  "china explained",
+  "china seniors",
+  "public square china",
+  "china culture",
+  "dama",
+  "china travel",
+  "china travel expert",
+  "china daily life"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "lofi-upbeat-01.mp3",
+ "aiFootage": false,
+ "format": "E",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot d（China, Explained in 40 Seconds，对照组）。选广场舞：大数字（约1亿）、社会现象、代价/冲突（噪音投诉）后给原因，结尾二选一问句。无诚实的中国专属广场舞素材→用通用的户外老人锻炼素材（不点名地点、无外文招牌），数字两源且标注为估计。",
+ "expectation": "48h 约 30–120：slot d 对照波动大（12-24 火锅936、12-26 老年大学113、12-29 义乌4）；广场舞是温暖高共鸣的社会现象，有望高于近两日。",
+ "localizations": {
+  "es": {
+   "title": "100 Million Chinese Dance in Public Squares | China Travel Expert",
+   "description": "An estimated 100M+ Chinese, mostly older women, do square dancing (guangchangwu) in free public squares each evening. AI narration."
+  },
+  "pt": {
+   "title": "100 Million Chinese Dance in Public Squares | China Travel Expert",
+   "description": "An estimated 100M+ Chinese, mostly older women, do square dancing (guangchangwu) in free public squares each evening. AI narration."
+  },
+  "id": {
+   "title": "100 Million Chinese Dance in Public Squares | China Travel Expert",
+   "description": "An estimated 100M+ Chinese, mostly older women, do square dancing (guangchangwu) in free public squares each evening. AI narration."
+  },
+  "hi": {
+   "title": "100 Million Chinese Dance in Public Squares | China Travel Expert",
+   "description": "An estimated 100M+ Chinese, mostly older women, do square dancing (guangchangwu) in free public squares each evening. AI narration."
+  },
+  "ar": {
+   "title": "100 Million Chinese Dance in Public Squares | China Travel Expert",
+   "description": "An estimated 100M+ Chinese, mostly older women, do square dancing (guangchangwu) in free public squares each evening. AI narration."
+  },
+  "fr": {
+   "title": "100 Million Chinese Dance in Public Squares | China Travel Expert",
+   "description": "An estimated 100M+ Chinese, mostly older women, do square dancing (guangchangwu) in free public squares each evening. AI narration."
+  }
+ },
+ "publishAt": "2026-12-30T23:00:00Z"
+}

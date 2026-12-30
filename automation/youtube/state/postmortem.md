@@ -1,3 +1,33 @@
+## 2026-12-30 post-mortem (baseline = 14d median views of Shorts ≥3d old: 70)
+- 2026-12-29 b Mle1hyp7PSY | 163v 1L 0C @1d | ×2.33 | WINNER — replicate this hook shape today | Half of China Doesn't Eat Rice — the North Runs on Wheat | China Trave
+- 2026-12-28 a 64dvvC_dQrQ | 95v 0L 0C @2d | ×1.36 | baseline | Walk Hong Kong's Busiest Street — Why the City Grows Straight Up | Chi
+- 2026-12-28 d 71RuHpOyU6w | 66v 1L 0C @2d | ×0.94 | baseline | Why 1.4 Billion People Drink Hot Water — China, Explained in 40 Second
+- 2026-12-28 b MIqsFcpxDxc | 35v 1L 0C @2d | ×0.50 | LOSER — avoid this shape today | Why Solar Is Now the Cheapest Power on Earth — and China Keeps Buildin
+- 2026-12-29 c v_7rIW8pIRE | 35v 1L 0C @1d | ×0.50 | LOSER — avoid this shape today | Zhangjiajie: The Real Mountains Behind Avatar | China Travel Expert
+- 2026-12-29 a TDAD01_UTbQ | 33v 0L 0C @1d | ×0.47 | LOSER — avoid this shape today | Walk Into Guangxi: Why These Stone Peaks Rise Straight Up | China Trav
+- 2026-12-28 c Seu3hPs6uQc | 32v 0L 0C @2d | ×0.46 | LOSER — avoid this shape today | This Isn't CGI — The Giant's Causeway and Its 40,000 Stone Columns | C
+- 2026-12-29 d 8Mjn33Klvpk | 4v 0L 0C @1d | ×0.06 | LOSER — avoid this shape today | Most of the World's Christmas Is Made in One Chinese City | China Trav
+- like-rate (fresh Shorts): 0.86% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 61v (n=107) · 72h 66v (n=103)
+- 2026-12-28 b fmt:- MIqsFcpxDxc | 48h 35v 1L 0C | 72h — | Why Solar Is Now the Cheapest Power on Earth — and China Kee
+- 2026-12-28 a fmt:- 64dvvC_dQrQ | 48h 95v 0L 0C | 72h — | Walk Hong Kong's Busiest Street — Why the City Grows Straigh
+- 2026-12-27 d fmt:- onxSCI6f_SE | 48h ~15v 1L 0C | 72h — | China Is One Clock Wide — One Time Zone for a Whole Country 
+- 2026-12-27 c fmt:- GWL-hMAS3dE | 48h ~38v 0L 0C | 72h — | This Bird Looks Painted — China's Golden Pheasant Is Real | 
+- 2026-12-27 b fmt:- 1mppxFx5u3s | 48h 48v 0L 0C | 72h 61v 0L 0C | Why Sichuan Food Numbs Your Mouth — It's Not the Chili | Chi
+- 2026-12-27 a fmt:- LfUsffelJKw | 48h 88v 2L 0C | 72h 90v 2L 0C | Walk Into the Forbidden City — Why Its Walls Are That Red | 
+- 2026-12-26 d fmt:- PfuFTqOZdbE | 48h ~113v 1L 0C | 72h ~127v 1L 0C | 310 Million Chinese Are Over 60 — and Fighting to Get Back t
+- 2026-12-26 c fmt:- gTgNg0ywxO4 | 48h ~85v 0L 0C | 72h ~86v 0L 0C | This Is Not CGI — Pamukkale, Turkey's White Stone Terraces |
+- 2026-12-26 b fmt:- d6l6MmaD63g | 48h 7v 0L 0C | 72h 7v 0L 0C | How a Paper QR Code Replaced the Wallet in China | China Tra
+- 2026-12-26 a fmt:- iwswsLXCoPU | 48h 154v 5L 0C | 72h 156v 5L 0C | Drifting Through Nanxun — China's 800-Year-Old Silk Water To
+- 2026-12-25 d fmt:- Qn078l5u9LY | 48h ~32v 0L 0C | 72h ~34v 0L 0C | 3.4 Million Chase 35,700 Jobs — China's Toughest Exam | Chin
+- 2026-12-25 c fmt:- fJfNPko4XdM | 48h ~41v 0L 0C | 72h ~46v 0L 0C | This Isn't CGI — China's Rainbow Mountains at Zhangye | Chin
+- 2026-12-25 b fmt:- IDLyL7cd2m0 | 48h 118v 0L 0C | 72h 121v 0L 0C | MSG Isn't Bad for You — One 1968 Letter Started the Scare | 
+- 2026-12-25 L fmt:L 9hu2GLkf_Ck | 48h 0v 0L 0C | 72h 1v 0L 0C | Most of the Great Wall Isn't Brick — and One Part Crosses a 
+- 2026-12-25 a fmt:- Ky7WfA4l-nI | 48h 82v 0L 0C | 72h 82v 0L 0C | You're on the World's Last All-Double-Decker Tram | China Tr
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-29 post-mortem (baseline = 14d median views of Shorts ≥3d old: 71)
 - 2026-12-27 a LfUsffelJKw | 88v 2L 0C @2d | ×1.24 | baseline | Walk Into the Forbidden City — Why Its Walls Are That Red | China Trav
 - 2026-12-28 a 64dvvC_dQrQ | 86v 0L 0C @1d | ×1.21 | baseline | Walk Hong Kong's Busiest Street — Why the City Grows Straight Up | Chi
