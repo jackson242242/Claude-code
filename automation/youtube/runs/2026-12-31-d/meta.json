@@ -1,0 +1,55 @@
+{
+ "title": "Nine Billion Trips in 40 Days: Earth's Largest Human Migration | China Travel Expert",
+ "description": "Nine billion trips. In forty days. It's the largest annual human migration on Earth.\n\nEvery winter, China's big cities almost empty out. Train tickets vanish within minutes of release, and still people go — because of one meal. The Spring Festival reunion dinner is the one night a year the whole family is expected to be together, so a worker will cross the entire country to make it. Counted in trips (people often travel more than once), it's most of China on the move at once. The 2025 rush was forecast at about 9 billion inter-regional trips over 40 days; the 2026 rush set a record near 9.4 billion.\n\n★ Expert Tip: Don't try to tour China during Chunyun (the ~40 days around Lunar New Year) — trains, stations and sites are at their most crowded.\n\n春运：约四十天里，全中国为了一顿团圆饭路上奔波——地球上最大的周期性迁徙。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-31):\n• ~9 billion inter-regional trips over a 40-day period; the world's largest annual human migration: People's Daily — Spring Festival travel rush begins with record 9 billion trips expected https://en.people.cn/n3/2025/0115/c90000-20266051.html + CGTN — China sees record inter-regional trips in Spring Festival travel rush https://news.cgtn.com/news/2025-02-23/China-sees-record-inter-regional-trips-in-Spring-Festival-travel-rush-1Be9tK9uHQs/p.html\n• The 2026 Spring Festival travel rush set a record near 9.4 billion trips (Feb 2 – Mar 13): Xinhua via Henan Government — record-high inter-regional trips https://english.henan.gov.cn/2026/03-16/3334538.html + China Daily https://www.chinadaily.com.cn/a/202603/13/WS69b3dd43a310d6866eb3db88.html\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License): Cheng Shi Song, Stephan Leuzinger, SHOX ART, Polat Eyyüp Albayrak, Sherine — Nanjing Railway Station, high-speed trains, crowds (type-level).\n🎵 Music: Guzheng Calm 01 (AI-generated, vidIQ)\n\n#ChinaTravel #ChinaTravelExpert #Chunyun",
+ "tags": [
+  "chunyun",
+  "spring festival travel",
+  "china migration",
+  "largest human migration",
+  "spring festival",
+  "lunar new year china",
+  "china travel",
+  "china travel expert",
+  "chinese new year",
+  "reunion dinner"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "guzheng-calm-01.mp3",
+ "aiFootage": false,
+ "format": "E",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot d（China, Explained in 40 Seconds，对照组）。选春运：大数字（约90亿人次/40天，地球最大周期性迁徙），先讲代价冲突（城市搬空、票秒光），再讲原因（春节团圆饭），结尾二选一。贴近当下（12-31跨年，CNY 2027-02-06将至）。素材：点名南京火车站(真中国)+通用高铁/模糊人群(不点名、无外文招牌)；先前印度/日本站素材因会误导地点已弃用。数字标为人次非人数，诚实。",
+ "expectation": "48h 约 20–150：slot d 对照波动极大（12-24 火锅936、12-26 老年大学113、近两日 10/2 偏低）；春运是高共鸣+强时效(跨年)+大数字题，温暖团圆角度，期望高于近两日、冲中位上方。",
+ "localizations": {
+  "es": {
+   "title": "9 Billion Trips: Earth's Largest Human Migration | China Travel Expert",
+   "description": "Chunyun — China's Spring Festival travel rush — is the world's largest human migration: ~9 billion trips in 40 days, all for the family reunion dinner. AI narration."
+  },
+  "pt": {
+   "title": "9 Billion Trips: Earth's Largest Human Migration | China Travel Expert",
+   "description": "Chunyun — China's Spring Festival travel rush — is the world's largest human migration: ~9 billion trips in 40 days, all for the family reunion dinner. AI narration."
+  },
+  "id": {
+   "title": "9 Billion Trips: Earth's Largest Human Migration | China Travel Expert",
+   "description": "Chunyun — China's Spring Festival travel rush — is the world's largest human migration: ~9 billion trips in 40 days, all for the family reunion dinner. AI narration."
+  },
+  "hi": {
+   "title": "9 Billion Trips: Earth's Largest Human Migration | China Travel Expert",
+   "description": "Chunyun — China's Spring Festival travel rush — is the world's largest human migration: ~9 billion trips in 40 days, all for the family reunion dinner. AI narration."
+  },
+  "ar": {
+   "title": "9 Billion Trips: Earth's Largest Human Migration | China Travel Expert",
+   "description": "Chunyun — China's Spring Festival travel rush — is the world's largest human migration: ~9 billion trips in 40 days, all for the family reunion dinner. AI narration."
+  },
+  "fr": {
+   "title": "9 Billion Trips: Earth's Largest Human Migration | China Travel Expert",
+   "description": "Chunyun — China's Spring Festival travel rush — is the world's largest human migration: ~9 billion trips in 40 days, all for the family reunion dinner. AI narration."
+  }
+ },
+ "publishAt": "2026-12-31T23:00:00Z"
+}
