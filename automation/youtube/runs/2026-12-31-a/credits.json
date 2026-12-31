@@ -1,0 +1,48 @@
+[
+  {
+    "id": "px-40480041",
+    "sourceUrl": "https://www.pexels.com/video/scenic-walk-through-dali-old-town-market-40480041/",
+    "photographer": "LayG Traveller",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "Dali Old Town",
+    "at": [
+      [
+        0,
+        8.97
+      ],
+      [
+        23.97,
+        30.93
+      ]
+    ]
+  },
+  {
+    "id": "px-40632991",
+    "sourceUrl": "https://www.pexels.com/video/exploring-the-bustling-streets-of-dali-town-40632991/",
+    "photographer": "LayG Traveller",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "Dali",
+    "at": [
+      [
+        8.97,
+        16.97
+      ]
+    ]
+  },
+  {
+    "id": "px-40480040",
+    "sourceUrl": "https://www.pexels.com/video/explore-dali-ancient-town-s-vibrant-streets-40480040/",
+    "photographer": "LayG Traveller",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "Dali",
+    "at": [
+      [
+        16.97,
+        23.97
+      ]
+    ]
+  }
+]
