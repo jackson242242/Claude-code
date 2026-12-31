@@ -1,3 +1,33 @@
+## 2026-12-31 post-mortem (baseline = 14d median views of Shorts ≥3d old: 65)
+- 2026-12-29 b Mle1hyp7PSY | 217v 1L 0C @2d | ×3.34 | WINNER — replicate this hook shape today | Half of China Doesn't Eat Rice — the North Runs on Wheat | China Trave
+- 2026-12-29 c v_7rIW8pIRE | 68v 2L 0C @2d | ×1.05 | baseline | Zhangjiajie: The Real Mountains Behind Avatar | China Travel Expert
+- 2026-12-30 a HWEWef2wilo | 60v 2L 0C @1d | ×0.92 | baseline | Walk Nanjing in the Rain: Why the Whole Street Hides Under One Roof | 
+- 2026-12-29 a TDAD01_UTbQ | 43v 1L 0C @2d | ×0.66 | baseline | Walk Into Guangxi: Why These Stone Peaks Rise Straight Up | China Trav
+- 2026-12-30 c 8_Cz-fPcTF0 | 14v 0L 0C @1d | ×0.22 | LOSER — avoid this shape today | Horseshoe Bend: How a Flat River Carved a 270° Canyon | China Travel E
+- 2026-12-29 d 8Mjn33Klvpk | 10v 0L 0C @2d | ×0.15 | LOSER — avoid this shape today | Most of the World's Christmas Is Made in One Chinese City | China Trav
+- 2026-12-30 b 66q22i_iY18 | 10v 0L 0C @1d | ×0.15 | LOSER — avoid this shape today | China Ships 174 Billion Parcels a Year — Machines Do Most of It | Chin
+- 2026-12-30 d TrVFK_jxKAY | 2v 0L 0C @1d | ×0.03 | LOSER — avoid this shape today | 100 Million Chinese Dance in Public Squares Every Night | China Travel
+- like-rate (fresh Shorts): 1.42% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 64v (n=107) · 72h 69v (n=103)
+- 2026-12-29 b fmt:- Mle1hyp7PSY | 48h 217v 1L 0C | 72h — | Half of China Doesn't Eat Rice — the North Runs on Wheat | C
+- 2026-12-29 a fmt:- TDAD01_UTbQ | 48h 43v 1L 0C | 72h — | Walk Into Guangxi: Why These Stone Peaks Rise Straight Up | 
+- 2026-12-28 d fmt:- 71RuHpOyU6w | 48h ~69v 1L 0C | 72h — | Why 1.4 Billion People Drink Hot Water — China, Explained in
+- 2026-12-28 c fmt:- Seu3hPs6uQc | 48h ~32v 0L 0C | 72h — | This Isn't CGI — The Giant's Causeway and Its 40,000 Stone C
+- 2026-12-28 b fmt:- MIqsFcpxDxc | 48h 35v 1L 0C | 72h 35v 1L 0C | Why Solar Is Now the Cheapest Power on Earth — and China Kee
+- 2026-12-28 a fmt:- 64dvvC_dQrQ | 48h 95v 0L 0C | 72h 96v 0L 0C | Walk Hong Kong's Busiest Street — Why the City Grows Straigh
+- 2026-12-27 d fmt:- onxSCI6f_SE | 48h ~15v 1L 0C | 72h ~15v 1L 0C | China Is One Clock Wide — One Time Zone for a Whole Country 
+- 2026-12-27 c fmt:- GWL-hMAS3dE | 48h ~38v 0L 0C | 72h ~40v 0L 0C | This Bird Looks Painted — China's Golden Pheasant Is Real | 
+- 2026-12-27 b fmt:- 1mppxFx5u3s | 48h 48v 0L 0C | 72h 61v 0L 0C | Why Sichuan Food Numbs Your Mouth — It's Not the Chili | Chi
+- 2026-12-27 a fmt:- LfUsffelJKw | 48h 88v 2L 0C | 72h 90v 2L 0C | Walk Into the Forbidden City — Why Its Walls Are That Red | 
+- 2026-12-26 d fmt:- PfuFTqOZdbE | 48h ~113v 1L 0C | 72h ~127v 1L 0C | 310 Million Chinese Are Over 60 — and Fighting to Get Back t
+- 2026-12-26 c fmt:- gTgNg0ywxO4 | 48h ~85v 0L 0C | 72h ~86v 0L 0C | This Is Not CGI — Pamukkale, Turkey's White Stone Terraces |
+- 2026-12-26 b fmt:- d6l6MmaD63g | 48h 7v 0L 0C | 72h 7v 0L 0C | How a Paper QR Code Replaced the Wallet in China | China Tra
+- 2026-12-26 a fmt:- iwswsLXCoPU | 48h 154v 5L 0C | 72h 156v 5L 0C | Drifting Through Nanxun — China's 800-Year-Old Silk Water To
+- 2026-12-25 d fmt:- Qn078l5u9LY | 48h ~32v 0L 0C | 72h ~34v 0L 0C | 3.4 Million Chase 35,700 Jobs — China's Toughest Exam | Chin
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-30 post-mortem (baseline = 14d median views of Shorts ≥3d old: 70)
 - 2026-12-29 b Mle1hyp7PSY | 163v 1L 0C @1d | ×2.33 | WINNER — replicate this hook shape today | Half of China Doesn't Eat Rice — the North Runs on Wheat | China Trave
 - 2026-12-28 a 64dvvC_dQrQ | 95v 0L 0C @2d | ×1.36 | baseline | Walk Hong Kong's Busiest Street — Why the City Grows Straight Up | Chi

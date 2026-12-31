@@ -63,3 +63,8 @@ Baseline 2026-07-08 (from vidIQ channel stats): 21 subscribers, 16,464 lifetime 
 ## 2026-12-21 (Mon) vidIQ channel pulse (last 28d, 2026-11-23→12-21; 5 credits, bal 135→130)
 - views 15,821 · engagedViews 3,495 · est. min watched 1,338 · subscribersGained +14 · likes 123 · comments 1
 - Read: ~565 views/day; subs +14/28d (goal = subscribers). Engagement still thin (1 comment/28d) — discussion hooks + first-comment seed remain the lever, but comment-seed stays BLOCKED (no youtube.force-ssl). Analytics API (free) still 403 → vidIQ is the only pulse. No pillar reorder (wildlife core + food/arch MISCONCEPTION already lead, matches postmortem winners).
+
+## 2026-12-31 (Thu) vidIQ pulse — channel UCSU99qan7oWIEY-c8uYmuSQ, 28d (12-03..12-31)
+views 16,137 · engagedViews 3,812 · estMinWatched 1,364 · subsGained 11 · likes 123 · comments 2.
+Derived: like rate ~0.76%/views (~3.2%/engaged); subs per 1k views ~0.68. 5 vidIQ credits (balance 150→145).
+Series test in force (fixed slots a/b/c/d) → no queue reorder from this pulse; recorded only. Analytics API (free) still 403.

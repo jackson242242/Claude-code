@@ -1,3 +1,10 @@
+## 2026-12-31 (Thu) — series test day 8/14 (direction note)
+- Strongest recent signal remains the food-misconception shape (12-29 wheat/rice ×3.34, 217v @48h) and WWM walks (Nanxun 154, HK 95, Forbidden City 88). Replicated both today (b eight-cuisines, a Dali walk).
+- EIW China-wonder days hold a steady-mid band (~40-85); worldwide days wobble lower recently (Horseshoe Bend 14 @1d). Kept the China/world alternation per owner §3.
+- Slot d (control) is high-variance; recent lows (10, 2) -> leaned into a timely + high-recognition number (Chunyun 9B) for 12-31/New-Year relevance.
+- Channel 28d pulse: 16,137 views, +11 subs, 123 likes, 2 comments -> reach, not conversion, is still the ceiling (subs ~0.68/1k). No new tactic has causal evidence; staying the course on the series test.
+- Dialect-bank deepening skipped (narrated series don't pull from it); discovery subagents skipped (series test fixes topics by footage+facts).
+
 ## 2026-12-25 (Fri — series test day 2/14) [after-window keep-rotation; longform M-Long day]
 - owner-choices import (§0i): 4 new decisions carried into owner-decisions.md §3. Key production changes TODAY: HCW (slot b) now does a FOOD MISCONCEPTION every other day (d-2026-12-24-food=A) → MSG; EIW (slot c) alternates China/worldwide (d-2026-12-21-wildlife=A) → today China = Zhangye Danxia. Slot d kept as control, judge line 82 (d-2026-12-21-control=A). Comments re-auth DEFERRED by owner (d-2026-11-29-comments=C) → comment-seed stays blocked by choice.
 - FOOTAGE reality: Chinese natural-wonder VIDEO is scarce slug-named on Pexels (zhangye danxia / shilin / jiuzhaigou / huanglong / zhangjiajie probes all returned generic or foreign-slug clips). BUT slug-named Danxia PHOTOS are plentiful → EIW built via assemble-video --clips pxp- (Ken-Burns) rather than shorts-studio (which is video-only). Note for future EIW China days: prefer photo-lane for landforms, video-lane for animals.
