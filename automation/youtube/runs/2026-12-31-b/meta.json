@@ -1,0 +1,55 @@
+{
+ "title": "China Doesn't Have One Cuisine — It Has Eight | China Travel Expert",
+ "description": "You think all Chinese food tastes the same? It doesn't. China has eight major regional cuisines (八大菜系) — and they split along the map for one reason: geography.\n\nThe country spans roughly 5,000 km of climates and terrains, so every region cooked with whatever grew there. Inland Sichuan leans on chili and the numbing Sichuan peppercorn; the Cantonese coast prizes freshness and light sauces that let the ingredient speak. Shandong, Jiangsu, Zhejiang, Fujian, Hunan and Anhui each add their own. Which means \"Chinese food\" is really eight separate kitchens.\n\n★ Expert Tip: In China, ask which province a dish is from — \"这是哪里的菜?\" — and you'll order far better than reading a generic \"Chinese menu.\"\n\n中国没有一种菜，而是八大菜系——因为气候和地形差别，每个地方就地取材。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-31):\n• China has eight major regional cuisines, shaped by regional climate and geography: TravelChinaGuide — 8 Major Cuisines https://www.travelchinaguide.com/intro/cuisine_drink/cuisine/eight_cuisines.htm + Wikipedia — Chinese regional cuisine https://en.wikipedia.org/wiki/Chinese_regional_cuisine\n• Sichuan cuisine is defined by chili and the numbing Sichuan peppercorn; Cantonese cuisine by minimal sauce and freshness: TravelChinaGuide (same) + Wikipedia (same)\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License): Angela Roma, Sherine, alleksana, Hoàng Thanh Hòa, Mikhail Nilov — type-level dishes (dim sum, noodles, hotpot).\n🎵 Music: Underscore Docu 02 (AI-generated, vidIQ)\n\n#ChinaTravel #ChinaTravelExpert #ChineseFood",
+ "tags": [
+  "chinese food",
+  "eight cuisines",
+  "how china works",
+  "sichuan food",
+  "cantonese food",
+  "chinese cuisine",
+  "china travel",
+  "china travel expert",
+  "china food guide",
+  "ba da cai xi"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "underscore-docu-02.mp3",
+ "aiFootage": false,
+ "format": "HCW",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot b（How China Works），owner-decision d-2026-12-24-food：今日为食物误解日（12-30 parcels 为系统日→今日食物）。复刻12-29爆款“半个中国不吃米”的区域多样性形状，但换新误解：中国有八大菜系（非单一口味），用 because/so/which-means 讲地理成因。素材为通用菜式特写（蒸笼/面/火锅，不点名地点），诚实。",
+ "expectation": "48h 约 90–220：b 近期两极分化，食物误解是强变体（12-25 味精118、12-29 面米217爆），系统日弱（12-30 parcels10）；今日为食物误解日，取八大菜系高共鸣题，期望对标12-29爆款区间但不必复现。",
+ "localizations": {
+  "es": {
+   "title": "China Has Eight Cuisines, Not One | China Travel Expert",
+   "description": "China doesn't have one cuisine — it has eight regional 菜系, shaped by climate and geography from spicy Sichuan to fresh Cantonese. AI narration."
+  },
+  "pt": {
+   "title": "China Has Eight Cuisines, Not One | China Travel Expert",
+   "description": "China doesn't have one cuisine — it has eight regional 菜系, shaped by climate and geography from spicy Sichuan to fresh Cantonese. AI narration."
+  },
+  "id": {
+   "title": "China Has Eight Cuisines, Not One | China Travel Expert",
+   "description": "China doesn't have one cuisine — it has eight regional 菜系, shaped by climate and geography from spicy Sichuan to fresh Cantonese. AI narration."
+  },
+  "hi": {
+   "title": "China Has Eight Cuisines, Not One | China Travel Expert",
+   "description": "China doesn't have one cuisine — it has eight regional 菜系, shaped by climate and geography from spicy Sichuan to fresh Cantonese. AI narration."
+  },
+  "ar": {
+   "title": "China Has Eight Cuisines, Not One | China Travel Expert",
+   "description": "China doesn't have one cuisine — it has eight regional 菜系, shaped by climate and geography from spicy Sichuan to fresh Cantonese. AI narration."
+  },
+  "fr": {
+   "title": "China Has Eight Cuisines, Not One | China Travel Expert",
+   "description": "China doesn't have one cuisine — it has eight regional 菜系, shaped by climate and geography from spicy Sichuan to fresh Cantonese. AI narration."
+  }
+ },
+ "publishAt": "2026-12-31T17:00:00Z"
+}
