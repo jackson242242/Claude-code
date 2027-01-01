@@ -1,0 +1,28 @@
+{
+ "id": "2026-12-24-b-delivery",
+ "series": "HOW CHINA WORKS",
+ "voice": {
+  "voice": "marin",
+  "instructions": "lively curious storyteller talking to one friend, fast energetic pace about 180 words per minute, short pauses, playful on the question, never announcer-like",
+  "pauseMs": 150,
+  "tempo": 1.1
+ },
+ "music": { "file": "el-docu-underscore-04.mp3", "volume": 0.15 },
+ "lines": [
+  { "id": "hook", "say": "China runs about 7.45 million delivery riders.", "zh": "中国约有 745 万外卖骑手" },
+  { "id": "flip", "say": "You picture one rider, one meal. It works the opposite way.", "zh": "你以为一人一单，其实正相反" },
+  { "id": "because", "say": "Because cities here stack millions into the same tall blocks,", "zh": "因为城市把千万人叠进高楼" },
+  { "id": "so", "say": "so lunch orders pile up on the same few streets.", "zh": "午餐订单挤在同样几条街" },
+  { "id": "batch", "say": "The app hands one rider a batch, all heading the same way.", "zh": "系统给一个骑手派一批同向订单" },
+  { "id": "means", "say": "Which means a single trip can feed a whole office floor.", "zh": "一趟就能喂饱一整层楼" },
+  { "id": "tip", "say": "Order from a kitchen close by, and your meal rides in that batch and comes faster.", "zh": "点近处的店，拼在一批里，来得更快" },
+  { "id": "ask", "say": "Batched with four other lunches, or brought straight to you — which do you want?", "zh": "和别人拼单，还是专人专送？你选" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "because", "clip": "40844222", "in": 0.3, "cx": 0.5, "label": "Kunming, China" },
+  { "type": "footage", "from": "because", "to": "batch", "clip": "33933031", "in": 0.3, "cx": 0.5, "label": "Shanghai" },
+  { "type": "footage", "from": "batch", "to": "tip", "clip": "38939529", "in": 0.3, "cx": 0.5, "label": "Nanning, China" },
+  { "type": "footage", "from": "tip", "to": "end", "clip": "36694863", "in": 0.1, "cx": 0.5, "label": "Guangzhou",
+    "vote": ["BATCHED", "STRAIGHT"] }
+ ]
+}

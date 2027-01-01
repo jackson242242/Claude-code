@@ -1,0 +1,55 @@
+{
+ "title": "This Isn't CGI — China's Rainbow Mountains at Zhangye | China Travel Expert",
+ "description": "This is not CGI. It's Zhangye, in northwest China — a whole range of hills striped like a layer cake.\n\nThe colors are iron: rust red, gold, and green, baked into layers of sandstone. Rivers and lakes laid those layers down over millions of years. Then the same slow collision that raised the Tibetan Plateau tilted the beds on edge, and wind and rain carved them into sharp, striped ridges. It's a UNESCO Global Geopark — and no, nothing here is painted.\n\n★ Expert Tip: the stripes glow brightest in low sun and just after rain. Go late afternoon near the Linze gate of the Zhangye Danxia Geopark, Gansu, and skip the flat midday light.\n\nSee it at sunset, or after rain when the colors glow? Tell me below.\n\n这不是特效，是中国西北的张掖丹霞。颜色来自铁：铁红、金黄、青绿，烤进砂岩，再被隆起青藏高原的碰撞掀立、风雨刻成条纹。它是联合国世界地质公园——没有一处是画的。\n—\nI'm mapping ALL of China — real places, real geology, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-25):\n• Zhangye is a UNESCO Global Geopark; striped sandstone/mineral layers; colours from iron: Wikipedia \"Zhangye National Geopark\" https://en.wikipedia.org/wiki/Zhangye_National_Geopark\n• Danxia colours from iron oxide and other minerals; layers tilted and eroded: Geology In https://www.geologyin.com/2015/09/rainbow-mountains-in-chinas-danxia.html\n🖼 Footage (Pexels License): still photos by daydream and others — all of the Zhangye Danxia landform, Gansu.\n🎵 Music: Cinema Orient 01 (AI-generated, vidIQ)\n\n#EarthIsWeird #Zhangye #ChinaTravel",
+ "tags": [
+  "zhangye danxia",
+  "rainbow mountains china",
+  "zhangye national geopark",
+  "danxia landform",
+  "earth is weird",
+  "gansu china",
+  "colorful mountains",
+  "china nature",
+  "china travel",
+  "china travel expert"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "publishAt": "2026-12-25T20:00:00Z",
+ "music": "cinema-orient-01.mp3",
+ "aiFootage": false,
+ "format": "EIW",
+ "footage": "photo",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot c（Earth Is Weird）。按 owner 决定 d-2026-12-21-wildlife，EIW 隔日做中国奇景（12-24 全球=乌尤尼，今日=中国）。张掖丹霞「这不是特效」是 EIW 最强形象。无 slug 点名视频 → 用 slug 点名照片 Ken-Burns（assemble-video --clips pxp-），诚实标注联合国世界地质公园（非世界遗产）、颜色来自铁。frame0 非航拍（观景视角）。",
+ "expectation": "48h 约 30–90：EIW 全球版 12-24 乌尤尼仅 17（×0.24），但中国彩色山画面更震撼、辨识度更高，或优于全球版；按 §0i 需过 82 才算好。",
+ "localizations": {
+  "es": {
+   "title": "Esto no es CGI: las montañas arcoíris de China en Zhangye",
+   "description": "No es CGI. Es Zhangye, en el noroeste de China: colinas rayadas como un pastel. Los colores son de hierro en capas de arenisca, inclinadas por el choque que elevó el Tíbet y talladas por la erosión. Es un Geoparque Mundial de la UNESCO. Narración con voz de IA."
+  },
+  "pt": {
+   "title": "Isto não é CGI: as montanhas arco-íris da China em Zhangye",
+   "description": "Não é CGI. É Zhangye, no noroeste da China: colinas listradas como um bolo. As cores vêm do ferro em camadas de arenito, inclinadas pela colisão que ergueu o Tibete e esculpidas pela erosão. É um Geoparque Mundial da UNESCO. Narração com voz de IA."
+  },
+  "id": {
+   "title": "Ini bukan CGI: gunung pelangi China di Zhangye",
+   "description": "Ini bukan CGI. Ini Zhangye, di barat laut China: perbukitan belang seperti kue lapis. Warnanya dari besi dalam lapisan batu pasir, dimiringkan oleh tumbukan yang mengangkat Tibet dan dipahat erosi. Ini Geopark Global UNESCO. Narasi memakai suara AI."
+  },
+  "hi": {
+   "title": "यह CGI नहीं है: झांगये में चीन के इंद्रधनुषी पहाड़",
+   "description": "यह CGI नहीं, यह झांगये है, उत्तर-पश्चिम चीन में — केक जैसी धारीदार पहाड़ियाँ। रंग बलुआ पत्थर की परतों में लोहे से हैं, जिन्हें तिब्बत उठाने वाली टक्कर ने झुकाया और कटाव ने तराशा। यह UNESCO ग्लोबल जियोपार्क है। आवाज़ AI से बनी है।"
+  },
+  "ar": {
+   "title": "هذه ليست رسومًا حاسوبية: جبال الصين القوس قزحية في جانغ‌يه",
+   "description": "ليست رسومًا حاسوبية. إنها جانغ‌يه شمال غرب الصين: تلال مخططة كالكعكة. الألوان من الحديد في طبقات حجر رملي، أمالها التصادم الذي رفع التبت ونحتها التعرية. إنها حديقة جيولوجية عالمية لليونسكو. التعليق بصوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Ce n'est pas de la CGI : les montagnes arc-en-ciel de Chine à Zhangye",
+   "description": "Ce n'est pas de la CGI. C'est Zhangye, dans le nord-ouest de la Chine : des collines rayées comme un gâteau. Les couleurs viennent du fer dans des couches de grès, inclinées par la collision qui a soulevé le Tibet et sculptées par l'érosion. C'est un géoparc mondial UNESCO. Narration par voix d'IA."
+  }
+ }
+}

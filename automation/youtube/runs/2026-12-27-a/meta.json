@@ -1,0 +1,53 @@
+{
+ "title": "Walk Into the Forbidden City — Why Its Walls Are That Red | China Travel Expert",
+ "description": "You're walking into Beijing's Forbidden City — and that deep red on the walls isn't just paint.\n\nIt's imperial red: in Chinese tradition the colour of fire, power and good fortune. The golden roofs above it? Yellow was the emperor's colour almost alone, reserved for his buildings. Behind these gates sat the centre of an empire for roughly 500 years, from 1420 until 1912 — and today you can simply walk in, six centuries of red at your shoulder.\n\n★ Expert Tip: book your Forbidden City ticket online a few days ahead (daily entries sell out), enter from the south Meridian Gate, and walk straight up the central axis first before the crowds build.\n\n你正走进北京的紫禁城——红墙是帝王红，象征火、权力与福气；黄色只属于皇帝。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-27):\n• Imperial red = fire/power/fortune; yellow reserved for the emperor: Wikipedia — Color in Chinese culture https://en.wikipedia.org/wiki/Color_in_Chinese_culture + The Palace Museum guide https://palacemuseumbeijing.com/forbidden-city-architecture-symbolism/\n• Centre of the empire ~500 years (1420–1912): Wikipedia — Forbidden City https://en.wikipedia.org/wiki/Forbidden_City + UNESCO World Heritage https://whc.unesco.org/en/list/439\n🎙 Narration: AI-generated voice (OpenAI).\n🎥 Footage (Pexels License): LayG Traveller — walking the Forbidden City entrance and red-wall path.\n🎵 Music: Acoustic Journey 01 (AI-generated, ElevenLabs)\n\n#ChinaTravel #ChinaTravelExpert #ForbiddenCity",
+ "tags": [
+  "forbidden city",
+  "forbidden city beijing",
+  "imperial red",
+  "chinese architecture",
+  "beijing travel",
+  "palace museum",
+  "walk with me china",
+  "china travel",
+  "china travel expert"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "public",
+ "music": "el-acoustic-journey-01.mp3",
+ "aiFootage": false,
+ "format": "WWM",
+ "footage": "licensed-pov",
+ "povType": "walk",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot a（Walk With Me: China）。用 pov-library 里 LayG Traveller 两条 slug 点名 forbidden city 的第一人称步行素材（0帧前进、非航拍），红墙黄瘦都在画面内，配第二人称旁白讲帝王红。超时（13:00Z 已过）改为立即公开。",
+ "expectation": "48h 约 70–120：WWM 第一人称古建步行观感强，紫禁城是顶流搜索词；风险是红墙题材常见。",
+ "localizations": {
+  "es": {
+   "title": "Entra a la Ciudad Prohibida: por qué sus muros son tan rojos | China Travel Expert",
+   "description": "Caminas hacia la Ciudad Prohibida de Pekín. Ese rojo es el rojo imperial: fuego, poder y fortuna; el amarillo era solo del emperador. Fue el centro del imperio unos 500 años. Narración con voz de IA."
+  },
+  "pt": {
+   "title": "Entre na Cidade Proibida: por que seus muros são tão vermelhos | China Travel Expert",
+   "description": "Você entra na Cidade Proibida de Pequim. Esse vermelho é o vermelho imperial: fogo, poder e sorte; o amarelo era só do imperador. Foi o centro do império por cerca de 500 anos. Narração com voz de IA."
+  },
+  "id": {
+   "title": "Masuk Kota Terlarang: kenapa dindingnya semerah itu | China Travel Expert",
+   "description": "Kamu masuk Kota Terlarang Beijing. Merah itu merah kekaisaran: api, kuasa, keberuntungan; kuning hanya milik kaisar. Pusat kekaisaran sekitar 500 tahun. Narasi memakai suara AI."
+  },
+  "hi": {
+   "title": "फॉरबिडन सिटी में चलें — दीवारें इतनी लाल क्यों | China Travel Expert",
+   "description": "आप बीजिंग की फॉरबिडन सिटी में प्रवेश कर रहे हैं। यह लाल — शाही लाल: आग, शक्ति, सौभाग्य; पीला केवल सम्राट का। आवाज़ AI से।"
+  },
+  "ar": {
+   "title": "ادخل المدينة المحرمة: لماذا جدرانها شديدة الاحمرار | China Travel Expert",
+   "description": "تدخل المدينة المحرمة في بكين. هذا الأحمر أحمر إمبراطوري: النار والقوة والحظ; والأصفر للإمبراطور وحده. التعليق بصوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Entrez dans la Cité interdite : pourquoi ses murs sont si rouges | China Travel Expert",
+   "description": "Vous entrez dans la Cité interdite de Pékin. Ce rouge est le rouge impérial : feu, pouvoir, bonne fortune ; le jaune n'appartenait qu'à l'empereur. Centre de l'empire pendant ~500 ans. Narration par voix d'IA."
+  }
+ }
+}

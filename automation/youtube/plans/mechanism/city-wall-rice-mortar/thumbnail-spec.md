@@ -1,0 +1,8 @@
+# Thumbnail spec — sticky-rice mortar M-Long (2027-02-19)
+Rule: real, bright, wide photo + <=4 words, code-drawn text (Pillow/ffmpeg). No AI image of a wall, a bowl of rice or a brick. Check at 168x94.
+- **T0 (A):** slug-named Nanjing Ming-wall photo (Pexels slug contains "nanjing" + "city-wall"/"zhonghua-gate"/"zhongshan-gate"/"ming-wall" — e.g. px-38791823 "nanjing-zhongshan-gate-cyclist-scenic-view" if a frame shows the brick face clearly — or a Commons file whose title names the Nanjing wall/gate, CC BY credited in the description), eye-level, brick courses visible. Code-drawn overlay: one mortar joint traced in gold with a small code-drawn rice-grain icon on it. Text "RICE IN THE WALL" (gold, 150 px bold).
+- **T1 (B):** split: left = the real Nanjing photo, right = code-drawn iodine test tube turning purple next to a mortar chip (S3 frame). Text "IS RICE IN IT?" (4 words max).
+- **T2 (C):** full-frame code-drawn close-up of a stamped Ming brick (generic placeholder inscription from S5, never a copy of a real brick or a celebrity's name) with gold mortar joints around it; real photo inset top-left only if slug-named. Text "SIGNED BY ITS MAKER".
+- If NO slug-named photo exists: use B or C with the diagram full-frame and a map pin "Nanjing" — never the Great Wall, Xi'an Bell/Drum Tower, Pingyao or a European castle as a stand-in, and never a wall photo captioned with a place its slug/title does not carry.
+- Avoid: "stronger than concrete", "indestructible", "magic glue", "Great Wall", any length or brick count, "600 million", "executed", faces, celebrity names or images; >4 words.
+- Pick A/B/C by the 14-day CTR check after publish; default A.

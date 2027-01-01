@@ -1,0 +1,7 @@
+[
+ { "id": "px-40480041", "in": 0, "out": 9, "label": "Dali Old Town", "fit": "crop" },
+ { "id": "px-40632991", "in": 0, "out": 8, "label": "Dali", "fit": "crop" },
+ { "id": "px-40480040", "in": 0, "out": 7, "label": "Dali", "fit": "crop" },
+ { "id": "px-40480041", "in": 2, "out": 9, "label": "Dali Old Town", "fit": "crop" },
+ { "id": "px-40632991", "in": 1, "out": 6, "label": "Dali", "fit": "crop" }
+]

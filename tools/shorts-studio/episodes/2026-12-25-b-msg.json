@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-25-b-msg",
+ "series": "HOW CHINA WORKS",
+ "voice": {
+  "voice": "marin",
+  "instructions": "lively curious storyteller talking to one friend, fast energetic pace about 185 words per minute, short pauses, playful on the question, never announcer-like",
+  "pauseMs": 140,
+  "tempo": 1.1
+ },
+ "music": { "file": "underscore-docu-02.mp3", "volume": 0.15 },
+ "lines": [
+  { "id": "hook", "say": "MSG gets blamed for Chinese restaurant syndrome.", "zh": "味精被当成中餐综合症的元凶" },
+  { "id": "flip", "say": "But it's the same savory molecule that's in tomatoes.", "zh": "但它和番茄里的鲜味分子一样" },
+  { "id": "because", "say": "Because MSG is just glutamate, the taste in parmesan and soy sauce.", "zh": "味精其实就是谷氨酸，奶酪酱油里都有" },
+  { "id": "so", "say": "So your body treats it exactly like a tomato's.", "zh": "身体处理它，和番茄里的没分别" },
+  { "id": "means", "say": "Which means the whole scare traces to one 1968 letter.", "zh": "整场恐慌，源自 1968 年一封信" },
+  { "id": "fda", "say": "The FDA rates it safe, like salt or vinegar.", "zh": "美国 FDA 列为安全，和盐、醋同级" },
+  { "id": "salt", "say": "And it carries about a third of the sodium of salt.", "zh": "而它的钠，只有食盐的约三分之一" },
+  { "id": "ask", "say": "Shake it on, or still avoid it? Tell me.", "zh": "照样加，还是继续避开？" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "because", "clip": "34804760", "in": 0.2, "label": "Chinese cooking" },
+  { "type": "footage", "from": "because", "to": "means", "clip": "7237205", "in": 0.5, "label": "Soy sauce" },
+  { "type": "footage", "from": "means", "to": "salt", "clip": "6666909", "in": 0.2, "label": "Tomatoes" },
+  { "type": "footage", "from": "salt", "to": "end", "clip": "4902158", "in": 0.2, "label": "Seasoning", "card": ["Glutamate is glutamate", "~1/3 the sodium of table salt"], "vote": ["SHAKE ON", "AVOID"] }
+ ]
+}

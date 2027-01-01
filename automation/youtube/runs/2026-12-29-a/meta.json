@@ -1,0 +1,55 @@
+{
+ "title": "Walk Into Guangxi: Why These Stone Peaks Rise Straight Up | China Travel Expert",
+ "description": "You're climbing into Guangxi, in southern China — green steps, grey stone towers, and no skyline at all.\n\nThose peaks aren't ordinary hills. They're what's left after rainwater slowly dissolved thick beds of limestone over an immense span of time — a landscape geologists call tower karst, or fenglin. The soft rock washes away; the hardest cores stay standing as separate stone towers rising straight out of flat fields. It's the same process that shaped the famous Li River scenery between Guilin and Yangshuo.\n\n★ Expert Tip: for the best peaks, take the Li River cruise from Guilin down to Yangshuo, then bike the Yulong River among the towers.\n\n那些山峰不是土丘，是雨水经年累月溶蚀石灰岩后留下的峰林——这就是漓江美得像画的原因。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-29):\n• Tower karst (fenglin) forms as rainwater dissolves thick limestone over a very long time: Wikipedia — South China Karst https://en.wikipedia.org/wiki/South_China_Karst + UNESCO World Heritage — South China Karst (ref 1248) https://whc.unesco.org/en/list/1248\n• The Guilin–Yangshuo Li River is the classic fenglin karst landscape: Wikipedia — Li River https://en.wikipedia.org/wiki/Li_River + Facts and Details — Guilin, Yangshuo and the Li River https://factsanddetails.com/china/cat15/sub96/entry-6494.html\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License): LayG Traveller (Guangxi karst walkway).\n🎵 Music: Mountain Calm 01 (AI-generated, ElevenLabs)\n\n#ChinaTravel #ChinaTravelExpert #Guangxi",
+ "tags": [
+  "guangxi",
+  "guilin",
+  "li river",
+  "yangshuo",
+  "karst",
+  "fenglin",
+  "walk with me china",
+  "china travel",
+  "china travel expert",
+  "china nature"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "el-mountain-calm-01.mp3",
+ "aiFootage": false,
+ "format": "WWM",
+ "footage": "licensed-pov",
+ "povType": "walk",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot a（Walk With Me: China）。选广西：库里 slug 点名广西的第一人称步行素材，且有清晰洞见——峰林是雨水溶蚀石灰岩而成，解释了眼前的石塔。重庆库存已用尽，澳门/苏州素材不稳（Commons 429 / 已用），广西是最可靠的未用彩色前进步行素材。",
+ "expectation": "48h 约 90–160：WWM 近期最强（12-26 南浔 154、12-27 紫禁城 88、12-28 香港 86），绿色峰林画面前 2 秒抓眼；风险是山景比街景弱。",
+ "localizations": {
+  "es": {
+   "title": "Camina por Guangxi: por qué estos picos de piedra se alzan rectos | China Travel Expert",
+   "description": "Los picos de Guangxi son karst de torre (fenglin): la lluvia disolvió la caliza durante muchísimo tiempo y dejó torres de roca. El paisaje clásico del río Li. Voz de IA."
+  },
+  "pt": {
+   "title": "Caminhe por Guangxi: por que estes picos de pedra sobem retos | China Travel Expert",
+   "description": "Os picos de Guangxi são carste de torre (fenglin): a chuva dissolveu o calcário por muito tempo e deixou torres de rocha. A paisagem clássica do rio Li. Narração por IA."
+  },
+  "id": {
+   "title": "Menyusuri Guangxi: kenapa menara batu ini menjulang lurus | China Travel Expert",
+   "description": "Puncak Guangxi adalah karst menara (fenglin): hujan melarutkan batu kapur dalam waktu sangat lama, menyisakan menara batu. Lanskap khas Sungai Li. Narasi suara AI."
+  },
+  "hi": {
+   "title": "गुआंगशी में टहलें: ये पत्थर के शिखर सीधे क्यों उठते हैं | China Travel Expert",
+   "description": "गुआंगशी के शिखर टावर कार्स्ट हैं: बारिश ने चूना-पत्थर को घोला। AI आवाज।"
+  },
+  "ar": {
+   "title": "تجوّل في غوانغشي: لماذا ترتفع هذه القمم الحجرية | China Travel Expert",
+   "description": "قمم غوانغشي كارست برجي: أذاب المطر الحجر الجيري عبر زمن طويل. تعليق بصوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Marchez dans le Guangxi : pourquoi ces pics de pierre montent tout droit | China Travel Expert",
+   "description": "Les pics du Guangxi sont un karst à tours (fenglin) : la pluie a dissous le calcaire très longtemps, laissant des tours de roche. Le paysage de la rivière Li. Voix d'IA."
+  }
+ },
+ "publishAt": "2026-12-29T13:00:00Z"
+}

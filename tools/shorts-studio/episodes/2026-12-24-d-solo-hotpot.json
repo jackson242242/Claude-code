@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-24-d-solo-hotpot",
+ "series": "CHINA, EXPLAINED IN 40 SECONDS",
+ "voice": {
+  "voice": "marin",
+  "instructions": "dry and deadpan, warm underneath, talking to one friend, tiny pauses before the turns, about 170 words per minute, never announcer-like",
+  "pauseMs": 160,
+  "tempo": 1.07
+ },
+ "music": { "file": "el-mountain-calm-01.mp3", "volume": 0.14 },
+ "lines": [
+  { "id": "hook", "say": "In China, hotpot is a group ritual.", "zh": "在中国，火锅是一桌人的事" },
+  { "id": "turn", "say": "So why do so many places now set a pot for one?", "zh": "那为什么现在到处有了一人一锅？" },
+  { "id": "reason1", "say": "Because roughly 125 million people now live alone, in one-person households.", "zh": "因为约 1.25 亿人如今独居" },
+  { "id": "reason2", "say": "Eating out by yourself stopped feeling strange, and restaurants noticed.", "zh": "一个人下馆子不再奇怪，餐厅也看到了" },
+  { "id": "detail", "say": "Big chains added single sets, half portions, even a plush toy to sit across from you.", "zh": "连锁店出单人套餐、半份，甚至放个玩偶陪坐" },
+  { "id": "point", "say": "A meal built for sharing quietly grew a table for one.", "zh": "为分享而生的一餐，悄悄长出了一人食" },
+  { "id": "ask", "say": "Hotpot alone — freedom, or a little lonely? Tell me.", "zh": "一个人吃火锅——自由，还是有点孤单？你说" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "reason1", "clip": "19775675", "in": 0.3, "cx": 0.5, "label": "Hotpot" },
+  { "type": "footage", "from": "reason1", "to": "detail", "clip": "7988406", "in": 0.2, "cx": 0.5, "label": "Hotpot" },
+  { "type": "footage", "from": "detail", "to": "ask", "clip": "35636021", "in": 0.3, "cx": 0.5, "label": "Hotpot" },
+  { "type": "footage", "from": "ask", "to": "end", "clip": "31948168", "in": 0.2, "cx": 0.5, "label": "Hotpot",
+    "vote": ["FREEDOM", "LONELY"] }
+ ]
+}

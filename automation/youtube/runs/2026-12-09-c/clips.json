@@ -1,0 +1,7 @@
+[
+ { "id": "px-7034335", "in": 0, "out": 5 },
+ { "id": "px-35473020", "in": 0, "out": 5, "label": "Shanghai" },
+ { "id": "px-34769696", "in": 0, "out": 5, "label": "Beijing" },
+ { "id": "px-30931843", "in": 0, "out": 5, "label": "Suzhou" },
+ { "id": "px-39579617", "in": 0, "out": 5, "label": "Nanjing" }
+]

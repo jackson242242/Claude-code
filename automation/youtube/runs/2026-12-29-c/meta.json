@@ -1,0 +1,54 @@
+{
+ "title": "Zhangjiajie: The Real Mountains Behind Avatar | China Travel Expert",
+ "description": "Stone towers a thousand feet tall, wrapped in cloud like a sci-fi film set. This is Zhangjiajie, in Hunan, China — and it's completely real.\n\nWulingyuan holds more than 3,000 quartz-sandstone pillars, carved not by wind but by water, ice and plant roots prising the rock apart over millions of years — which is why they stand as separate columns, not a solid ridge. The floating 'Hallelujah Mountains' in James Cameron's Avatar were modeled on this landscape; in 2010 one pillar, the Southern Sky Column, was even officially renamed 'Avatar Hallelujah Mountain.' It's a UNESCO World Heritage Site.\n\n★ Expert Tip: ride the Bailong Glass Elevator (one of the world's tallest outdoor lifts) up for the pillar view, then walk the Yuanjiajie clifftop loop.\n\n张家界的三千多根石英砂岩峰柱，是流水与冰历经数百万年雕琢而成；《阿凡达》的悬浮山就取景于此。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-29):\n• Wulingyuan (Zhangjiajie) has 3,000+ quartz-sandstone pillars and is a UNESCO World Heritage Site (1992): Wikipedia — Wulingyuan https://en.wikipedia.org/wiki/Wulingyuan + UNESCO World Heritage — Wulingyuan (ref 640) https://whc.unesco.org/en/list/640\n• The pillars inspired Avatar's floating mountains; the Southern Sky Column was renamed 'Avatar Hallelujah Mountain' in 2010: Wikipedia — Zhangjiajie National Forest Park https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park + CITS — Zhangjiajie / Avatar Mountains https://www.cits.net/china-travel-guide/zhangjiajie---avatar-mountains.html\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License): Guillaume Kremer, Ruben VP, Alejandro B, Deimantas Viburys (Zhangjiajie sandstone pillars).\n🎵 Music: Cinema Reveal 02 (AI-generated, ElevenLabs)\n\n#EarthIsWeird #Zhangjiajie #China",
+ "tags": [
+  "zhangjiajie",
+  "wulingyuan",
+  "avatar mountains",
+  "hunan",
+  "sandstone pillars",
+  "earth is weird",
+  "china travel",
+  "china nature",
+  "china travel expert"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "el-cinema-reveal-02.mp3",
+ "aiFootage": false,
+ "format": "EIW",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot c（Earth Is Weird），owner-decisions §3 本日轮到“中国自然奇观”日（12-24 世界→…→12-28 世界→今日中国）。命名地标的 Pexels 视频缺失，改用张家界 slug 点名照片（Ken-Burns）；开场用《阿凡达》关联而非重复的“not CGI”。",
+ "expectation": "48h 约 35–90：EIW 结构性偏弱（近期 34–85），但阿凡达山认知度高 + 绿山灰柱画面强；图片 Ken-Burns 较实拍略弱。",
+ "localizations": {
+  "es": {
+   "title": "Zhangjiajie: las montañas reales detrás de Avatar | China Travel Expert",
+   "description": "Más de 3.000 pilares de arenisca en Hunan, China, tallados por agua y hielo durante millones de años. Inspiraron las montañas flotantes de Avatar. Patrimonio UNESCO. Voz de IA."
+  },
+  "pt": {
+   "title": "Zhangjiajie: as montanhas reais por trás de Avatar | China Travel Expert",
+   "description": "Mais de 3.000 pilares de arenito em Hunan, China, esculpidos por água e gelo por milhões de anos. Inspiraram as montanhas flutuantes de Avatar. Patrimônio UNESCO. Narração por IA."
+  },
+  "id": {
+   "title": "Zhangjiajie: pegunungan asli di balik Avatar | China Travel Expert",
+   "description": "Lebih dari 3.000 pilar batu pasir di Hunan, China, dipahat air dan es selama jutaan tahun. Menginspirasi gunung melayang di Avatar. Situs UNESCO. Narasi suara AI."
+  },
+  "hi": {
+   "title": "झांगजियाजिए: Avatar के पीछे की असली पहाड़ियाँ | China Travel Expert",
+   "description": "हुनान, चीन में 3,000+ बलुआ पत्थर के स्तंभ, लाखों वर्षों में बने। Avatar की प्रेरणा। AI आवाज।"
+  },
+  "ar": {
+   "title": "جانغ جيا جي: الجبال الحقيقية خلف أفاتار | China Travel Expert",
+   "description": "أكثر من 3000 عمود حجري رملي في هونان، الصين، نحتها الماء والجليد عبر ملايين السنين. ألهمت جبال أفاتار. صوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Zhangjiajie : les vraies montagnes derrière Avatar | China Travel Expert",
+   "description": "Plus de 3 000 piliers de grès dans le Hunan, en Chine, sculptés par l'eau et la glace sur des millions d'années. Ils ont inspiré les montagnes flottantes d'Avatar. Site UNESCO. Voix d'IA."
+  }
+ },
+ "publishAt": "2026-12-29T20:00:00Z"
+}

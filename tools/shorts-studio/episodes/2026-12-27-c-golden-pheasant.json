@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-27-c-golden-pheasant",
+ "series": "EARTH IS WEIRD",
+ "voice": {
+  "voice": "marin",
+  "instructions": "quiet awed narrator, first line flat and factual then opening into wonder, about 170 words per minute, small pauses, never announcer-like",
+  "pauseMs": 150,
+  "tempo": 1.05
+ },
+ "music": { "file": "cinema-orient-01.mp3", "volume": 0.15 },
+ "lines": [
+  { "id": "hook", "say": "This bird looks painted. It isn't.", "zh": "这只鸟像是画出来的，其实不是" },
+  { "id": "what", "say": "It's a golden pheasant, from the mountain forests of central China.", "zh": "这是红腹锦鸡，来自中国中部的山林" },
+  { "id": "colors", "say": "Gold crest, scarlet body, an orange-and-black cape.", "zh": "金冠、朱红身，披着橙黑相间的斗篷" },
+  { "id": "cape", "say": "In courtship the male fans that cape sideways, across his own face.", "zh": "求偶时，公鸟把斗篷侧展，罩住半张脸" },
+  { "id": "tail", "say": "He can be a metre long, and most of that is tail.", "zh": "它可长达一米，大半都是尾羽" },
+  { "id": "female", "say": "The female? Plain brown, so she disappears on the nest.", "zh": "母鸟呢？一身暗褐，趴在巢上就隐形" },
+  { "id": "why", "say": "Bright males win mates; hidden females keep the eggs safe.", "zh": "艳丽招偶，暗淡护卵" },
+  { "id": "ask", "say": "Real bird, or CGI? Look again, then tell me.", "zh": "真鸟，还是特效？再看一眼，告诉我" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "cape", "clip": "34230130", "in": 0.3, "cx": 0.5, "label": "Golden pheasant" },
+  { "type": "footage", "from": "cape", "to": "tail", "clip": "32115685", "in": 0.3, "cx": 0.5, "label": "Golden pheasant" },
+  { "type": "footage", "from": "tail", "to": "why", "clip": "34657870", "in": 0.3, "cx": 0.5, "label": "Golden pheasant, male" },
+  { "type": "footage", "from": "why", "to": "end", "clip": "34230130", "in": 6.0, "cx": 0.5, "label": "Golden pheasant", "card": ["Chrysolophus pictus", "Native to central & western China"], "vote": ["REAL", "CGI"] }
+ ]
+}

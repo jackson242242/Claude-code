@@ -1,0 +1,26 @@
+# 3 child M-Shorts (after the M-Long on 2027-03-19; seeds arch-M-29..31 in state/queue.json)
+M-Shorts run 1 per week (Saturday slot a, stage0Kill rule). The Hanging Temple children (arch-M-26..28) hold 03-27, 04-03, 04-10; these three take the weekly M slot on **2027-04-17, 04-24, 05-01** in this order (re-check the queue — if earlier children slip, these slip behind them).
+**Hook rule from this week: every M-Short hook is MISCONCEPTION** (myth → mechanism, with a sourced number INSIDE the hook). The three myths below are distinct from each other and from the live Leshan Shorts.
+Each: 30-60 s, 1080x1920, code-drawn middle, 2.5 s slug-named real open + **3 s slug-named real close** (open: pxp-38869411 `leshan-giant-buddha-statue-in-sichuan-china`, Guillaume Kremer, portrait, NOT aerial — Shorts frame 0 stays non-aerial; close: a 9:16 centre crop of pxv-38155097 `aerial-view-of-leshan-giant-buddha-china`, Major &Wang, confirm the statue fills the crop; caption "Leshan Giant Buddha, Sichuan" only over these or a verified Commons file whose title names the Leshan Giant Buddha), 2-s CTA "Full video: tap the related video above". NEVER pxp-38869397/38869398/38869381 (slug says Leshan Giant Buddha, image is another Buddha). Diagrams code-drawn; bed from the music vault → containsSyntheticMedia=true; voice disclosed "AI narration". Facts only from the ledger (longform-script.md §2, 2 sources). **Nothing drawn below y=1260.** Renderers: TODO (scene parts S3/S5/S4 of scenes.json re-laid out 9:16; reuse render_diagrams_leshan.py once pre-built, plus the render_fc_drain.py droplet/arrow primitives and render_fc_drain_child.py 9:16 layout).
+Not to repeat: 2026-10-13 a "China's 71m Buddha Didn't Survive 1,200 Years by Luck" (MISCONCEPTION, luck-vs-engineering) and the CHOICE Shorts 2026-11-15 a / 2026-12-08 a (river view/boat vs stairs). None of these three uses "luck", "survived 1,200 years" or boat-vs-stairs as its hook; no single curl count, no storey count, no "indestructible".
+
+1. **arch-M-29 "His Hair Is a Gutter: 3 of 18 Rows Drain the Giant Buddha" (MISCONCEPTION)**
+   - Myth → mechanism: "the curls are just decoration" → three of the 18 rows hide drainage channels.
+   - Hook (on screen): "Not just hair: 3 of its 18 rows of curls are rain gutters."
+   - Steps: head grid of 18 rows → one curl lifts out ("fitted stone block") → rows 4, 9, 18 light blue ("plastered over") → rain on the head, water caught by a gutter, sent sideways behind the ear instead of over the face → tag "original or later? sources differ" → end card "Full video: tap above".
+   - Ledger: L16 (hook number), L15, L17, L14 (only as "≈1,000 curls" if shown at all), L31. No "1,021" alone.
+   - NARRATION: "Those curls on the Leshan Giant Buddha aren't just hair. They sit in eighteen rows, and in three of them — the fourth, the ninth and the eighteenth — a channel runs across the head, hidden under plaster. Rain soaking into the hair drops into a gutter and is sent sideways, behind the ears, instead of running down the face."
+
+2. **arch-M-30 "The Giant Buddha's Biggest Drains Aren't for Rain" (MISCONCEPTION)**
+   - Myth → mechanism: "the drainage system is for rain" → the walk-in galleries mainly catch water seeping out of the mountain.
+   - Hook (on screen): "Its 3 levels of tunnels aren't for rain — they catch the mountain's water."
+   - Steps: side section, statue left, mountain right → three galleries open behind head, shoulders, chest ("walk-in, ≈3 m high") → seepage arrows from the mountain intercepted → mountain-side wall mineral crust vs Buddha-side drier → chest caves never joined, drips ("joining recommended 1991") → caption "slows the water — doesn't stop it".
+   - Ledger: L20 (hook number), L23, L22, L21, L24, L32, L13.
+   - NARRATION: "Behind the Leshan Giant Buddha, tunnels are cut into the cliff at three levels — behind the head, the shoulders and the chest. The site's researchers say their main job isn't rain. It's the water seeping out of the mountain. The wall on the mountain side is crusted with minerals; the side facing the Buddha stays drier."
+
+3. **arch-M-31 "Not All Rock: The Giant Buddha's 7 m Ears Are Wood and Plaster" (MISCONCEPTION)**
+   - Myth → mechanism: "it's one solid piece carved from the cliff" → the ~7 m ears sit on wooden cores under plaster, the nose has a wooden frame, the curls are fitted blocks — and plaster repairs fail when water gets behind them.
+   - Hook (on screen): "Not solid rock: its 7-metre ears have wooden cores."
+   - Steps: front silhouette, chip "ears ≈7 m" → ear turns transparent: timber core + plaster skin; nose: small wooden frame → one curl lifts out "fitted block" → tag "Tang or later repair? unknown" → plaster skin over rock, seepage pushes behind it, it bulges and cracks ("why it needs repairs again and again").
+   - Ledger: L28 (hook number), L30, L15, L43, L31, L1 (only "≈71 m" if shown).
+   - NARRATION: "The Leshan Giant Buddha was carved from a cliff — but not all of it. Its ears, about seven metres long, are built on wooden cores covered in plaster, and the nose has a wooden frame inside. Nobody knows if that's Tang work or later repair. And when water seeps behind the plaster, it cracks and falls away."

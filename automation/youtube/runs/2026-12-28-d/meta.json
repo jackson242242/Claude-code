@@ -1,0 +1,54 @@
+{
+ "title": "Why 1.4 Billion People Drink Hot Water — China, Explained in 40 Seconds | China Travel Expert",
+ "description": "In China, cold water is the odd choice. Order a drink and you may get a cup of plain warm water.\n\nIt isn't only tradition — it started as public health. Through the 20th century, campaigns pushed people to boil their water: the 1930s New Life Movement and the 1950s Patriotic Health Campaign hung posters urging boiled water to stop disease, because boiling kills the germs that spread cholera and dysentery. Traditional medicine already taught that warm is gentler on the body. So a health rule hardened into a habit shared by well over a billion people.\n\n★ Expert Tip: travelling in China, carry a vacuum flask — stations, trains, offices and hotels almost all have free 开水 (boiled water) taps to refill it.\n\n在中国，喝冷水才是异类。上世纪的卫生运动号召把水烧开防病，传统医学又讲温热养身，于是‘喝热水’成了十几亿人的习惯。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2026-12-28):\n• 20th-century campaigns (1930s New Life Movement; 1952 Patriotic Health Campaign) promoted boiling water to prevent disease: Sixth Tone https://www.sixthtone.com/news/1000919 + Atlas Obscura https://www.atlasobscura.com/articles/china-hot-drinking-water-traditional-medicine\n• Traditional Chinese medicine long favored warm water for health (Huangdi Neijing): Duke University — Intersections https://sites.duke.edu/intersections/cultures-explained/why-do-chinese-people-love-hot-water/ + Sixth Tone https://www.sixthtone.com/news/1000919\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License): Miriam Alonso (hot water, steaming mug), Tima Miroshnichenko (thermos), BLACK BIRD (boiling kettle).\n🎵 Music: Guzheng Calm 01 (AI-generated, vidIQ)\n\n#ChinaTravel #ChinaTravelExpert #HotWater",
+ "tags": [
+  "china hot water",
+  "drinking hot water",
+  "chinese customs",
+  "china explained",
+  "patriotic health campaign",
+  "china travel tips",
+  "china travel",
+  "china travel expert",
+  "chinese culture"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "guzheng-calm-01.mp3",
+ "aiFootage": false,
+ "format": "E",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot d（China, Explained in 40s，对照组）。原拟春运(9亿人次)，但 Pexels 车站人群素材全是日本/孟加拉/墨西哥等可辨外国地点，点中国会虚假——改做‘多喝热水’：素材是通用非国别编码的倒水/保温杯/烧水特写(诚实 type-level)，话题贴近旅行者、有公共卫生成因与两源，无政治。开头用‘否定预期’句式(与 a/b/c 不同)防模板化。",
+ "expectation": "48h 约 30–120：slot d 对照组方差大(12-24 火锅 ~936，12-26 老年大学 103，12-27 时区 8)；热水梗普及、画面温暖讨喜，风险是无硬大数字。",
+ "localizations": {
+  "es": {
+   "title": "Por qué 1.400 millones de personas beben agua caliente — China en 40 segundos | China Travel Expert",
+   "description": "En China, el agua fría es la rara. Empezó como salud pública: campañas del siglo XX pedían hervir el agua para frenar enfermedades, y la medicina tradicional prefería lo templado. Así se volvió hábito de más de mil millones. Voz de IA."
+  },
+  "pt": {
+   "title": "Por que 1,4 bilhão de pessoas bebem água quente — China em 40 segundos | China Travel Expert",
+   "description": "Na China, água fria é a escolha estranha. Começou como saúde pública: campanhas do século XX mandavam ferver a água contra doenças, e a medicina tradicional preferia o morno. Virou hábito de mais de um bilhão. Voz de IA."
+  },
+  "id": {
+   "title": "Kenapa 1,4 miliar orang minum air panas — China dalam 40 detik | China Travel Expert",
+   "description": "Di China, air dingin justru aneh. Berawal dari kesehatan publik: kampanye abad ke-20 menyuruh merebus air demi cegah penyakit, dan pengobatan tradisional menyukai yang hangat. Jadilah kebiasaan lebih dari satu miliar orang. Suara AI."
+  },
+  "hi": {
+   "title": "1.4 अरब लोग गर्म पानी क्यों पीते हैं — 40 सेकंड में चीन | China Travel Expert",
+   "description": "चीन में ठंडा पानी ही अजीब है। यह जनस्वास्थ्य से शुरू हुआ: 20वीं सदी के अभियानों ने बीमारी रोकने को पानी उबालने कहा, और पारंपरिक चिकित्सा गुनगुने को बेहतर मानती थी। यही अरबों की आदत बन गई। AI आवाज़।"
+  },
+  "ar": {
+   "title": "لماذا يشرب 1.4 مليار شخص الماء الساخن — الصين في 40 ثانية | China Travel Expert",
+   "description": "في الصين، الماء البارد هو الخيار الغريب. بدأ الأمر كصحة عامة: حملات القرن العشرين دعت لغلي الماء لمنع المرض، والطب التقليدي يفضّل الدافئ. فصار عادة لأكثر من مليار إنسان. صوت ذكاء اصطناعي."
+  },
+  "fr": {
+   "title": "Pourquoi 1,4 milliard de personnes boivent de l'eau chaude — la Chine en 40 secondes | China Travel Expert",
+   "description": "En Chine, l'eau froide est le choix étrange. Tout a commencé comme santé publique : au XXe siècle, des campagnes imposaient de faire bouillir l'eau contre les maladies, et la médecine traditionnelle préférait le tiède. C'est devenu l'habitude de plus d'un milliard de personnes. Voix d'IA."
+  }
+ },
+ "publishAt": "2026-12-28T23:00:00Z"
+}

@@ -1,0 +1,6 @@
+[
+ { "id": "px-7579544", "in": 0, "out": 7, "label": "Pouring hot water" },
+ { "id": "px-6831206", "in": 0, "out": 8, "label": "A thermos" },
+ { "id": "px-7577435", "in": 0, "out": 7, "label": "A steaming cup" },
+ { "id": "px-10596200", "in": 0, "out": 6, "label": "Boiling water" }
+]

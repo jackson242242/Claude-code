@@ -1,0 +1,12 @@
+{
+  "name": "shorts-studio",
+  "private": true,
+  "type": "module",
+  "description": "Turns one episode JSON into a finished narrated 9:16 Short (real footage + animated data scenes)",
+  "scripts": { "test": "node --test" },
+  "dependencies": {
+    "@fontsource/inter": "5.1.1",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}

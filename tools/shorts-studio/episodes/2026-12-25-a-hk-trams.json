@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-25-a-hk-trams",
+ "series": "WALK WITH ME: CHINA",
+ "voice": {
+  "voice": "marin",
+  "instructions": "warm friendly guide walking beside one person, second person present tense, calm unhurried pace about 170 words per minute, small pauses, a little wonder, never announcer-like",
+  "pauseMs": 150,
+  "tempo": 1.05
+ },
+ "music": { "file": "el-acoustic-journey-01.mp3", "volume": 0.13 },
+ "lines": [
+  { "id": "hook", "say": "You're riding a tram in Hong Kong.", "zh": "你正坐在香港的电车上" },
+  { "id": "deck", "say": "Climb upstairs and the whole street opens up.", "zh": "上到二楼，整条街一览无遗" },
+  { "id": "only", "say": "This is the last all double-decker tram fleet on Earth.", "zh": "全球唯一全双层电车车队" },
+  { "id": "since", "say": "They've run the north shore since 1904.", "zh": "1904 年起就在港岛北岸行驶" },
+  { "id": "why", "say": "The streets were narrow and packed, so the trams grew a second floor.", "zh": "街道又窄又挤，于是长出第二层" },
+  { "id": "count", "say": "About 165 still run, and locals call them ding ding.", "zh": "约 165 辆仍在运行，俗称叮叮" },
+  { "id": "cheap", "say": "Slow, open-air, the cheapest seat in the city.", "zh": "慢、开敞，全城最便宜的座位" },
+  { "id": "ask", "say": "Top deck up front, or hop off and walk? You tell me.", "zh": "坐上层车头，还是下车步行？" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "only", "clip": "37852684", "in": 0.3, "label": "Hong Kong" },
+  { "type": "footage", "from": "only", "to": "why", "clip": "35176133", "in": 0.3, "label": "Hong Kong" },
+  { "type": "footage", "from": "why", "to": "cheap", "clip": "9970751", "in": 0.3, "label": "Hong Kong" },
+  { "type": "footage", "from": "cheap", "to": "end", "clip": "29913712", "in": 0.3, "label": "Hong Kong", "vote": ["TOP DECK", "WALK"] }
+ ]
+}

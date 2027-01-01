@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-26-a-nanxun",
+ "series": "WALK WITH ME: CHINA",
+ "voice": {
+  "voice": "marin",
+  "instructions": "warm friendly guide drifting beside one person on a boat, second person present tense, calm unhurried about 165 words per minute, small pauses, a little wonder, never announcer-like",
+  "pauseMs": 160,
+  "tempo": 1.04
+ },
+ "music": { "file": "guzheng-calm-01.mp3", "volume": 0.13 },
+ "lines": [
+  { "id": "hook", "say": "You're drifting through Nanxun by boat.", "zh": "你正乘船，穿过南浔" },
+  { "id": "where", "say": "A canal town south of the Yangtze, laced with water.", "zh": "江南水乡，水道纵横" },
+  { "id": "age", "say": "People have lived and traded here for about 800 years.", "zh": "这里的生活与买卖，已有约 800 年" },
+  { "id": "silk", "say": "Its fortune came from one thing: silk.", "zh": "它的财富，来自一样东西——丝绸" },
+  { "id": "halls", "say": "Silk merchants built these halls along the water.", "zh": "丝绸商人，沿水建起这些宅院" },
+  { "id": "canal", "say": "The canals link all the way to the Grand Canal.", "zh": "河道，一路连着京杭大运河" },
+  { "id": "ask", "say": "Take the boat, or walk the stone lanes? You tell me.", "zh": "坐船，还是走石巷？你来定" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "age", "clip": "41549686", "in": 0.5, "label": "Nanxun, China" },
+  { "type": "footage", "from": "age", "to": "halls", "clip": "41549687", "in": 0.3, "label": "Nanxun" },
+  { "type": "footage", "from": "halls", "to": "ask", "clip": "41549682", "in": 0.5, "label": "Nanxun" },
+  { "type": "footage", "from": "ask", "to": "end", "clip": "41549688", "in": 0.3, "label": "A canal town", "vote": ["TAKE THE BOAT", "WALK"] }
+ ]
+}

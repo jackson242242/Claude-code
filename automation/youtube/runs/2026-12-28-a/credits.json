@@ -1,0 +1,48 @@
+[
+  {
+    "id": "px-36555437",
+    "sourceUrl": "https://www.pexels.com/video/vibrant-hong-kong-street-life-and-urban-scene-36555437/",
+    "photographer": "LayG Traveller",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "Hong Kong",
+    "at": [
+      [
+        0,
+        13
+      ],
+      [
+        27,
+        27.12
+      ]
+    ]
+  },
+  {
+    "id": "px-36555432",
+    "sourceUrl": "https://www.pexels.com/video/bustling-crosswalk-in-hong-kong-city-36555432/",
+    "photographer": "LayG Traveller",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "Hong Kong",
+    "at": [
+      [
+        13,
+        19
+      ]
+    ]
+  },
+  {
+    "id": "px-36556680",
+    "sourceUrl": "https://www.pexels.com/video/vibrant-street-scene-in-hong-kong-36556680/",
+    "photographer": "LayG Traveller",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "Hong Kong",
+    "at": [
+      [
+        19,
+        27
+      ]
+    ]
+  }
+]

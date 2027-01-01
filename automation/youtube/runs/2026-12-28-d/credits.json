@@ -1,0 +1,58 @@
+[
+  {
+    "id": "px-7579544",
+    "sourceUrl": "https://www.pexels.com/video/a-person-pouring-hot-water-in-a-cup-7579544/",
+    "photographer": "Miriam Alonso",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "Pouring hot water",
+    "at": [
+      [
+        0,
+        7
+      ]
+    ]
+  },
+  {
+    "id": "px-6831206",
+    "sourceUrl": "https://www.pexels.com/video/pouring-hot-water-into-a-thermos-cap-6831206/",
+    "photographer": "Tima Miroshnichenko",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "A thermos",
+    "at": [
+      [
+        7,
+        15
+      ]
+    ]
+  },
+  {
+    "id": "px-7577435",
+    "sourceUrl": "https://www.pexels.com/video/close-up-video-of-a-hot-mug-7577435/",
+    "photographer": "Miriam Alonso",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "A steaming cup",
+    "at": [
+      [
+        15,
+        22
+      ]
+    ]
+  },
+  {
+    "id": "px-10596200",
+    "sourceUrl": "https://www.pexels.com/video/close-up-on-boiling-water-in-kettle-10596200/",
+    "photographer": "BLACK BIRD",
+    "source": "Pexels",
+    "license": "Pexels License",
+    "label": "Boiling water",
+    "at": [
+      [
+        22,
+        26.41
+      ]
+    ]
+  }
+]

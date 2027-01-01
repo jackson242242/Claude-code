@@ -1,0 +1,47 @@
+{
+  "_note": "Six 16:9 (1920x1080, 30 fps) diagram scenes for M-Long #8 (Hanging Temple / Xuankong Si, 2027-03-05). Renderer: scripts/mechanism/render_diagrams_hanging.py (TODO, next manager week or the Friday run: reuse the cliff/beam/arrow primitives of hanging_temple_scene.json on scripts/mechanism/render_svg_anim.py (arch-M short 2026-11-14) — BUT relabel its beams 'hemlock (some sources: oak)' and its height '≈50–75 m', never 'oak' or '75 m' alone — and the 16:9 layout of render_diagrams_yingxian.py). Palette: cliff rock warm grey (#7a746c-ish) with strata bands; the one limestone layer lighter/cooler (#b9b4aa) with a gold outline; sandstone a sandy tint; timber warm brown (#8a5a2b-ish); posts thinner and paler than beams; load arrows gold; rain/water in the blue used by render_fc_drain.py; sun arc warm yellow; labels white on dark. Numbers and wording on screen must match longform-script.md section 2 (H-rows) and appear only in the wording given there ('about', '≈', 'some sources', 'tradition'). All views schematic, tagged 'schematic · not to scale'. No AI imagery; real photos only as the slug-named open/close beats (pxp-35551538, pxp-30326823/24/25), never inside a step. Never animate removing the posts.",
+  "canvas": {"w": 1920, "h": 1080, "fps": 30},
+  "scenes": [
+    {"id": "S1-where-and-why", "durationSec": 22, "view": "map card + valley cross-section", "steps": [
+      {"label": "map card 'Shanxi' → pin 'Datong' → pin 'Hunyuan · Hanging Temple'; chip '≈65 km from Datong'", "ledger": ["H2"]},
+      {"label": "chip 'Mt Heng · Northern sacred peak'", "ledger": ["H3"]},
+      {"label": "timeline chip 'Northern Wei 386–534 · trad. 491' + 'halls today: mostly Ming & Qing rebuilds'", "ledger": ["H4", "H6", "H7"]},
+      {"label": "valley section: narrow gorge, stream; blue flood band rises in the valley, temple stays above — label '1 floods stay below'", "ledger": ["H8"]},
+      {"label": "labels '2 hard to raid' (cut if H9 not re-sourced) · '3 above the noise (Taoist tradition)' · '4 no flat ground — use the cliff'; tag 'reasons given by different sources'", "ledger": ["H9", "H5", "H10"]}
+    ]},
+    {"id": "S2-socket-and-wedge", "durationSec": 26, "view": "cliff cross-section, then zoom on one socket", "steps": [
+      {"label": "cliff drawn as tilted strata; one layer lights up 'hard limestone'; neighbours labelled 'softer sandstone'", "ledger": ["H19"]},
+      {"label": "chisel icon cuts a socket in the limestone layer only; socket outline 'wider inside than at the mouth'", "ledger": ["H19", "H20"]},
+      {"label": "squared beam with a wedge part-set in its end; tung-oil drip icon; tag 'hemlock (some sources: oak) · soaked in tung oil'", "ledger": ["H25"]},
+      {"label": "beam driven in; wedge meets the back wall, slides into the beam end; end spreads to fill the wide back; lock icon 'locks like an expansion bolt'", "ledger": ["H21"]},
+      {"label": "bracket '≈⅔ in the rock · ≈⅓ out'", "ledger": ["H22"]},
+      {"label": "pull back: row of beams along the cliff, counter '≈27 main beams (most counts)'", "ledger": ["H23"]}
+    ]},
+    {"id": "S3-load-path", "durationSec": 24, "view": "side section through one hall: roof, floors, beam, cliff, posts", "steps": [
+      {"label": "gold arrows: roof → floor beams → main beam → into the rock; title 'load path'", "ledger": ["H13"]},
+      {"label": "beam highlighted as a cantilever: rock 'grips the back end', label 'diving board'", "ledger": ["H28", "H22"]},
+      {"label": "thin posts fade in under the beams; tag 'added later · not the main support'", "ledger": ["H18"]},
+      {"label": "toggle 'normal day: posts carry little' ↔ 'extreme load: posts help (back-up)' — no percentages, no numbers", "ledger": ["H26"]},
+      {"label": "caption 'safety net, not the floor'; small footnote 'mechanics paper: post load depends on how far the beam sticks out'", "ledger": ["H27"]}
+    ]},
+    {"id": "S4-rock-umbrella", "durationSec": 22, "view": "cliff profile with overhang, rain, sun arc, wind", "steps": [
+      {"label": "cliff above the temple leans out; label 'overhang = umbrella'", "ledger": ["H29"]},
+      {"label": "rain falls at an angle; drops land beyond the temple line; shaded zone 'rain shadow'; halls stay dry", "ledger": ["H29"]},
+      {"label": "sun arc across a summer day; only a short morning window reaches the temple; chip '≈2–3 h direct sun a day'", "ledger": ["H30"]},
+      {"label": "wind arrows enter the gorge, turn toward the opposite cliff; label 'valley turns the wind'", "ledger": ["H31"]}
+    ]},
+    {"id": "S5-plan-of-halls", "durationSec": 18, "view": "schematic elevation along the cliff + simple plan strip", "steps": [
+      {"label": "elevation: courtyard + south tower + north tower, each '3 storeys', joined by plank walkways and stairs; bracket '≈32 m long'", "ledger": ["H14", "H15"]},
+      {"label": "walkway highlight 'one person at a time' (no width number)", "ledger": ["H16"]},
+      {"label": "chips '≈40 halls & rooms' · '≈80 statues: bronze, iron, stone, clay'", "ledger": ["H11", "H12"]},
+      {"label": "top of the north tower lights up: 'Hall of Three Religions · Buddha · Laozi · Confucius' (three neutral circle icons, no figure drawings)", "ledger": ["H17"]}
+    ]},
+    {"id": "S6-watched-today-and-recap", "durationSec": 20, "view": "elevation with sensor line, then recap strip", "steps": [
+      {"label": "chip 'TIME 2010: \"10 most dangerous buildings\"' → card 'engineer: standing >1,500 years, still sound'", "ledger": ["H32"]},
+      {"label": "chips 'several earthquakes survived' (no count) · 'nationally protected since 1982'", "ledger": ["H24", "H33"]},
+      {"label": "thin cyan line traced along beams, columns and walkways: '2026: fibre-optic sensors' (no point count)", "ledger": ["H34"]},
+      {"label": "small grid icon 'computer models of the beams'", "ledger": ["H35"]},
+      {"label": "recap strip: limestone stripe → socket wider inside → wedge lock → ⅔ in the rock → load into the cliff → posts = back-up → rock umbrella", "ledger": ["H19", "H20", "H21", "H22", "H13", "H26", "H29"]}
+    ]}
+  ]
+}

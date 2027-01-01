@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-26-d-senior-university",
+ "series": "CHINA, EXPLAINED IN 40 SECONDS",
+ "voice": {
+  "voice": "marin",
+  "instructions": "dry deadpan narrator, warm underneath, about 175 words per minute, tiny pauses before the turn, never announcer-like",
+  "pauseMs": 150,
+  "tempo": 1.07
+ },
+ "music": { "file": "el-mountain-calm-01.mp3", "volume": 0.14 },
+ "lines": [
+  { "id": "hook", "say": "310 million Chinese are now over 60.", "zh": "中国如今有三亿一千万人超过 60 岁" },
+  { "id": "turn", "say": "So some of them are fighting to get back into school.", "zh": "于是有些人，正抢着重新上学" },
+  { "id": "what", "say": "China has tens of thousands of universities for the elderly.", "zh": "全国有数以万计的老年大学" },
+  { "id": "fill", "say": "Classes can sell out within seconds of opening.", "zh": "一开放报名，几秒就被抢光" },
+  { "id": "gap", "say": "Fewer than one retiree in ten gets a seat.", "zh": "不到十分之一的退休者能排上" },
+  { "id": "why", "say": "Here's why: retirement is long, and the kids live far away.", "zh": "原因：退休日子长，子女又在远方" },
+  { "id": "company", "say": "A classroom is cheap company, and something new to learn.", "zh": "课堂，是便宜的陪伴，也是新本事" },
+  { "id": "ask", "say": "Sign up at 65, or stay home? Tell me.", "zh": "65 岁去报名，还是待在家？" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "what", "clip": "6219754", "in": 0.3, "label": "A classroom", "card": ["~310M Chinese are 60+ (end 2024)", "Tens of thousands of 'elder universities'"] },
+  { "type": "footage", "from": "what", "to": "fill", "clip": "28773436", "in": 0.3, "label": "Calligraphy class" },
+  { "type": "footage", "from": "fill", "to": "company", "clip": "39702729", "in": 0.3, "label": "Art class" },
+  { "type": "footage", "from": "company", "to": "end", "clip": "8526940", "in": 0.3, "label": "Back to school", "vote": ["SIGN UP", "STAY HOME"] }
+ ]
+}

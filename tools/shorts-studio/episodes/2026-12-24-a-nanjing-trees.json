@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-24-a-nanjing-trees",
+ "series": "WALK WITH ME: CHINA",
+ "voice": {
+  "voice": "marin",
+  "instructions": "warm close second-person, like a friend walking right beside you and pointing things out, unhurried about 165 words per minute, small natural pauses, gentle curiosity, never announcer-like",
+  "pauseMs": 170,
+  "tempo": 1.06
+ },
+ "music": { "file": "el-pov-walk-groove-01.mp3", "volume": 0.13 },
+ "lines": [
+  { "id": "hook", "say": "You're walking in Nanjing. Look up.", "zh": "你走在南京，抬头看" },
+  { "id": "roof", "say": "The whole street has a roof of leaves.", "zh": "整条街是一片绿顶" },
+  { "id": "think", "say": "You'd guess these trees just grew here over the years.", "zh": "你以为这些树是慢慢长成的" },
+  { "id": "funeral", "say": "They didn't. The city planted them for one funeral.", "zh": "不是，是为一场葬礼种的" },
+  { "id": "who", "say": "In the late 1920s, for Sun Yat-sen's procession, the route was lined with plane trees.", "zh": "1920年代末，为中山先生送葬铺的梧桐" },
+  { "id": "count", "say": "About twenty thousand went in across the city.", "zh": "全城种了约两万棵" },
+  { "id": "shade", "say": "Now they close overhead, and the whole road walks in shade.", "zh": "如今枝叶相接，满路绿荫" },
+  { "id": "ask", "say": "A tunnel of trees, or too much shade for the shops below? You tell me.", "zh": "绿色隧道，还是太荫了？你说" }
+ ],
+ "scenes": [
+  { "type": "footage", "from": 0, "to": "think", "clip": "37391485", "in": 0.3, "cx": 0.5, "label": "Nanjing" },
+  { "type": "footage", "from": "think", "to": "count", "clip": "39311148", "in": 0.3, "cx": 0.5, "label": "Nanjing" },
+  { "type": "footage", "from": "count", "to": "end", "clip": "34309332", "in": 0.2, "cx": 0.5, "label": "Nanjing",
+    "vote": ["TUNNEL", "TOO DARK"] }
+ ]
+}
