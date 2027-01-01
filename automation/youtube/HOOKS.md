@@ -108,66 +108,66 @@ run 自动执行；若某条钩子是**新写法**（不属 A-F），在 RUNLOG 
 
 
 <!-- AUTO:BEGIN — rewritten by scripts/hook-ledger.mjs, do not hand-edit below -->
-## 📊 实测排行（2026-12-31，近 30 天、满 3 天的 113 条；baseline 中位数 64 播放）
+## 📊 实测排行（2027-01-01，近 30 天、满 3 天的 113 条；baseline 中位数 65 播放）
 
 | 钩子类型 | 讨论型? | 条数 | 均播放 | 相对基准 | 点赞率 | 评论 | 评/千播 |
 |---|---|---|---|---|---|---|---|
-| MISCONCEPTION | ✅ | 11 | 393 | ×6.14 | 0.46% | 1 | 0.23 |
-| DEBATE | ✅ | 1 ⚠️样本不足 | 149 | ×2.33 | 0% | 0 | 0 |
-| SPECTACLE-FACT | ❌ 数字锚而已 | 16 | 143 | ×2.23 | 0.88% | 1 | 0.44 |
-| CHOICE | ✅ | 13 | 135 | ×2.11 | 1.08% | 0 | 0 |
-| PLAIN-FACT | ❌ 数字锚而已 | 65 | 105 | ×1.63 | 0.96% | 0 | 0 |
-| INSIDER | ✅ | 1 ⚠️样本不足 | 43 | ×0.67 | 0% | 0 | 0 |
-| STAKES | ✅ | 6 | 35 | ×0.54 | 0.48% | 0 | 0 |
+| MISCONCEPTION | ✅ | 12 | 381 | ×5.85 | 0.46% | 1 | 0.22 |
+| CHOICE | ✅ | 11 | 149 | ×2.3 | 1.16% | 0 | 0 |
+| DEBATE | ✅ | 1 ⚠️样本不足 | 149 | ×2.29 | 0% | 0 | 0 |
+| SPECTACLE-FACT | ❌ 数字锚而已 | 16 | 143 | ×2.2 | 0.87% | 1 | 0.44 |
+| PLAIN-FACT | ❌ 数字锚而已 | 66 | 104 | ×1.6 | 0.97% | 0 | 0 |
+| INSIDER | ✅ | 1 ⚠️样本不足 | 43 | ×0.66 | 0% | 0 | 0 |
+| STAKES | ✅ | 6 | 35 | ×0.53 | 0.48% | 0 | 0 |
 
 **今日三槽依次用（a / c / d）**：MISCONCEPTION / CHOICE / PRICE-SHOCK
 **已验证（≥3 条且 ≥×1.0）**：MISCONCEPTION / CHOICE
 **补样本（<3 条，必须排进去才学得到）**：PRICE-SHOCK(0) / DEBATE(1) / INSIDER(1)
 **避免**：SPECTACLE-FACT / PLAIN-FACT 永远不是钩子类型（数字只能放进讨论型钩子里）；讨论型里已证实偏弱：STAKES
-**非讨论型配额**：近 7 天已用 28/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 1/29 — **超额，本周剩余全部讨论型**
+**非讨论型配额**：近 7 天已用 26/3（每天 ≤1，仅限 slot d 路线超级数字，且收尾仍须 either-or）；讨论型 2/28 — **超额，本周剩余全部讨论型**
 
 ## 📒 近期逐条账本（新→旧）
 
 | 日期 | 播放 | ×基准 | 赞 | 评 | 类型 | 钩子原文 |
 |---|---|---|---|---|---|---|
-| 2026-12-30d | 2 | ×0.03 | 0 | 0 | PLAIN-FACT | Every evening, a public square fills with music. 每到傍晚，广场上音乐一响 |
-| 2026-12-30c | 14 | ×0.22 | 0 | 0 | PLAIN-FACT | A river bends almost all the way back on itself. 一条河几乎绕着自己转了一整圈 |
-| 2026-12-30b | 10 | ×0.16 | 0 | 0 | PLAIN-FACT | You picture a person sorting your package. 你以为是人工在分拣你的包裹 |
-| 2026-12-30a | 60 | ×0.94 | 2 | 0 | PLAIN-FACT | Wet pavement, glowing signs, a crowd that stays. 湿漉漉的地面，发亮的招牌，人群 |
-| 2026-12-29d | 10 | ×0.16 | 0 | 0 | PLAIN-FACT | Most of the world's Christmas is made in one Chinese city. 全世界大半 |
-| 2026-12-29c | 71 | ×1.11 | 2 | 0 | PLAIN-FACT | Stone towers a thousand feet tall. 千尺高的石柱 |
-| 2026-12-29b | 217 | ×3.39 | 1 | 0 | MISCONCEPTION | You think all of China eats rice. 你以为中国人都吃米饭 |
-| 2026-12-29a | 43 | ×0.67 | 1 | 0 | PLAIN-FACT | Green steps, grey towers, no skyline. 绿石阶，灰石峰，没有天际线 |
-| 2026-12-28d | 72 | ×1.13 | 1 | 0 | PLAIN-FACT | In China, cold water is the odd choice. 在中国，喝冷水才是异类 |
-| 2026-12-28c | 32 | ×0.50 | 0 | 0 | PLAIN-FACT | This is not CGI. 这不是电脑特效 |
-| 2026-12-28b | 35 | ×0.55 | 1 | 0 | PLAIN-FACT | This is now the cheapest power on Earth. 这已是地球上最便宜的电 |
-| 2026-12-28a | 96 | ×1.50 | 0 | 0 | PLAIN-FACT | You're crossing one of Hong Kong's busiest streets. 你正穿过香港最忙的街道之 |
+| 2026-12-31d | 32 | ×0.49 | 1 | 0 | PLAIN-FACT | Nine billion trips, in forty days. 九十亿人次，四十天 |
+| 2026-12-31c | 12 | ×0.18 | 0 | 0 | PLAIN-FACT | The water is blue, and you can see the bottom. 水是蓝的，还能看到湖底 |
+| 2026-12-31b | 21 | ×0.32 | 0 | 0 | MISCONCEPTION | You think all Chinese food tastes the same. 你以为中国菜都是一个味 |
+| 2026-12-31a | 100 | ×1.54 | 0 | 0 | PLAIN-FACT | Water runs down the street beside you. 水顺着街边流过你脚旁 |
+| 2026-12-30d | 4 | ×0.06 | 0 | 0 | PLAIN-FACT | Every evening, a public square fills with music. 每到傍晚，广场上音乐一响 |
+| 2026-12-30c | 27 | ×0.42 | 0 | 0 | PLAIN-FACT | A river bends almost all the way back on itself. 一条河几乎绕着自己转了一整圈 |
+| 2026-12-30b | 14 | ×0.22 | 0 | 0 | PLAIN-FACT | You picture a person sorting your package. 你以为是人工在分拣你的包裹 |
+| 2026-12-30a | 73 | ×1.12 | 2 | 0 | PLAIN-FACT | Wet pavement, glowing signs, a crowd that stays. 湿漉漉的地面，发亮的招牌，人群 |
+| 2026-12-29d | 16 | ×0.25 | 0 | 0 | PLAIN-FACT | Most of the world's Christmas is made in one Chinese city. 全世界大半 |
+| 2026-12-29c | 80 | ×1.23 | 2 | 0 | PLAIN-FACT | Stone towers a thousand feet tall. 千尺高的石柱 |
+| 2026-12-29b | 242 | ×3.72 | 1 | 0 | MISCONCEPTION | You think all of China eats rice. 你以为中国人都吃米饭 |
+| 2026-12-29a | 44 | ×0.68 | 1 | 0 | PLAIN-FACT | Green steps, grey towers, no skyline. 绿石阶，灰石峰，没有天际线 |
+| 2026-12-28d | 72 | ×1.11 | 1 | 0 | PLAIN-FACT | In China, cold water is the odd choice. 在中国，喝冷水才是异类 |
+| 2026-12-28c | 32 | ×0.49 | 0 | 0 | PLAIN-FACT | This is not CGI. 这不是电脑特效 |
+| 2026-12-28b | 35 | ×0.54 | 1 | 0 | PLAIN-FACT | This is now the cheapest power on Earth. 这已是地球上最便宜的电 |
+| 2026-12-28a | 97 | ×1.49 | 0 | 0 | PLAIN-FACT | You're crossing one of Hong Kong's busiest streets. 你正穿过香港最忙的街道之 |
 | 2026-12-27d | 15 | ×0.23 | 1 | 0 | PLAIN-FACT | China is one clock wide. 整个中国，只用一个时钟 |
-| 2026-12-27c | 41 | ×0.64 | 0 | 0 | PLAIN-FACT | This Bird Looks Painted — China's Golden Pheasant Is Real |
-| 2026-12-27b | 61 | ×0.95 | 0 | 0 | PLAIN-FACT | Why Sichuan Food Numbs Your Mouth — It's Not the Chili |
-| 2026-12-27a | 90 | ×1.41 | 2 | 0 | PLAIN-FACT | Walk Into the Forbidden City — Why Its Walls Are That Red |
-| 2026-12-26d | 128 | ×2.00 | 1 | 0 | SPECTACLE-FACT | 310 Million Chinese Are Over 60 — and Fighting to Get Back to Sc |
-| 2026-12-26c | 87 | ×1.36 | 0 | 0 | PLAIN-FACT | This Is Not CGI — Pamukkale, Turkey's White Stone Terraces |
+| 2026-12-27c | 42 | ×0.65 | 0 | 0 | PLAIN-FACT | This Bird Looks Painted — China's Golden Pheasant Is Real |
+| 2026-12-27b | 61 | ×0.94 | 0 | 0 | PLAIN-FACT | Why Sichuan Food Numbs Your Mouth — It's Not the Chili |
+| 2026-12-27a | 91 | ×1.40 | 2 | 0 | PLAIN-FACT | Walk Into the Forbidden City — Why Its Walls Are That Red |
+| 2026-12-26d | 128 | ×1.97 | 1 | 0 | SPECTACLE-FACT | 310 Million Chinese Are Over 60 — and Fighting to Get Back to Sc |
+| 2026-12-26c | 87 | ×1.34 | 0 | 0 | PLAIN-FACT | This Is Not CGI — Pamukkale, Turkey's White Stone Terraces |
 | 2026-12-26b | 7 | ×0.11 | 0 | 0 | PLAIN-FACT | How a Paper QR Code Replaced the Wallet in China |
-| 2026-12-26a | 159 | ×2.48 | 5 | 0 | SPECTACLE-FACT | Drifting Through Nanxun — China's 800-Year-Old Silk Water Town |
-| 2026-12-25d | 34 | ×0.53 | 0 | 0 | SPECTACLE-FACT | 3.4 Million Chase 35,700 Jobs — China's Toughest Exam |
-| 2026-12-25c | 46 | ×0.72 | 0 | 0 | PLAIN-FACT | This is not CGI. It is Zhangye, in northwest China. 这不是特效，这是中国西北 |
-| 2026-12-25b | 121 | ×1.89 | 0 | 0 | SPECTACLE-FACT | MSG Isn't Bad for You — One 1968 Letter Started the Scare |
-| 2026-12-25a | 82 | ×1.28 | 0 | 0 | PLAIN-FACT | You're on the World's Last All-Double-Decker Tram |
-| 2026-12-24d | 945 | ×14.77 | 10 | 1 | SPECTACLE-FACT | 125 Million Chinese Live Alone — So Hotpot Now Comes With a Seat |
-| 2026-12-24c | 38 | ×0.59 | 0 | 0 | PLAIN-FACT | This Is Not CGI: Bolivia's Salt Flat Becomes the World's Largest |
-| 2026-12-24b | 126 | ×1.97 | 1 | 0 | SPECTACLE-FACT | China Runs 7.45 Million Delivery Riders — One Trip Feeds a Whole |
-| 2026-12-24a | 65 | ×1.02 | 0 | 0 | PLAIN-FACT | Nanjing's Green Tunnels Weren't Planted for Beauty — but a Funer |
-| 2026-12-24x | 52 | ×0.81 | 0 | 0 | SPECTACLE-FACT | China vs America: Two Trains Leave at 9 A.M. Who Gets Further? |
-| 2026-12-23d | 35 | ×0.55 | 0 | 0 | PLAIN-FACT | Here's a number that's hard to picture. |
-| 2026-12-23c | 71 | ×1.11 | 0 | 0 | CHOICE | China travel's big question: "city, or not city?" These stone to |
-| 2026-12-23b | 35 | ×0.55 | 0 | 0 | SPECTACLE-FACT | You heard the Yangtze lost its river dolphin. True — but one cet |
-| 2026-12-23a | 64 | ×1.00 | 1 | 0 | SPECTACLE-FACT | You read a pagoda's size off its roofs. This one stacks 15 — tha |
-| 2026-12-22d | 137 | ×2.14 | 1 | 0 | PLAIN-FACT | Here's a number few outside China can even picture. |
-| 2026-12-22c | 91 | ×1.42 | 0 | 0 | PLAIN-FACT | Gen Z online is "becoming Chinese" — swapping iced drinks for ho |
+| 2026-12-26a | 159 | ×2.45 | 5 | 0 | SPECTACLE-FACT | Drifting Through Nanxun — China's 800-Year-Old Silk Water Town |
+| 2026-12-25d | 34 | ×0.52 | 0 | 0 | SPECTACLE-FACT | 3.4 Million Chase 35,700 Jobs — China's Toughest Exam |
+| 2026-12-25c | 46 | ×0.71 | 0 | 0 | PLAIN-FACT | This is not CGI. It is Zhangye, in northwest China. 这不是特效，这是中国西北 |
+| 2026-12-25b | 121 | ×1.86 | 0 | 0 | SPECTACLE-FACT | MSG Isn't Bad for You — One 1968 Letter Started the Scare |
+| 2026-12-25a | 82 | ×1.26 | 0 | 0 | PLAIN-FACT | You're on the World's Last All-Double-Decker Tram |
+| 2026-12-24d | 946 | ×14.55 | 10 | 1 | SPECTACLE-FACT | 125 Million Chinese Live Alone — So Hotpot Now Comes With a Seat |
+| 2026-12-24c | 38 | ×0.58 | 0 | 0 | PLAIN-FACT | This Is Not CGI: Bolivia's Salt Flat Becomes the World's Largest |
+| 2026-12-24b | 126 | ×1.94 | 1 | 0 | SPECTACLE-FACT | China Runs 7.45 Million Delivery Riders — One Trip Feeds a Whole |
+| 2026-12-24a | 65 | ×1.00 | 0 | 0 | PLAIN-FACT | Nanjing's Green Tunnels Weren't Planted for Beauty — but a Funer |
+| 2026-12-24x | 53 | ×0.82 | 0 | 0 | SPECTACLE-FACT | China vs America: Two Trains Leave at 9 A.M. Who Gets Further? |
+| 2026-12-23d | 35 | ×0.54 | 0 | 0 | PLAIN-FACT | Here's a number that's hard to picture. |
+| 2026-12-23c | 71 | ×1.09 | 0 | 0 | CHOICE | China travel's big question: "city, or not city?" These stone to |
+| 2026-12-23b | 35 | ×0.54 | 0 | 0 | SPECTACLE-FACT | You heard the Yangtze lost its river dolphin. True — but one cet |
+| 2026-12-23a | 64 | ×0.98 | 1 | 0 | SPECTACLE-FACT | You read a pagoda's size off its roofs. This one stacks 15 — tha |
+| 2026-12-22d | 138 | ×2.12 | 1 | 0 | PLAIN-FACT | Here's a number few outside China can even picture. |
+| 2026-12-22c | 91 | ×1.40 | 0 | 0 | PLAIN-FACT | Gen Z online is "becoming Chinese" — swapping iced drinks for ho |
 | 2026-12-22b | 7 | ×0.11 | 0 | 0 | PLAIN-FACT | You picture the Terracotta Army in that famous stony grey. |
-| 2026-12-22a | 70 | ×1.09 | 0 | 0 | PLAIN-FACT | You call it China's "Iron Pagoda." There's no iron in it at all. |
-| 2026-12-21d | 17 | ×0.27 | 0 | 0 | PLAIN-FACT | A show almost every Chinese family has watched on loop. |
-| 2026-12-21c | 55 | ×0.86 | 0 | 0 | SPECTACLE-FACT | These little dumplings hide hot soup inside. The famous ones are |
-| 2026-12-21b | 61 | ×0.95 | 0 | 0 | MISCONCEPTION | You think alligators are an American animal. There are only two  |
 <!-- AUTO:END -->

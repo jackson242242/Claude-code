@@ -1,0 +1,55 @@
+{
+ "title": "One Chinese Port Ships 50 Million Boxes a Year | China Travel Expert",
+ "description": "One number: fifty million. That's how many shipping containers move through Shanghai's port in a single year — more than any port on Earth.\n\nHere's how one port does that. Because China makes such a large share of the world's goods, almost all of them leave the same way: by sea, packed in standard steel boxes. So the terminals can't rest — Shanghai's Yangshan deep-water port is heavily automated, loading ships around the clock. Fifty million boxes a year works out to more than ninety every single minute. The phone in your hand probably began its trip on a dock like this.\n\n★ Expert Tip: The real invention isn't the ship — it's the box. A standard container moves your order from ship to truck to train without ever being unpacked.\n\n上海港连续16年全球第一，2024年成为首个年吞吐破5000万标准箱的港口——平均每分钟90多箱。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2027-01-01):\n• Shanghai is the world's busiest container port (16 years running) and in 2024 became the first to surpass 50 million TEU: Shanghai Municipal Government — \"Shanghai retains world's busiest container port title for 16th year\" https://english.shanghai.gov.cn/en-Latest-WhatsNew/20260107/981624ec9df14b6a9810893afcf1cad8.html + Statista / Wikipedia — List of busiest container ports https://en.wikipedia.org/wiki/List_of_busiest_container_ports\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License): Prince Enos, TwoSix ZeroFive, Pumsawat. Type-level container-handling footage; illustrative, not a specific port.\n🎵 Music: Docu Underscore 05 (AI-generated, ElevenLabs)\n\n#ChinaTravel #ChinaTravelExpert #Shanghai",
+ "tags": [
+  "shanghai port",
+  "container port",
+  "busiest port",
+  "shipping containers",
+  "yangshan",
+  "how china works",
+  "global trade",
+  "china travel",
+  "china travel expert",
+  "china logistics"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "el-docu-underscore-05.mp3",
+ "aiFootage": false,
+ "format": "HCW",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot b（How China Works）= 隔日系统篇（12-31 为食物篇→今日系统）。选集装箱港口：上海全球第一、2024破5000万标准箱，因果链 because/so/which-means 清晰，数字硬且双源。高铁题因素材全是外国车（土耳其YHT/日本新干线/俄通勤车）会误导地点而弃用；港口改用类型级、无外国港名/天际线的集装箱堆场素材。",
+ "expectation": "48h 约 20–60。系统篇近期偏弱（12-30 包裹14、12-28 太阳能35），但'一个港口5000万箱'数字冲击强；预期中位偏下，靠数字钩子争取。",
+ "localizations": {
+  "es": {
+   "title": "One Port, 50 Million Boxes | China Travel Expert",
+   "description": "Shanghai has been the world's busiest container port for 16 years and in 2024 passed 50 million containers — over 90 a minute — because most of the world's goods leave China by sea. AI narration."
+  },
+  "pt": {
+   "title": "One Port, 50 Million Boxes | China Travel Expert",
+   "description": "Shanghai has been the world's busiest container port for 16 years and in 2024 passed 50 million containers — over 90 a minute — because most of the world's goods leave China by sea. AI narration."
+  },
+  "id": {
+   "title": "One Port, 50 Million Boxes | China Travel Expert",
+   "description": "Shanghai has been the world's busiest container port for 16 years and in 2024 passed 50 million containers — over 90 a minute — because most of the world's goods leave China by sea. AI narration."
+  },
+  "hi": {
+   "title": "One Port, 50 Million Boxes | China Travel Expert",
+   "description": "Shanghai has been the world's busiest container port for 16 years and in 2024 passed 50 million containers — over 90 a minute — because most of the world's goods leave China by sea. AI narration."
+  },
+  "ar": {
+   "title": "One Port, 50 Million Boxes | China Travel Expert",
+   "description": "Shanghai has been the world's busiest container port for 16 years and in 2024 passed 50 million containers — over 90 a minute — because most of the world's goods leave China by sea. AI narration."
+  },
+  "fr": {
+   "title": "One Port, 50 Million Boxes | China Travel Expert",
+   "description": "Shanghai has been the world's busiest container port for 16 years and in 2024 passed 50 million containers — over 90 a minute — because most of the world's goods leave China by sea. AI narration."
+  }
+ },
+ "publishAt": "2027-01-01T17:00:00Z"
+}

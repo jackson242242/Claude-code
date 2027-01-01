@@ -1,0 +1,55 @@
+{
+ "title": "China Has Two New Years — The Big One Isn't Jan 1 | China Travel Expert",
+ "description": "China just celebrated New Year — but not the one that matters.\n\nJanuary 1st is a public holiday here, sure: a short three-day break. But the real New Year follows the moon, not the Gregorian calendar. In 2027 the Lunar New Year — Spring Festival — lands on February 6th, with a public holiday of about nine days. Hundreds of millions travel home, trains sell out, and big cities empty overnight. So when someone says \"Chinese New Year,\" they never mean January 1st — they mean the lunar one, weeks later: louder, longer, and all about family.\n\n★ Expert Tip: Want the lanterns, fireworks and half-empty megacities? Visit around Spring Festival — but book your trains the minute they're released.\n\n中国有两个新年：元旦（1月1日，放3天）和农历春节。2027年春节在2月6日，放约9天，才是真正举国团圆的那个。\n—\nI'm mapping ALL of China — real streets, real history, zero tourist traps.\n\n🧭 Your China Travel Expert | 你的中国旅游专家\n\nSources (checked 2027-01-01):\n• China observes New Year's Day (Jan 1, a short public holiday) separately from Spring Festival; in 2027 the Lunar New Year falls on Feb 6 with an ~8–9 day public holiday: Trip.com — China Holidays 2027 https://www.trip.com/guide/events/china-holidays.html + Office Holidays — China 2027 https://www.officeholidays.com/countries/china/2027\n🎙 Narration: AI-generated voice (ElevenLabs).\n🎥 Footage (Pexels License): Kevin  Malik, Fayyaz  Syed, 정규송 Nui MALAMA, Lost Souls NV.\n🎵 Music: Street Funk 01 (AI-generated, ElevenLabs)\n\n#ChinaTravel #ChinaTravelExpert #ChineseNewYear",
+ "tags": [
+  "chinese new year",
+  "spring festival",
+  "lunar new year",
+  "new year's day",
+  "china holidays 2027",
+  "china explained",
+  "china travel",
+  "china travel expert",
+  "chinese culture",
+  "yuandan"
+ ],
+ "categoryId": "19",
+ "defaultLanguage": "en",
+ "privacyStatus": "private",
+ "music": "el-street-funk-01.mp3",
+ "aiFootage": false,
+ "format": "E",
+ "footage": "ground",
+ "povType": "none",
+ "owner": false,
+ "aspect": "9x16",
+ "logic": "系列测试 slot d（China, Explained in 40s 对照组）。借元旦当天的时效性做'中国有两个新年'的认知反转：西方常把1月1日当成中国新年，实际春节（2027年2月6日，放约9天）才是举国团圆那个。数字：元旦3天 vs 春节约9天，双源。类型级红灯笼/烟花素材，不点具体地点。",
+ "expectation": "48h 约 25–80。slot d 方差大、近期偏弱（12-31 春运32、12-30 广场舞2），但'两个新年'时效+反转强、1月1日相关性高；预期中位中等。",
+ "localizations": {
+  "es": {
+   "title": "China Has Two New Years | China Travel Expert",
+   "description": "Jan 1 is only a short holiday in China; the real New Year, Spring Festival, follows the moon and falls on Feb 6 in 2027 with a ~9-day holiday and the world's largest travel rush. AI narration."
+  },
+  "pt": {
+   "title": "China Has Two New Years | China Travel Expert",
+   "description": "Jan 1 is only a short holiday in China; the real New Year, Spring Festival, follows the moon and falls on Feb 6 in 2027 with a ~9-day holiday and the world's largest travel rush. AI narration."
+  },
+  "id": {
+   "title": "China Has Two New Years | China Travel Expert",
+   "description": "Jan 1 is only a short holiday in China; the real New Year, Spring Festival, follows the moon and falls on Feb 6 in 2027 with a ~9-day holiday and the world's largest travel rush. AI narration."
+  },
+  "hi": {
+   "title": "China Has Two New Years | China Travel Expert",
+   "description": "Jan 1 is only a short holiday in China; the real New Year, Spring Festival, follows the moon and falls on Feb 6 in 2027 with a ~9-day holiday and the world's largest travel rush. AI narration."
+  },
+  "ar": {
+   "title": "China Has Two New Years | China Travel Expert",
+   "description": "Jan 1 is only a short holiday in China; the real New Year, Spring Festival, follows the moon and falls on Feb 6 in 2027 with a ~9-day holiday and the world's largest travel rush. AI narration."
+  },
+  "fr": {
+   "title": "China Has Two New Years | China Travel Expert",
+   "description": "Jan 1 is only a short holiday in China; the real New Year, Spring Festival, follows the moon and falls on Feb 6 in 2027 with a ~9-day holiday and the world's largest travel rush. AI narration."
+  }
+ },
+ "publishAt": "2027-01-01T23:00:00Z"
+}

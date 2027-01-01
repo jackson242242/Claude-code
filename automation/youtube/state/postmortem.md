@@ -1,3 +1,33 @@
+## 2027-01-01 post-mortem (baseline = 14d median views of Shorts ≥3d old: 69)
+- 2026-12-31 a MQjZRImIbK8 | 100v 0L 0C @1d | ×1.45 | baseline | Walk Dali Old Town: Why a Mountain Stream Runs Down Every Street | Chi
+- 2026-12-30 a HWEWef2wilo | 73v 2L 0C @2d | ×1.06 | baseline | Walk Nanjing in the Rain: Why the Whole Street Hides Under One Roof | 
+- 2026-12-31 d An3CLiLgomM | 32v 1L 0C @1d | ×0.46 | LOSER — avoid this shape today | Nine Billion Trips in 40 Days: Earth's Largest Human Migration | China
+- 2026-12-30 c 8_Cz-fPcTF0 | 27v 0L 0C @2d | ×0.39 | LOSER — avoid this shape today | Horseshoe Bend: How a Flat River Carved a 270° Canyon | China Travel E
+- 2026-12-31 b N2mk6DBXsVA | 21v 0L 0C @1d | ×0.30 | LOSER — avoid this shape today | China Doesn't Have One Cuisine — It Has Eight | China Travel Expert
+- 2026-12-30 b 66q22i_iY18 | 14v 0L 0C @2d | ×0.20 | LOSER — avoid this shape today | China Ships 174 Billion Parcels a Year — Machines Do Most of It | Chin
+- 2026-12-31 c s-7_-dhTxkE | 12v 0L 0C @1d | ×0.17 | LOSER — avoid this shape today | Jiuzhaigou: 118 Lakes That Look Too Blue to Be Real | China Travel Exp
+- 2026-12-30 d TrVFK_jxKAY | 4v 0L 0C @2d | ×0.06 | LOSER — avoid this shape today | 100 Million Chinese Dance in Public Squares Every Night | China Travel
+- like-rate (fresh Shorts): 1.06% (peers 1-6%)
+### Equal age (Data API snapshots since 2026-10-18; 48 h / 72 h ±6 h; "~" = interpolated between the snapshots either side)
+- Shorts median, trailing 28 d: 48h 69v (n=107) · 72h 70v (n=103)
+- 2026-12-30 b fmt:- 66q22i_iY18 | 48h 14v 0L 0C | 72h — | China Ships 174 Billion Parcels a Year — Machines Do Most of
+- 2026-12-30 a fmt:- HWEWef2wilo | 48h 73v 2L 0C | 72h — | Walk Nanjing in the Rain: Why the Whole Street Hides Under O
+- 2026-12-29 d fmt:- 8Mjn33Klvpk | 48h ~13v 0L 0C | 72h — | Most of the World's Christmas Is Made in One Chinese City | 
+- 2026-12-29 c fmt:- v_7rIW8pIRE | 48h ~72v 2L 0C | 72h — | Zhangjiajie: The Real Mountains Behind Avatar | China Travel
+- 2026-12-29 b fmt:- Mle1hyp7PSY | 48h 217v 1L 0C | 72h 242v 1L 0C | Half of China Doesn't Eat Rice — the North Runs on Wheat | C
+- 2026-12-29 a fmt:- TDAD01_UTbQ | 48h 43v 1L 0C | 72h 44v 1L 0C | Walk Into Guangxi: Why These Stone Peaks Rise Straight Up | 
+- 2026-12-28 d fmt:- 71RuHpOyU6w | 48h ~69v 1L 0C | 72h ~72v 1L 0C | Why 1.4 Billion People Drink Hot Water — China, Explained in
+- 2026-12-28 c fmt:- Seu3hPs6uQc | 48h ~32v 0L 0C | 72h ~32v 0L 0C | This Isn't CGI — The Giant's Causeway and Its 40,000 Stone C
+- 2026-12-28 b fmt:- MIqsFcpxDxc | 48h 35v 1L 0C | 72h 35v 1L 0C | Why Solar Is Now the Cheapest Power on Earth — and China Kee
+- 2026-12-28 a fmt:- 64dvvC_dQrQ | 48h 95v 0L 0C | 72h 96v 0L 0C | Walk Hong Kong's Busiest Street — Why the City Grows Straigh
+- 2026-12-27 d fmt:- onxSCI6f_SE | 48h ~15v 1L 0C | 72h ~15v 1L 0C | China Is One Clock Wide — One Time Zone for a Whole Country 
+- 2026-12-27 c fmt:- GWL-hMAS3dE | 48h ~38v 0L 0C | 72h ~40v 0L 0C | This Bird Looks Painted — China's Golden Pheasant Is Real | 
+- 2026-12-27 b fmt:- 1mppxFx5u3s | 48h 48v 0L 0C | 72h 61v 0L 0C | Why Sichuan Food Numbs Your Mouth — It's Not the Chili | Chi
+- 2026-12-27 a fmt:- LfUsffelJKw | 48h 88v 2L 0C | 72h 90v 2L 0C | Walk Into the Forbidden City — Why Its Walls Are That Red | 
+- 2026-12-26 d fmt:- PfuFTqOZdbE | 48h ~113v 1L 0C | 72h ~127v 1L 0C | 310 Million Chinese Are Over 60 — and Fighting to Get Back t
+### YouTube Analytics API
+- unavailable: HTTP 403 accessNotConfigured — the YouTube Analytics API is not enabled in the Google Cloud project (owner action: APIs & Services > enable "YouTube Analytics API"; checklist in scripts/youtube-oauth-helper.mjs). Equal-age numbers come from Data API snapshots only.
+
 ## 2026-12-31 post-mortem (baseline = 14d median views of Shorts ≥3d old: 65)
 - 2026-12-29 b Mle1hyp7PSY | 217v 1L 0C @2d | ×3.34 | WINNER — replicate this hook shape today | Half of China Doesn't Eat Rice — the North Runs on Wheat | China Trave
 - 2026-12-29 c v_7rIW8pIRE | 68v 2L 0C @2d | ×1.05 | baseline | Zhangjiajie: The Real Mountains Behind Avatar | China Travel Expert
